@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8glLv2FBs1lyLE/kVOtsSw8OQswQzHr5IfwVj864ZTk=' 'sha256-wgF6iDfiSDzNEzlCfKvIvrWthC5hcf/C2fKpzjM/N3o='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Radioactive mineral collecting rules around the world</title><meta name="description" content="Interactive globe showing how countries regulate private collections of radioactive minerals, with the legal basis and sources for each country."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.fav{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8glLv2FBs1lyLE/kVOtsSw8OQswQzHr5IfwVj864ZTk=' 'sha256-RZuJVMC8U5sGUxxSmAiLDK7S/KCkgSshJBteLkTBsBc='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Radioactive mineral collecting rules around the world</title><meta name="description" content="Interactive globe showing how countries regulate private collections of radioactive minerals, with the legal basis and sources for each country."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.fav{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 .fav h3{font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin:0 0 8px;display:flex;align-items:center;gap:6px}
 .fav .n{font:500 10.5px var(--mono);color:var(--ink-3);margin-left:auto}
 .fav .fg{margin-bottom:10px}
@@ -6,6 +6,8 @@
 .fav .cs{display:flex;flex-wrap:wrap;gap:4px}
 .fav .cs button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 9px;font:500 12px var(--sans);cursor:pointer}
 .fav .cs button:hover{border-color:var(--ink)}
+.panel .copylink{display:block;margin:14px 0 0;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font:500 12px var(--sans);padding:6px 10px;border-radius:8px;cursor:pointer;max-width:100%;overflow-wrap:anywhere;text-align:left}
+.panel .copylink:hover{color:var(--ink)}
 .panel .back{border:0;background:transparent;color:var(--ink-3);font:500 12px var(--sans);padding:0;margin:0 0 8px;cursor:pointer}
 .panel .back:hover{color:var(--ink)}
 .instb{display:block;margin-top:12px;border:1px solid var(--line-2);background:transparent;color:var(--ink);font:500 13px var(--sans);padding:8px 12px;border-radius:8px;cursor:pointer;text-align:left}.instb:hover{background:var(--none)}
@@ -187,7 +189,7 @@ footer p{margin:0;max-width:62ch}footer .howto{grid-column:1/-1;background:var(-
 <div class="wrap">
   <header>
     <div class="credit">Information collected and vetted by me · Map coded by Claude</div>
-    <div class="kicker">Private mineral collections · worldwide · updated 1 Dec 2026</div>
+    <div class="kicker">Private mineral collections · worldwide · updated 3 Dec 2026</div>
     <h1>Radioactive mineral collecting rules around the world</h1>
     <p class="lede">Drag to spin, tap a country for its legal basis. Countries searched without result are hatched grey; plain grey land has no data.</p>
     <div class="baseline"><span>US: unrefined ore exempt under <b>10 CFR 40.13(b)</b> · Canada: up to <b>10 kg</b> U/Th a year exempt · EU baseline <b>1 Bq/g</b></span></div>
@@ -240,7 +242,7 @@ footer p{margin:0;max-width:62ch}footer .howto{grid-column:1/-1;background:var(-
           <g id="permits" style="pointer-events:none"></g>
           <g id="dots"></g>
           <path class="rim" id="rim"></path>
-        </svg><canvas id="gcv" aria-hidden="true"></canvas><div class="ver" aria-label="Page version">v3.34 · 1 Dec 2026</div></div>
+        </svg><canvas id="gcv" aria-hidden="true"></canvas><div class="ver" aria-label="Page version">v3.35 · 3 Dec 2026</div></div>
         <div class="status" id="gstatus">Loading globe…</div>
         <div class="legend" id="legend" role="group" aria-label="Filter by status"><div class="lg-h">Countries</div></div>
       </div>
@@ -871,8 +873,11 @@ function renderPanel(){
       ${row("Finds & disposal",d.d?esc(d.d):"")}
       ${row("Basis · confidence",d.basis?`${esc(d.basis)} · <span class="conf">${esc(d.conf)}</span>`:"")}
       ${row("Sources",(src||"None: searched, no document found")+(/reply/i.test(d.basis||"")?` <span class="conf">· Based on an official reply from the regulator, which is not published for privacy. If you need the details of this reply, contact me privately on Reddit or Instagram: atomicspallation</span>`:""))}
-    </dl>`;
+    </dl><button class="copylink" type="button">🔗 Copy link to ${esc(d.n)}</button>`;
   p.querySelector(".back").onclick=()=>{select(selected)};
+  const cl=p.querySelector(".copylink");cl.onclick=()=>{const u=location.href.split("#")[0]+"#"+selected;
+    const ok=()=>{cl.textContent="✓ Link copied"};const fail=()=>{cl.textContent=u};
+    try{navigator.clipboard.writeText(u).then(ok,fail)}catch(e){fail()}};
 }
 const FAV=["L1","L2","L1s","L3f","L3y"];
 function favHTML(){
@@ -894,6 +899,7 @@ function select(k,fly){
   renderPanel();
   if(fly&&selected&&window.flyTo&&centroids[selected])flyTo(centroids[selected],null);
   if(selected&&window.matchMedia("(max-width:860px)").matches&&!fly)$("#panel").scrollIntoView({behavior:"smooth",block:"nearest"});
+  try{history.replaceState(null,"",location.href.split("#")[0]+(selected?"#"+selected:""))}catch(e){}
 }
 
 /* ---------- tooltip ---------- */
@@ -1083,6 +1089,11 @@ function startGlobe(topo){
 function globeFailed(){$("#gstatus").textContent="The globe couldn’t load here. Every country covered is listed below.";}
 buildLegend();buildGroups();renderPanel();
 try{const topo=JSON.parse(document.getElementById("world-topo").textContent);startGlobe(topo)}catch(e){console.error(e);globeFailed()}
+/* ---------- country links: …/#PL opens that country ---------- */
+function fromHash(){let k="";try{k=decodeURIComponent(location.hash.slice(1)).trim().toUpperCase()}catch(e){}
+  if(!k||!(D[k]||INST[k])||k===selected)return;select(k,true);
+  if(window.matchMedia("(max-width:860px)").matches)setTimeout(()=>$("#panel").scrollIntoView({behavior:"smooth",block:"start"}),300)}
+fromHash();window.addEventListener("hashchange",fromHash);
 </script>
 
 </body></html>
