@@ -9,7 +9,6 @@ When citing, link the country directly: https://atomicspallation.github.io/Radru
 - [Full text of every entry (Markdown)](https://atomicspallation.github.io/Radrulemap/llms-full.txt): rating, summary, regulator, law, reliability, sources
 - [Machine-readable data (JSON)](https://atomicspallation.github.io/Radrulemap/radrulemap.json)
 - [Spreadsheet (CSV)](https://atomicspallation.github.io/Radrulemap/radrulemap.csv): one row per country, sources in one column
-- One Markdown file per country: https://atomicspallation.github.io/Radrulemap/c/XX.md (e.g. https://atomicspallation.github.io/Radrulemap/c/DE.md), listed below
 - [Interactive globe](https://atomicspallation.github.io/Radrulemap/)
 
 ## Ratings
@@ -39,231 +38,231 @@ When citing, link the country directly: https://atomicspallation.github.io/Radru
 
 ## Countries
 
-- [European Union (Euratom)](https://atomicspallation.github.io/Radrulemap/c/EU.md): EU framework
-- [Abkhazia](https://atomicspallation.github.io/Radrulemap/c/XA.md): No guidance found
-- [Afghanistan](https://atomicspallation.github.io/Radrulemap/c/AF.md): Unclear, leaning strict
-- [Albania](https://atomicspallation.github.io/Radrulemap/c/AL.md): Unclear, leaning strict
-- [Algeria](https://atomicspallation.github.io/Radrulemap/c/DZ.md): Unclear, leaning strict
-- [Andorra](https://atomicspallation.github.io/Radrulemap/c/AD.md): No guidance found
-- [Angola](https://atomicspallation.github.io/Radrulemap/c/AO.md): Unclear, leaning strict
-- [Antarctica](https://atomicspallation.github.io/Radrulemap/c/AQ.md): Authorisation required
-- [Antigua and Barbuda](https://atomicspallation.github.io/Radrulemap/c/AG.md): No guidance found
-- [Argentina](https://atomicspallation.github.io/Radrulemap/c/AR.md): Unclear, open
-- [Armenia](https://atomicspallation.github.io/Radrulemap/c/AM.md): Unclear, leaning strict
-- [Aruba](https://atomicspallation.github.io/Radrulemap/c/AW.md): No guidance found
-- [Australia](https://atomicspallation.github.io/Radrulemap/c/AU.md): Allowed with conditions
-- [Austria](https://atomicspallation.github.io/Radrulemap/c/AT.md): Unclear, leaning free
-- [Azerbaijan](https://atomicspallation.github.io/Radrulemap/c/AZ.md): Unclear, leaning strict
-- [Bahrain](https://atomicspallation.github.io/Radrulemap/c/BH.md): Unclear, open
-- [Bangladesh](https://atomicspallation.github.io/Radrulemap/c/BD.md): Unclear, leaning strict
-- [Barbados](https://atomicspallation.github.io/Radrulemap/c/BB.md): Unclear, leaning free
-- [Belarus](https://atomicspallation.github.io/Radrulemap/c/BY.md): Unclear, leaning strict
-- [Belgium](https://atomicspallation.github.io/Radrulemap/c/BE.md): Authorisation required
-- [Belize](https://atomicspallation.github.io/Radrulemap/c/BZ.md): Unclear, open
-- [Benin](https://atomicspallation.github.io/Radrulemap/c/BJ.md): Unclear, leaning strict
-- [Bermuda](https://atomicspallation.github.io/Radrulemap/c/BM.md): Weakly active only
-- [Bhutan](https://atomicspallation.github.io/Radrulemap/c/BT.md): Unclear, leaning strict
-- [Bolivia](https://atomicspallation.github.io/Radrulemap/c/BO.md): Unclear, open
-- [Bosnia and Herzegovina](https://atomicspallation.github.io/Radrulemap/c/BA.md): Unclear, leaning free
-- [Botswana](https://atomicspallation.github.io/Radrulemap/c/BW.md): Unclear, leaning strict
-- [Brazil](https://atomicspallation.github.io/Radrulemap/c/BR.md): Unclear, open
-- [British Virgin Islands](https://atomicspallation.github.io/Radrulemap/c/VG.md): No guidance found
-- [Brunei](https://atomicspallation.github.io/Radrulemap/c/BN.md): Unclear, open
-- [Bulgaria](https://atomicspallation.github.io/Radrulemap/c/BG.md): Unclear, open
-- [Burkina Faso](https://atomicspallation.github.io/Radrulemap/c/BF.md): Unclear, leaning strict
-- [Burundi](https://atomicspallation.github.io/Radrulemap/c/BI.md): Unclear, leaning strict
-- [Cabo Verde](https://atomicspallation.github.io/Radrulemap/c/CV.md): No guidance found
-- [Cambodia](https://atomicspallation.github.io/Radrulemap/c/KH.md): Unclear, open
-- [Cameroon](https://atomicspallation.github.io/Radrulemap/c/CM.md): Unclear, open
-- [Canada](https://atomicspallation.github.io/Radrulemap/c/CA.md): Free to collect
-- [Cayman Islands](https://atomicspallation.github.io/Radrulemap/c/KY.md): Unclear, open
-- [Central African Rep.](https://atomicspallation.github.io/Radrulemap/c/CF.md): Unclear, leaning strict
-- [Chad](https://atomicspallation.github.io/Radrulemap/c/TD.md): Unclear, leaning strict
-- [Chile](https://atomicspallation.github.io/Radrulemap/c/CL.md): Unclear, leaning weakly active only
-- [China](https://atomicspallation.github.io/Radrulemap/c/CN.md): Unclear, open
-- [Colombia](https://atomicspallation.github.io/Radrulemap/c/CO.md): Unclear, open
-- [Comoros](https://atomicspallation.github.io/Radrulemap/c/KM.md): Unclear, open
-- [Congo](https://atomicspallation.github.io/Radrulemap/c/CG.md): Unclear, leaning strict
-- [Costa Rica](https://atomicspallation.github.io/Radrulemap/c/CR.md): Unclear, open
-- [Côte d’Ivoire](https://atomicspallation.github.io/Radrulemap/c/CI.md): Unclear, leaning strict
-- [Croatia](https://atomicspallation.github.io/Radrulemap/c/HR.md): Unclear, leaning strict
-- [Cuba](https://atomicspallation.github.io/Radrulemap/c/CU.md): Unclear, open
-- [Curaçao](https://atomicspallation.github.io/Radrulemap/c/CW.md): No guidance found
-- [Cyprus](https://atomicspallation.github.io/Radrulemap/c/CY.md): Unclear, open
-- [Czechia](https://atomicspallation.github.io/Radrulemap/c/CZ.md): Free to collect
-- [Denmark](https://atomicspallation.github.io/Radrulemap/c/DK.md): Free to collect
-- [Djibouti](https://atomicspallation.github.io/Radrulemap/c/DJ.md): Unclear, leaning strict
-- [Dominica](https://atomicspallation.github.io/Radrulemap/c/DM.md): No guidance found
-- [Dominican Republic](https://atomicspallation.github.io/Radrulemap/c/DO.md): Unclear, leaning strict
-- [DR Congo](https://atomicspallation.github.io/Radrulemap/c/CD.md): Unclear, open
-- [Ecuador](https://atomicspallation.github.io/Radrulemap/c/EC.md): Unclear, leaning strict
-- [Egypt](https://atomicspallation.github.io/Radrulemap/c/EG.md): Unclear, leaning strict
-- [El Salvador](https://atomicspallation.github.io/Radrulemap/c/SV.md): Unclear, leaning free
-- [Equatorial Guinea](https://atomicspallation.github.io/Radrulemap/c/GQ.md): No guidance found
-- [Eritrea](https://atomicspallation.github.io/Radrulemap/c/ER.md): No guidance found
-- [Estonia](https://atomicspallation.github.io/Radrulemap/c/EE.md): Unclear, leaning strict
-- [Eswatini](https://atomicspallation.github.io/Radrulemap/c/SZ.md): Unclear, open
-- [Ethiopia](https://atomicspallation.github.io/Radrulemap/c/ET.md): Unclear, leaning strict
-- [Falkland Islands](https://atomicspallation.github.io/Radrulemap/c/FK.md): Unclear, leaning free
-- [Faroe Islands](https://atomicspallation.github.io/Radrulemap/c/FO.md): Unclear, leaning free
-- [Fiji](https://atomicspallation.github.io/Radrulemap/c/FJ.md): Unclear, leaning strict
-- [Finland](https://atomicspallation.github.io/Radrulemap/c/FI.md): Unclear, open
-- [France](https://atomicspallation.github.io/Radrulemap/c/FR.md): Free to collect
-- [French Guiana](https://atomicspallation.github.io/Radrulemap/c/GF.md): Free to collect
-- [French Polynesia](https://atomicspallation.github.io/Radrulemap/c/PF.md): Unclear, leaning free
-- [French Southern Lands](https://atomicspallation.github.io/Radrulemap/c/TF.md): Authorisation required
-- [Gabon](https://atomicspallation.github.io/Radrulemap/c/GA.md): Unclear, leaning strict
-- [Gambia](https://atomicspallation.github.io/Radrulemap/c/GM.md): No guidance found
-- [Georgia](https://atomicspallation.github.io/Radrulemap/c/GE.md): Unclear, leaning strict
-- [Germany](https://atomicspallation.github.io/Radrulemap/c/DE.md): Allowed with conditions
-- [Ghana](https://atomicspallation.github.io/Radrulemap/c/GH.md): Unclear, leaning strict
-- [Gibraltar](https://atomicspallation.github.io/Radrulemap/c/GI.md): Unclear, leaning free
-- [Greece](https://atomicspallation.github.io/Radrulemap/c/GR.md): Unclear, open
-- [Greenland](https://atomicspallation.github.io/Radrulemap/c/GL.md): Unclear, open
-- [Grenada](https://atomicspallation.github.io/Radrulemap/c/GD.md): No guidance found
-- [Guadeloupe](https://atomicspallation.github.io/Radrulemap/c/GP.md): Free to collect
-- [Guatemala](https://atomicspallation.github.io/Radrulemap/c/GT.md): Unclear, open
-- [Guernsey](https://atomicspallation.github.io/Radrulemap/c/GG.md): Unclear, leaning free
-- [Guinea](https://atomicspallation.github.io/Radrulemap/c/GN.md): Unclear, leaning strict
-- [Guinea-Bissau](https://atomicspallation.github.io/Radrulemap/c/GW.md): No guidance found
-- [Guyana](https://atomicspallation.github.io/Radrulemap/c/GY.md): Unclear, leaning strict
-- [Haiti](https://atomicspallation.github.io/Radrulemap/c/HT.md): No guidance found
-- [Honduras](https://atomicspallation.github.io/Radrulemap/c/HN.md): Unclear, leaning strict
-- [Hong Kong](https://atomicspallation.github.io/Radrulemap/c/HK.md): Weakly active only
-- [Hungary](https://atomicspallation.github.io/Radrulemap/c/HU.md): Unclear, leaning strict
-- [Iceland](https://atomicspallation.github.io/Radrulemap/c/IS.md): Unclear, leaning strict
-- [India](https://atomicspallation.github.io/Radrulemap/c/IN.md): Unclear, leaning strict
-- [Indonesia](https://atomicspallation.github.io/Radrulemap/c/ID.md): Unclear, open
-- [Iran](https://atomicspallation.github.io/Radrulemap/c/IR.md): Unclear, leaning strict
-- [Iraq](https://atomicspallation.github.io/Radrulemap/c/IQ.md): Unclear, leaning strict
-- [Ireland](https://atomicspallation.github.io/Radrulemap/c/IE.md): Unclear, leaning strict
-- [Isle of Man](https://atomicspallation.github.io/Radrulemap/c/IM.md): Unclear, leaning free
-- [Israel](https://atomicspallation.github.io/Radrulemap/c/IL.md): Unclear, leaning strict
-- [Italy](https://atomicspallation.github.io/Radrulemap/c/IT.md): Unclear, leaning strict
-- [Jamaica](https://atomicspallation.github.io/Radrulemap/c/JM.md): Unclear, open
-- [Japan](https://atomicspallation.github.io/Radrulemap/c/JP.md): Free to collect
-- [Jersey](https://atomicspallation.github.io/Radrulemap/c/JE.md): Unclear, leaning free
-- [Jordan](https://atomicspallation.github.io/Radrulemap/c/JO.md): Unclear, leaning strict
-- [Kazakhstan](https://atomicspallation.github.io/Radrulemap/c/KZ.md): Unclear, leaning strict
-- [Kenya](https://atomicspallation.github.io/Radrulemap/c/KE.md): Unclear, open
-- [Kiribati](https://atomicspallation.github.io/Radrulemap/c/KI.md): No guidance found
-- [Kosovo](https://atomicspallation.github.io/Radrulemap/c/XK.md): Unclear, leaning strict
-- [Kuwait](https://atomicspallation.github.io/Radrulemap/c/KW.md): Unclear, leaning free
-- [Kyrgyzstan](https://atomicspallation.github.io/Radrulemap/c/KG.md): Unclear, leaning strict
-- [Laos](https://atomicspallation.github.io/Radrulemap/c/LA.md): Unclear, leaning strict
-- [Latvia](https://atomicspallation.github.io/Radrulemap/c/LV.md): Allowed with conditions
-- [Lebanon](https://atomicspallation.github.io/Radrulemap/c/LB.md): Unclear, leaning strict
-- [Lesotho](https://atomicspallation.github.io/Radrulemap/c/LS.md): Unclear, leaning strict
-- [Liberia](https://atomicspallation.github.io/Radrulemap/c/LR.md): Unclear, open
-- [Libya](https://atomicspallation.github.io/Radrulemap/c/LY.md): Unclear, leaning strict
-- [Liechtenstein](https://atomicspallation.github.io/Radrulemap/c/LI.md): Allowed with conditions
-- [Lithuania](https://atomicspallation.github.io/Radrulemap/c/LT.md): Unclear, leaning strict
-- [Luxembourg](https://atomicspallation.github.io/Radrulemap/c/LU.md): Unclear, leaning strict
-- [Macau](https://atomicspallation.github.io/Radrulemap/c/MO.md): Unclear, open
-- [Madagascar](https://atomicspallation.github.io/Radrulemap/c/MG.md): Unclear, leaning strict
-- [Malawi](https://atomicspallation.github.io/Radrulemap/c/MW.md): Unclear, leaning strict
-- [Malaysia](https://atomicspallation.github.io/Radrulemap/c/MY.md): Unclear, leaning strict
-- [Maldives](https://atomicspallation.github.io/Radrulemap/c/MV.md): Unclear, open
-- [Mali](https://atomicspallation.github.io/Radrulemap/c/ML.md): Unclear, leaning strict
-- [Malta](https://atomicspallation.github.io/Radrulemap/c/MT.md): Unclear, open
-- [Marshall Islands](https://atomicspallation.github.io/Radrulemap/c/MH.md): No guidance found
-- [Martinique](https://atomicspallation.github.io/Radrulemap/c/MQ.md): Free to collect
-- [Mauritania](https://atomicspallation.github.io/Radrulemap/c/MR.md): Unclear, leaning free
-- [Mauritius](https://atomicspallation.github.io/Radrulemap/c/MU.md): Unclear, leaning strict
-- [Mayotte](https://atomicspallation.github.io/Radrulemap/c/YT.md): Free to collect
-- [Mexico](https://atomicspallation.github.io/Radrulemap/c/MX.md): Unclear, leaning strict
-- [Micronesia](https://atomicspallation.github.io/Radrulemap/c/FM.md): No guidance found
-- [Moldova](https://atomicspallation.github.io/Radrulemap/c/MD.md): Unclear, leaning strict
-- [Monaco](https://atomicspallation.github.io/Radrulemap/c/MC.md): Unclear, open
-- [Mongolia](https://atomicspallation.github.io/Radrulemap/c/MN.md): Unclear, leaning strict
-- [Montenegro](https://atomicspallation.github.io/Radrulemap/c/ME.md): Unclear, open
-- [Morocco](https://atomicspallation.github.io/Radrulemap/c/MA.md): Unclear, leaning free
-- [Mozambique](https://atomicspallation.github.io/Radrulemap/c/MZ.md): Unclear, leaning strict
-- [Myanmar](https://atomicspallation.github.io/Radrulemap/c/MM.md): Authorisation required
-- [Namibia](https://atomicspallation.github.io/Radrulemap/c/NA.md): Authorisation required
-- [Nauru](https://atomicspallation.github.io/Radrulemap/c/NR.md): No guidance found
-- [Nepal](https://atomicspallation.github.io/Radrulemap/c/NP.md): Unclear, leaning strict
-- [Netherlands](https://atomicspallation.github.io/Radrulemap/c/NL.md): Authorisation required
-- [New Caledonia](https://atomicspallation.github.io/Radrulemap/c/NC.md): Unclear, leaning free
-- [New Zealand](https://atomicspallation.github.io/Radrulemap/c/NZ.md): Authorisation required
-- [Nicaragua](https://atomicspallation.github.io/Radrulemap/c/NI.md): Unclear, leaning strict
-- [Niger](https://atomicspallation.github.io/Radrulemap/c/NE.md): Unclear, leaning strict
-- [Nigeria](https://atomicspallation.github.io/Radrulemap/c/NG.md): Unclear, open
-- [North Korea](https://atomicspallation.github.io/Radrulemap/c/KP.md): Unclear, leaning strict
-- [North Macedonia](https://atomicspallation.github.io/Radrulemap/c/MK.md): Unclear, leaning free
-- [Northern Cyprus](https://atomicspallation.github.io/Radrulemap/c/XN.md): Unclear, open
-- [Norway](https://atomicspallation.github.io/Radrulemap/c/NO.md): Unclear, leaning strict
-- [Oman](https://atomicspallation.github.io/Radrulemap/c/OM.md): Unclear, open
-- [Pakistan](https://atomicspallation.github.io/Radrulemap/c/PK.md): Unclear, leaning strict
-- [Palau](https://atomicspallation.github.io/Radrulemap/c/PW.md): No guidance found
-- [Palestine](https://atomicspallation.github.io/Radrulemap/c/PS.md): Unclear, leaning strict
-- [Panama](https://atomicspallation.github.io/Radrulemap/c/PA.md): Unclear, leaning strict
-- [Papua New Guinea](https://atomicspallation.github.io/Radrulemap/c/PG.md): Unclear, open
-- [Paraguay](https://atomicspallation.github.io/Radrulemap/c/PY.md): Unclear, leaning strict
-- [Peru](https://atomicspallation.github.io/Radrulemap/c/PE.md): Unclear, leaning strict
-- [Philippines](https://atomicspallation.github.io/Radrulemap/c/PH.md): Free to collect
-- [Poland](https://atomicspallation.github.io/Radrulemap/c/PL.md): Authorisation required
-- [Portugal](https://atomicspallation.github.io/Radrulemap/c/PT.md): Unclear, open
-- [Puerto Rico](https://atomicspallation.github.io/Radrulemap/c/PR.md): Unclear, open
-- [Qatar](https://atomicspallation.github.io/Radrulemap/c/QA.md): Unclear, leaning free
-- [Réunion](https://atomicspallation.github.io/Radrulemap/c/RE.md): Free to collect
-- [Romania](https://atomicspallation.github.io/Radrulemap/c/RO.md): Unclear, leaning strict
-- [Russia](https://atomicspallation.github.io/Radrulemap/c/RU.md): Unclear, leaning strict
-- [Rwanda](https://atomicspallation.github.io/Radrulemap/c/RW.md): Unclear, leaning strict
-- [Saint Kitts and Nevis](https://atomicspallation.github.io/Radrulemap/c/KN.md): Unclear, open
-- [Saint Lucia](https://atomicspallation.github.io/Radrulemap/c/LC.md): Unclear, open
-- [Saint Vincent and the Grenadines](https://atomicspallation.github.io/Radrulemap/c/VC.md): No guidance found
-- [Samoa](https://atomicspallation.github.io/Radrulemap/c/WS.md): No guidance found
-- [San Marino](https://atomicspallation.github.io/Radrulemap/c/SM.md): Unclear, leaning weakly active only
-- [São Tomé and Príncipe](https://atomicspallation.github.io/Radrulemap/c/ST.md): No guidance found
-- [Saudi Arabia](https://atomicspallation.github.io/Radrulemap/c/SA.md): Unclear, leaning strict
-- [Senegal](https://atomicspallation.github.io/Radrulemap/c/SN.md): Unclear, leaning free
-- [Serbia](https://atomicspallation.github.io/Radrulemap/c/RS.md): Unclear, open
-- [Seychelles](https://atomicspallation.github.io/Radrulemap/c/SC.md): Unclear, leaning strict
-- [Sierra Leone](https://atomicspallation.github.io/Radrulemap/c/SL.md): Unclear, leaning strict
-- [Singapore](https://atomicspallation.github.io/Radrulemap/c/SG.md): Authorisation required
-- [Slovakia](https://atomicspallation.github.io/Radrulemap/c/SK.md): Unclear, leaning strict
-- [Slovenia](https://atomicspallation.github.io/Radrulemap/c/SI.md): Unclear, leaning strict
-- [Solomon Islands](https://atomicspallation.github.io/Radrulemap/c/SB.md): No guidance found
-- [Somalia](https://atomicspallation.github.io/Radrulemap/c/SO.md): No guidance found
-- [Somaliland](https://atomicspallation.github.io/Radrulemap/c/XS.md): Unclear, leaning strict
-- [South Africa](https://atomicspallation.github.io/Radrulemap/c/ZA.md): Unclear, leaning strict
-- [South Korea](https://atomicspallation.github.io/Radrulemap/c/KR.md): Free to collect
-- [South Ossetia](https://atomicspallation.github.io/Radrulemap/c/XO.md): No guidance found
-- [South Sudan](https://atomicspallation.github.io/Radrulemap/c/SS.md): Authorisation required
-- [Spain](https://atomicspallation.github.io/Radrulemap/c/ES.md): Unclear, open
-- [Sri Lanka](https://atomicspallation.github.io/Radrulemap/c/LK.md): Unclear, open
-- [Sudan](https://atomicspallation.github.io/Radrulemap/c/SD.md): Unclear, leaning strict
-- [Suriname](https://atomicspallation.github.io/Radrulemap/c/SR.md): Unclear, leaning free
-- [Sweden](https://atomicspallation.github.io/Radrulemap/c/SE.md): Free to collect
-- [Switzerland](https://atomicspallation.github.io/Radrulemap/c/CH.md): Allowed with conditions
-- [Syria](https://atomicspallation.github.io/Radrulemap/c/SY.md): Unclear, leaning strict
-- [Taiwan](https://atomicspallation.github.io/Radrulemap/c/TW.md): Authorisation required
-- [Tajikistan](https://atomicspallation.github.io/Radrulemap/c/TJ.md): Unclear, leaning strict
-- [Tanzania](https://atomicspallation.github.io/Radrulemap/c/TZ.md): Unclear, open
-- [Thailand](https://atomicspallation.github.io/Radrulemap/c/TH.md): Unclear, leaning strict
-- [The Bahamas](https://atomicspallation.github.io/Radrulemap/c/BS.md): No guidance found
-- [Timor-Leste](https://atomicspallation.github.io/Radrulemap/c/TL.md): No guidance found
-- [Togo](https://atomicspallation.github.io/Radrulemap/c/TG.md): Unclear, leaning strict
-- [Tonga](https://atomicspallation.github.io/Radrulemap/c/TO.md): No guidance found
-- [Transnistria](https://atomicspallation.github.io/Radrulemap/c/XT.md): Unclear, leaning strict
-- [Trinidad and Tobago](https://atomicspallation.github.io/Radrulemap/c/TT.md): No guidance found
-- [Tunisia](https://atomicspallation.github.io/Radrulemap/c/TN.md): Unclear, leaning strict
-- [Türkiye](https://atomicspallation.github.io/Radrulemap/c/TR.md): Unclear, open
-- [Turkmenistan](https://atomicspallation.github.io/Radrulemap/c/TM.md): Unclear, open
-- [Tuvalu](https://atomicspallation.github.io/Radrulemap/c/TV.md): No guidance found
-- [Uganda](https://atomicspallation.github.io/Radrulemap/c/UG.md): Unclear, leaning strict
-- [Ukraine](https://atomicspallation.github.io/Radrulemap/c/UA.md): Unclear, leaning strict
-- [United Arab Emirates](https://atomicspallation.github.io/Radrulemap/c/AE.md): Unclear, leaning strict
-- [United Kingdom](https://atomicspallation.github.io/Radrulemap/c/GB.md): Free to collect
-- [United States](https://atomicspallation.github.io/Radrulemap/c/US.md): Free to collect
-- [Uruguay](https://atomicspallation.github.io/Radrulemap/c/UY.md): Unclear, leaning strict
-- [Uzbekistan](https://atomicspallation.github.io/Radrulemap/c/UZ.md): Unclear, leaning strict
-- [Vanuatu](https://atomicspallation.github.io/Radrulemap/c/VU.md): No guidance found
-- [Vatican City](https://atomicspallation.github.io/Radrulemap/c/VA.md): No guidance found
-- [Venezuela](https://atomicspallation.github.io/Radrulemap/c/VE.md): Unclear, leaning strict
-- [Vietnam](https://atomicspallation.github.io/Radrulemap/c/VN.md): Unclear, leaning weakly active only
-- [Western Sahara](https://atomicspallation.github.io/Radrulemap/c/EH.md): Unclear, leaning free
-- [Yemen](https://atomicspallation.github.io/Radrulemap/c/YE.md): No guidance found
-- [Zambia](https://atomicspallation.github.io/Radrulemap/c/ZM.md): Unclear, leaning strict
-- [Zimbabwe](https://atomicspallation.github.io/Radrulemap/c/ZW.md): Unclear, open
+- [European Union (Euratom)](https://atomicspallation.github.io/Radrulemap/#EU): EU framework
+- [Abkhazia](https://atomicspallation.github.io/Radrulemap/#XA): No guidance found
+- [Afghanistan](https://atomicspallation.github.io/Radrulemap/#AF): Unclear, leaning strict
+- [Albania](https://atomicspallation.github.io/Radrulemap/#AL): Unclear, leaning strict
+- [Algeria](https://atomicspallation.github.io/Radrulemap/#DZ): Unclear, leaning strict
+- [Andorra](https://atomicspallation.github.io/Radrulemap/#AD): No guidance found
+- [Angola](https://atomicspallation.github.io/Radrulemap/#AO): Unclear, leaning strict
+- [Antarctica](https://atomicspallation.github.io/Radrulemap/#AQ): Authorisation required
+- [Antigua and Barbuda](https://atomicspallation.github.io/Radrulemap/#AG): No guidance found
+- [Argentina](https://atomicspallation.github.io/Radrulemap/#AR): Unclear, open
+- [Armenia](https://atomicspallation.github.io/Radrulemap/#AM): Unclear, leaning strict
+- [Aruba](https://atomicspallation.github.io/Radrulemap/#AW): No guidance found
+- [Australia](https://atomicspallation.github.io/Radrulemap/#AU): Allowed with conditions
+- [Austria](https://atomicspallation.github.io/Radrulemap/#AT): Unclear, leaning free
+- [Azerbaijan](https://atomicspallation.github.io/Radrulemap/#AZ): Unclear, leaning strict
+- [Bahrain](https://atomicspallation.github.io/Radrulemap/#BH): Unclear, open
+- [Bangladesh](https://atomicspallation.github.io/Radrulemap/#BD): Unclear, leaning strict
+- [Barbados](https://atomicspallation.github.io/Radrulemap/#BB): Unclear, leaning free
+- [Belarus](https://atomicspallation.github.io/Radrulemap/#BY): Unclear, leaning strict
+- [Belgium](https://atomicspallation.github.io/Radrulemap/#BE): Authorisation required
+- [Belize](https://atomicspallation.github.io/Radrulemap/#BZ): Unclear, open
+- [Benin](https://atomicspallation.github.io/Radrulemap/#BJ): Unclear, leaning strict
+- [Bermuda](https://atomicspallation.github.io/Radrulemap/#BM): Weakly active only
+- [Bhutan](https://atomicspallation.github.io/Radrulemap/#BT): Unclear, leaning strict
+- [Bolivia](https://atomicspallation.github.io/Radrulemap/#BO): Unclear, open
+- [Bosnia and Herzegovina](https://atomicspallation.github.io/Radrulemap/#BA): Unclear, leaning free
+- [Botswana](https://atomicspallation.github.io/Radrulemap/#BW): Unclear, leaning strict
+- [Brazil](https://atomicspallation.github.io/Radrulemap/#BR): Unclear, open
+- [British Virgin Islands](https://atomicspallation.github.io/Radrulemap/#VG): No guidance found
+- [Brunei](https://atomicspallation.github.io/Radrulemap/#BN): Unclear, open
+- [Bulgaria](https://atomicspallation.github.io/Radrulemap/#BG): Unclear, open
+- [Burkina Faso](https://atomicspallation.github.io/Radrulemap/#BF): Unclear, leaning strict
+- [Burundi](https://atomicspallation.github.io/Radrulemap/#BI): Unclear, leaning strict
+- [Cabo Verde](https://atomicspallation.github.io/Radrulemap/#CV): No guidance found
+- [Cambodia](https://atomicspallation.github.io/Radrulemap/#KH): Unclear, open
+- [Cameroon](https://atomicspallation.github.io/Radrulemap/#CM): Unclear, open
+- [Canada](https://atomicspallation.github.io/Radrulemap/#CA): Free to collect
+- [Cayman Islands](https://atomicspallation.github.io/Radrulemap/#KY): Unclear, open
+- [Central African Rep.](https://atomicspallation.github.io/Radrulemap/#CF): Unclear, leaning strict
+- [Chad](https://atomicspallation.github.io/Radrulemap/#TD): Unclear, leaning strict
+- [Chile](https://atomicspallation.github.io/Radrulemap/#CL): Unclear, leaning weakly active only
+- [China](https://atomicspallation.github.io/Radrulemap/#CN): Unclear, open
+- [Colombia](https://atomicspallation.github.io/Radrulemap/#CO): Unclear, open
+- [Comoros](https://atomicspallation.github.io/Radrulemap/#KM): Unclear, open
+- [Congo](https://atomicspallation.github.io/Radrulemap/#CG): Unclear, leaning strict
+- [Costa Rica](https://atomicspallation.github.io/Radrulemap/#CR): Unclear, open
+- [Côte d’Ivoire](https://atomicspallation.github.io/Radrulemap/#CI): Unclear, leaning strict
+- [Croatia](https://atomicspallation.github.io/Radrulemap/#HR): Unclear, leaning strict
+- [Cuba](https://atomicspallation.github.io/Radrulemap/#CU): Unclear, open
+- [Curaçao](https://atomicspallation.github.io/Radrulemap/#CW): No guidance found
+- [Cyprus](https://atomicspallation.github.io/Radrulemap/#CY): Unclear, open
+- [Czechia](https://atomicspallation.github.io/Radrulemap/#CZ): Free to collect
+- [Denmark](https://atomicspallation.github.io/Radrulemap/#DK): Free to collect
+- [Djibouti](https://atomicspallation.github.io/Radrulemap/#DJ): Unclear, leaning strict
+- [Dominica](https://atomicspallation.github.io/Radrulemap/#DM): No guidance found
+- [Dominican Republic](https://atomicspallation.github.io/Radrulemap/#DO): Unclear, leaning strict
+- [DR Congo](https://atomicspallation.github.io/Radrulemap/#CD): Unclear, open
+- [Ecuador](https://atomicspallation.github.io/Radrulemap/#EC): Unclear, leaning strict
+- [Egypt](https://atomicspallation.github.io/Radrulemap/#EG): Unclear, leaning strict
+- [El Salvador](https://atomicspallation.github.io/Radrulemap/#SV): Unclear, leaning free
+- [Equatorial Guinea](https://atomicspallation.github.io/Radrulemap/#GQ): No guidance found
+- [Eritrea](https://atomicspallation.github.io/Radrulemap/#ER): No guidance found
+- [Estonia](https://atomicspallation.github.io/Radrulemap/#EE): Unclear, leaning strict
+- [Eswatini](https://atomicspallation.github.io/Radrulemap/#SZ): Unclear, open
+- [Ethiopia](https://atomicspallation.github.io/Radrulemap/#ET): Unclear, leaning strict
+- [Falkland Islands](https://atomicspallation.github.io/Radrulemap/#FK): Unclear, leaning free
+- [Faroe Islands](https://atomicspallation.github.io/Radrulemap/#FO): Unclear, leaning free
+- [Fiji](https://atomicspallation.github.io/Radrulemap/#FJ): Unclear, leaning strict
+- [Finland](https://atomicspallation.github.io/Radrulemap/#FI): Unclear, open
+- [France](https://atomicspallation.github.io/Radrulemap/#FR): Free to collect
+- [French Guiana](https://atomicspallation.github.io/Radrulemap/#GF): Free to collect
+- [French Polynesia](https://atomicspallation.github.io/Radrulemap/#PF): Unclear, leaning free
+- [French Southern Lands](https://atomicspallation.github.io/Radrulemap/#TF): Authorisation required
+- [Gabon](https://atomicspallation.github.io/Radrulemap/#GA): Unclear, leaning strict
+- [Gambia](https://atomicspallation.github.io/Radrulemap/#GM): No guidance found
+- [Georgia](https://atomicspallation.github.io/Radrulemap/#GE): Unclear, leaning strict
+- [Germany](https://atomicspallation.github.io/Radrulemap/#DE): Allowed with conditions
+- [Ghana](https://atomicspallation.github.io/Radrulemap/#GH): Unclear, leaning strict
+- [Gibraltar](https://atomicspallation.github.io/Radrulemap/#GI): Unclear, leaning free
+- [Greece](https://atomicspallation.github.io/Radrulemap/#GR): Unclear, open
+- [Greenland](https://atomicspallation.github.io/Radrulemap/#GL): Unclear, open
+- [Grenada](https://atomicspallation.github.io/Radrulemap/#GD): No guidance found
+- [Guadeloupe](https://atomicspallation.github.io/Radrulemap/#GP): Free to collect
+- [Guatemala](https://atomicspallation.github.io/Radrulemap/#GT): Unclear, open
+- [Guernsey](https://atomicspallation.github.io/Radrulemap/#GG): Unclear, leaning free
+- [Guinea](https://atomicspallation.github.io/Radrulemap/#GN): Unclear, leaning strict
+- [Guinea-Bissau](https://atomicspallation.github.io/Radrulemap/#GW): No guidance found
+- [Guyana](https://atomicspallation.github.io/Radrulemap/#GY): Unclear, leaning strict
+- [Haiti](https://atomicspallation.github.io/Radrulemap/#HT): No guidance found
+- [Honduras](https://atomicspallation.github.io/Radrulemap/#HN): Unclear, leaning strict
+- [Hong Kong](https://atomicspallation.github.io/Radrulemap/#HK): Weakly active only
+- [Hungary](https://atomicspallation.github.io/Radrulemap/#HU): Unclear, leaning strict
+- [Iceland](https://atomicspallation.github.io/Radrulemap/#IS): Unclear, leaning strict
+- [India](https://atomicspallation.github.io/Radrulemap/#IN): Unclear, leaning strict
+- [Indonesia](https://atomicspallation.github.io/Radrulemap/#ID): Unclear, open
+- [Iran](https://atomicspallation.github.io/Radrulemap/#IR): Unclear, leaning strict
+- [Iraq](https://atomicspallation.github.io/Radrulemap/#IQ): Unclear, leaning strict
+- [Ireland](https://atomicspallation.github.io/Radrulemap/#IE): Unclear, leaning strict
+- [Isle of Man](https://atomicspallation.github.io/Radrulemap/#IM): Unclear, leaning free
+- [Israel](https://atomicspallation.github.io/Radrulemap/#IL): Unclear, leaning strict
+- [Italy](https://atomicspallation.github.io/Radrulemap/#IT): Unclear, leaning strict
+- [Jamaica](https://atomicspallation.github.io/Radrulemap/#JM): Unclear, open
+- [Japan](https://atomicspallation.github.io/Radrulemap/#JP): Free to collect
+- [Jersey](https://atomicspallation.github.io/Radrulemap/#JE): Unclear, leaning free
+- [Jordan](https://atomicspallation.github.io/Radrulemap/#JO): Unclear, leaning strict
+- [Kazakhstan](https://atomicspallation.github.io/Radrulemap/#KZ): Unclear, leaning strict
+- [Kenya](https://atomicspallation.github.io/Radrulemap/#KE): Unclear, open
+- [Kiribati](https://atomicspallation.github.io/Radrulemap/#KI): No guidance found
+- [Kosovo](https://atomicspallation.github.io/Radrulemap/#XK): Unclear, leaning strict
+- [Kuwait](https://atomicspallation.github.io/Radrulemap/#KW): Unclear, leaning free
+- [Kyrgyzstan](https://atomicspallation.github.io/Radrulemap/#KG): Unclear, leaning strict
+- [Laos](https://atomicspallation.github.io/Radrulemap/#LA): Unclear, leaning strict
+- [Latvia](https://atomicspallation.github.io/Radrulemap/#LV): Allowed with conditions
+- [Lebanon](https://atomicspallation.github.io/Radrulemap/#LB): Unclear, leaning strict
+- [Lesotho](https://atomicspallation.github.io/Radrulemap/#LS): Unclear, leaning strict
+- [Liberia](https://atomicspallation.github.io/Radrulemap/#LR): Unclear, open
+- [Libya](https://atomicspallation.github.io/Radrulemap/#LY): Unclear, leaning strict
+- [Liechtenstein](https://atomicspallation.github.io/Radrulemap/#LI): Allowed with conditions
+- [Lithuania](https://atomicspallation.github.io/Radrulemap/#LT): Unclear, leaning strict
+- [Luxembourg](https://atomicspallation.github.io/Radrulemap/#LU): Unclear, leaning strict
+- [Macau](https://atomicspallation.github.io/Radrulemap/#MO): Unclear, open
+- [Madagascar](https://atomicspallation.github.io/Radrulemap/#MG): Unclear, leaning strict
+- [Malawi](https://atomicspallation.github.io/Radrulemap/#MW): Unclear, leaning strict
+- [Malaysia](https://atomicspallation.github.io/Radrulemap/#MY): Unclear, leaning strict
+- [Maldives](https://atomicspallation.github.io/Radrulemap/#MV): Unclear, open
+- [Mali](https://atomicspallation.github.io/Radrulemap/#ML): Unclear, leaning strict
+- [Malta](https://atomicspallation.github.io/Radrulemap/#MT): Unclear, open
+- [Marshall Islands](https://atomicspallation.github.io/Radrulemap/#MH): No guidance found
+- [Martinique](https://atomicspallation.github.io/Radrulemap/#MQ): Free to collect
+- [Mauritania](https://atomicspallation.github.io/Radrulemap/#MR): Unclear, leaning free
+- [Mauritius](https://atomicspallation.github.io/Radrulemap/#MU): Unclear, leaning strict
+- [Mayotte](https://atomicspallation.github.io/Radrulemap/#YT): Free to collect
+- [Mexico](https://atomicspallation.github.io/Radrulemap/#MX): Unclear, leaning strict
+- [Micronesia](https://atomicspallation.github.io/Radrulemap/#FM): No guidance found
+- [Moldova](https://atomicspallation.github.io/Radrulemap/#MD): Unclear, leaning strict
+- [Monaco](https://atomicspallation.github.io/Radrulemap/#MC): Unclear, open
+- [Mongolia](https://atomicspallation.github.io/Radrulemap/#MN): Unclear, leaning strict
+- [Montenegro](https://atomicspallation.github.io/Radrulemap/#ME): Unclear, open
+- [Morocco](https://atomicspallation.github.io/Radrulemap/#MA): Unclear, leaning free
+- [Mozambique](https://atomicspallation.github.io/Radrulemap/#MZ): Unclear, leaning strict
+- [Myanmar](https://atomicspallation.github.io/Radrulemap/#MM): Authorisation required
+- [Namibia](https://atomicspallation.github.io/Radrulemap/#NA): Authorisation required
+- [Nauru](https://atomicspallation.github.io/Radrulemap/#NR): No guidance found
+- [Nepal](https://atomicspallation.github.io/Radrulemap/#NP): Unclear, leaning strict
+- [Netherlands](https://atomicspallation.github.io/Radrulemap/#NL): Authorisation required
+- [New Caledonia](https://atomicspallation.github.io/Radrulemap/#NC): Unclear, leaning free
+- [New Zealand](https://atomicspallation.github.io/Radrulemap/#NZ): Authorisation required
+- [Nicaragua](https://atomicspallation.github.io/Radrulemap/#NI): Unclear, leaning strict
+- [Niger](https://atomicspallation.github.io/Radrulemap/#NE): Unclear, leaning strict
+- [Nigeria](https://atomicspallation.github.io/Radrulemap/#NG): Unclear, open
+- [North Korea](https://atomicspallation.github.io/Radrulemap/#KP): Unclear, leaning strict
+- [North Macedonia](https://atomicspallation.github.io/Radrulemap/#MK): Unclear, leaning free
+- [Northern Cyprus](https://atomicspallation.github.io/Radrulemap/#XN): Unclear, open
+- [Norway](https://atomicspallation.github.io/Radrulemap/#NO): Unclear, leaning strict
+- [Oman](https://atomicspallation.github.io/Radrulemap/#OM): Unclear, open
+- [Pakistan](https://atomicspallation.github.io/Radrulemap/#PK): Unclear, leaning strict
+- [Palau](https://atomicspallation.github.io/Radrulemap/#PW): No guidance found
+- [Palestine](https://atomicspallation.github.io/Radrulemap/#PS): Unclear, leaning strict
+- [Panama](https://atomicspallation.github.io/Radrulemap/#PA): Unclear, leaning strict
+- [Papua New Guinea](https://atomicspallation.github.io/Radrulemap/#PG): Unclear, open
+- [Paraguay](https://atomicspallation.github.io/Radrulemap/#PY): Unclear, leaning strict
+- [Peru](https://atomicspallation.github.io/Radrulemap/#PE): Unclear, leaning strict
+- [Philippines](https://atomicspallation.github.io/Radrulemap/#PH): Free to collect
+- [Poland](https://atomicspallation.github.io/Radrulemap/#PL): Authorisation required
+- [Portugal](https://atomicspallation.github.io/Radrulemap/#PT): Unclear, open
+- [Puerto Rico](https://atomicspallation.github.io/Radrulemap/#PR): Unclear, open
+- [Qatar](https://atomicspallation.github.io/Radrulemap/#QA): Unclear, leaning free
+- [Réunion](https://atomicspallation.github.io/Radrulemap/#RE): Free to collect
+- [Romania](https://atomicspallation.github.io/Radrulemap/#RO): Unclear, leaning strict
+- [Russia](https://atomicspallation.github.io/Radrulemap/#RU): Unclear, leaning strict
+- [Rwanda](https://atomicspallation.github.io/Radrulemap/#RW): Unclear, leaning strict
+- [Saint Kitts and Nevis](https://atomicspallation.github.io/Radrulemap/#KN): Unclear, open
+- [Saint Lucia](https://atomicspallation.github.io/Radrulemap/#LC): Unclear, open
+- [Saint Vincent and the Grenadines](https://atomicspallation.github.io/Radrulemap/#VC): No guidance found
+- [Samoa](https://atomicspallation.github.io/Radrulemap/#WS): No guidance found
+- [San Marino](https://atomicspallation.github.io/Radrulemap/#SM): Unclear, leaning weakly active only
+- [São Tomé and Príncipe](https://atomicspallation.github.io/Radrulemap/#ST): No guidance found
+- [Saudi Arabia](https://atomicspallation.github.io/Radrulemap/#SA): Unclear, leaning strict
+- [Senegal](https://atomicspallation.github.io/Radrulemap/#SN): Unclear, leaning free
+- [Serbia](https://atomicspallation.github.io/Radrulemap/#RS): Unclear, open
+- [Seychelles](https://atomicspallation.github.io/Radrulemap/#SC): Unclear, leaning strict
+- [Sierra Leone](https://atomicspallation.github.io/Radrulemap/#SL): Unclear, leaning strict
+- [Singapore](https://atomicspallation.github.io/Radrulemap/#SG): Authorisation required
+- [Slovakia](https://atomicspallation.github.io/Radrulemap/#SK): Unclear, leaning strict
+- [Slovenia](https://atomicspallation.github.io/Radrulemap/#SI): Unclear, leaning strict
+- [Solomon Islands](https://atomicspallation.github.io/Radrulemap/#SB): No guidance found
+- [Somalia](https://atomicspallation.github.io/Radrulemap/#SO): No guidance found
+- [Somaliland](https://atomicspallation.github.io/Radrulemap/#XS): Unclear, leaning strict
+- [South Africa](https://atomicspallation.github.io/Radrulemap/#ZA): Unclear, leaning strict
+- [South Korea](https://atomicspallation.github.io/Radrulemap/#KR): Free to collect
+- [South Ossetia](https://atomicspallation.github.io/Radrulemap/#XO): No guidance found
+- [South Sudan](https://atomicspallation.github.io/Radrulemap/#SS): Authorisation required
+- [Spain](https://atomicspallation.github.io/Radrulemap/#ES): Unclear, open
+- [Sri Lanka](https://atomicspallation.github.io/Radrulemap/#LK): Unclear, open
+- [Sudan](https://atomicspallation.github.io/Radrulemap/#SD): Unclear, leaning strict
+- [Suriname](https://atomicspallation.github.io/Radrulemap/#SR): Unclear, leaning free
+- [Sweden](https://atomicspallation.github.io/Radrulemap/#SE): Free to collect
+- [Switzerland](https://atomicspallation.github.io/Radrulemap/#CH): Allowed with conditions
+- [Syria](https://atomicspallation.github.io/Radrulemap/#SY): Unclear, leaning strict
+- [Taiwan](https://atomicspallation.github.io/Radrulemap/#TW): Authorisation required
+- [Tajikistan](https://atomicspallation.github.io/Radrulemap/#TJ): Unclear, leaning strict
+- [Tanzania](https://atomicspallation.github.io/Radrulemap/#TZ): Unclear, open
+- [Thailand](https://atomicspallation.github.io/Radrulemap/#TH): Unclear, leaning strict
+- [The Bahamas](https://atomicspallation.github.io/Radrulemap/#BS): No guidance found
+- [Timor-Leste](https://atomicspallation.github.io/Radrulemap/#TL): No guidance found
+- [Togo](https://atomicspallation.github.io/Radrulemap/#TG): Unclear, leaning strict
+- [Tonga](https://atomicspallation.github.io/Radrulemap/#TO): No guidance found
+- [Transnistria](https://atomicspallation.github.io/Radrulemap/#XT): Unclear, leaning strict
+- [Trinidad and Tobago](https://atomicspallation.github.io/Radrulemap/#TT): No guidance found
+- [Tunisia](https://atomicspallation.github.io/Radrulemap/#TN): Unclear, leaning strict
+- [Türkiye](https://atomicspallation.github.io/Radrulemap/#TR): Unclear, open
+- [Turkmenistan](https://atomicspallation.github.io/Radrulemap/#TM): Unclear, open
+- [Tuvalu](https://atomicspallation.github.io/Radrulemap/#TV): No guidance found
+- [Uganda](https://atomicspallation.github.io/Radrulemap/#UG): Unclear, leaning strict
+- [Ukraine](https://atomicspallation.github.io/Radrulemap/#UA): Unclear, leaning strict
+- [United Arab Emirates](https://atomicspallation.github.io/Radrulemap/#AE): Unclear, leaning strict
+- [United Kingdom](https://atomicspallation.github.io/Radrulemap/#GB): Free to collect
+- [United States](https://atomicspallation.github.io/Radrulemap/#US): Free to collect
+- [Uruguay](https://atomicspallation.github.io/Radrulemap/#UY): Unclear, leaning strict
+- [Uzbekistan](https://atomicspallation.github.io/Radrulemap/#UZ): Unclear, leaning strict
+- [Vanuatu](https://atomicspallation.github.io/Radrulemap/#VU): No guidance found
+- [Vatican City](https://atomicspallation.github.io/Radrulemap/#VA): No guidance found
+- [Venezuela](https://atomicspallation.github.io/Radrulemap/#VE): Unclear, leaning strict
+- [Vietnam](https://atomicspallation.github.io/Radrulemap/#VN): Unclear, leaning weakly active only
+- [Western Sahara](https://atomicspallation.github.io/Radrulemap/#EH): Unclear, leaning free
+- [Yemen](https://atomicspallation.github.io/Radrulemap/#YE): No guidance found
+- [Zambia](https://atomicspallation.github.io/Radrulemap/#ZM): Unclear, leaning strict
+- [Zimbabwe](https://atomicspallation.github.io/Radrulemap/#ZW): Unclear, open
