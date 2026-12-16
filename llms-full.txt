@@ -1,6 +1,6 @@
 # Radrulemap: radioactive mineral collecting rules by country
 
-Source: https://atomicspallation.github.io/Radrulemap/ · version 4.68 · last checked 15 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator.
+Source: https://atomicspallation.github.io/Radrulemap/ · version 4.69 · last checked 15 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator.
 
 ## European Union (Euratom) (EU)
 
