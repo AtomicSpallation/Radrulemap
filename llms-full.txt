@@ -1,6 +1,6 @@
 # Radrulemap: radioactive mineral collecting rules by country
 
-Source: https://atomicspallation.github.io/Radrulemap/ · version 4.69 · last checked 15 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator.
+Source: https://atomicspallation.github.io/Radrulemap/ · version 4.77 · last checked 17 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator.
 
 ## European Union (Euratom) (EU)
 
@@ -220,11 +220,13 @@ Aruba is a separate country within the Kingdom of the Netherlands.
 - Regulator: ARPANSA (model); state and territory regulators
 - Law: National Directory for Radiation Protection, 2nd edition (2021), para. 34(c) and Schedule 2 item 1(e); Tasmania Radiation Protection Regulations 2026, reg. 45; Queensland Radiation Safety Regulation 2021, s 92; South Australia Radiation Protection and Control Regulations 2022, Sch. 4 cl. 2(f)
 - Reliability: Medium (National model rules (states implement))
-- Last checked: 2026-12-15
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits. Rules are set by each state and territory. The national model exempts geological specimens giving no more than 5 µGy per hour at 10 cm when used for teaching or display; Tasmania and Queensland follow it, and South Australia accepts either condition.[2,5,6,7]
 
-Tasmania’s exemption (5 µSv per hour at 10 cm, as a teaching sample or geological specimen) expressly covers possession and storage.[2] Queensland exempts mineral samples giving 5 µGy per hour or less at 10 cm that are used for teaching or display.[6] South Australia exempts a sample that is under 5 µGy per hour at 10 cm or is used for teaching or display.[7] The national model also excludes unmodified natural radioactivity in most raw materials, without a number.[5] Other states’ rules were not checked. The federal law covers only federal agencies.[1]
+The exemption, word for word: The national model, Schedule 2 item 1(e), exempts “a geological sample that contains radioactive material, if: it emits radiation at a level not more than 5 micrograys per hour, measured at a distance of 10 cm from its surface, and it is being used as a sample in teaching or for display as a geological specimen”.[5] The states set their own versions: (1) Tasmania, regulation 45: a sample that “does not cause an ambient dose equivalent rate or a directional dose equivalent rate of more than 5 microsieverts in any one hour at 10 centimetres from the surface of the sample” and “is used as a sample in teaching or as a geological specimen”; its “use, acquisition, possession, storage and disposal” are exempt.[2] (2) Queensland, section 92: a mineral sample is exempt if “it emits radiation at a level not more than 5 micrograys per hour, measured at a distance of 10cm from its surface; and it is being used … as a sample in teaching; or … for display as a geological specimen”.[6] (3) South Australia, Schedule 4 clause 2(f): “a geological sample that contains radioactive material, if the sample … emits radiation at a level not more than 5 micrograys an hour, measured at a distance of 10 cm from its surface; or … is being used as a sample in teaching or for display as a geological specimen”.[7]
+
+The national model also excludes unmodified natural radioactivity in most raw materials, without a number.[5] Other states’ rules were not checked. The federal law covers only federal agencies.[1]
 
 Sources (numbers in brackets in the text refer to these):
 1. [ARPANSA RPS 6](https://www.arpansa.gov.au/sites/default/files/legacy/pubs/rps/rps6.pdf)
@@ -419,9 +421,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Minister responsible for health
 - Law: Radiation Act 1972, ss. 1, 2
 - Reliability: Medium (Law text)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed for weak minerals. Only material above about 74 Bq per gram counts as radioactive; above that, keeping it needs a licence from the minister unless exempt.[1]
+
+The exemption, word for word: Section 1 defines a radioactive substance as any substance which “consists of or contains any radioactive chemical element whether natural or artificial and whose specific activity exceeds 0.002 of a microcurie of parent radioactive chemical element per gramme of substance” (0.002 microcurie is 74 Bq).[1]
 
 Whether a specimen is above 74 Bq/g depends on its measured activity. No prescribed exemptions were found.[1,2] Breaking the rule can bring a $10,000 fine and confiscation.[1] A 2026 amendment to the Act moved health-provider registration elsewhere and did not change the licensing of radioactive substances.[3]
 
@@ -688,9 +692,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Canadian Nuclear Safety Commission (CNSC)
 - Law: Nuclear Substances and Radiation Devices Regulations, SOR/2000-207, s. 5(1)(f)
 - Reliability: High (Federal regulation)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits. No licence is needed for material containing up to 10 kg of natural uranium or thorium in a calendar year that isn’t used for its radiation properties, and a mineral collection is normally far below that.[1]
+
+The exemption, word for word: Section 5(1)(f) reads: “A person may carry on any of the following activities without a licence: … possess, transfer, use or abandon material that contains not more than 10 kg of depleted uranium, natural uranium or natural thorium in any calendar year and that is not used for its radiation properties.”[1]
 
 The 10 kg estimate depends on the size of the collection.[1] Health Canada’s guidelines cover natural radioactive material in industry.[2,3]
 
@@ -994,9 +1000,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Sundhedsstyrelsen, Strålebeskyttelse (SIS)
 - Law: Radiation Protection Act (LBK 902/2026); BEK 1384/2025 §1(6); BEK 1385/2025 Annex 4
 - Reliability: High (Explicit exemption)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. Danish rules on geological samples apply only where keeping them matters for radiation protection, which in practice means very strong or very large collections; below set concentration values they don’t apply at all.[1,2]
+
+The exemption, word for word: For geological samples above the Annex 4 value, the rules apply “only if the possession, storage or handling of the geological samples is of radiation protection significance”.[1]
 
 The rule is in Executive Order 1384/2025 §1(6), in force since January 2026; the concentration values are in Annex 4 of Executive Order 1385/2025.[1,2] The underlying law is the Radiation Protection Act, consolidated as LBK 902/2026.[4] The order doesn’t say when a collection becomes significant for radiation protection. Separate guidance covers mineral samples in schools.[3]
 
@@ -1320,9 +1328,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (formerly ASN / IRSN)
 - Law: Code de la santé publique; Code de la défense, arts. R1333-1, R1333-11; Order of 27 December 2022, arts. 1, 5
 - Reliability: High (Official guidance + law text)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. You can keep radioactive minerals at home without any radiation-safety declaration.[1] If a specimen is rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more), France also expects a yearly report to the government; this is paperwork, not a permit, and does not affect whether owning it is legal.[5–7]
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 France’s radiation-safety expert body (IRSN, now part of ASNR) says owning radioactive minerals needs no declaration, for private people and museums alike; it still advises keeping your exposure low.[1] Separately, France’s nuclear-materials rules count uranium and thorium ore as material to be accounted for.[5] Ore below 0.1% uranium or 3% thorium is left out (for monazite: below 10% thorium and 0.1% uranium), judged by measured content, not by the mineral’s name.[6] Anyone holding richer ore, up to 100 kg of uranium or 200 kg of thorium, files a yearly accounting report; there is no minimum amount.[7] A 2025 talk at the French radiation-protection society’s congress called this an often-missed rule.[8] The regulator ASNR inspects museums and other institutions.[2] This entry is about keeping specimens; collecting in the field, selling and shipping have their own rules.
 
@@ -1345,9 +1355,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (French nuclear safety and radiation protection authority)
 - Law: French Code de la santé publique (applies in the overseas departments)
 - Reliability: Medium (Follows France)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.
 
@@ -1455,13 +1467,15 @@ Sources (numbers in brackets in the text refer to these):
 - Rating: Allowed with conditions
 - Link: https://atomicspallation.github.io/Radrulemap/#DE
 - Regulator: BfS (federal); Land authorities enforce
-- Law: StrlSchG 2018 §§4, 42, 80; StrlSchV 2018
+- Law: StrlSchG 2018 §§3(2) no. 3, 4, 42, 80; StrlSchV 2018
 - Reliability: High (Law text + official BfS reply)
-- Last checked: 2026-12-10
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits. Natural minerals you don’t use for their radioactivity are not licensed radioactive material, so you can keep a collection at home as long as other people’s yearly dose from it stays below 1 mSv.[1,4]
 
-This is the ‘purpose test’ in § 4 of the Radiation Protection Act; the federal radiation office BfS confirmed in an official reply that private possession is not regulated and that the KomNet guidance still applies.[1,4] Radon gas and gamma radiation are the main concerns, so storing specimens sensibly is advisable.[1,2] You can carry your own specimens into or out of Germany without a permit if the 1 mSv limit for others is met, and cleaning dirt off them for private use is not regulated.[1] Minerals worn on the body must also stay below the limits for the eye lens (15 mSv a year) and skin (50 mSv a year). A radiation-law reform passed in November 2026 does not change these rules.[3]
+The exemption, word for word: Section 3(2) number 3 of the Act says that a substance’s activity may be disregarded “if, in the case of a substance of natural origin that is not used because of its radioactivity, as nuclear fuel or to produce nuclear fuel, it is not subject to supervision under the Atomic Energy Act, this Act or an ordinance issued under this Act”.[4]
+
+This is the ‘purpose test’ in § 3(2) number 3 of the Radiation Protection Act; the federal radiation office BfS confirmed in an official reply that private possession is not regulated and that the KomNet guidance still applies.[1,4] Radon gas and gamma radiation are the main concerns, so storing specimens sensibly is advisable.[1,2] You can carry your own specimens into or out of Germany without a permit if the 1 mSv limit for others is met, and cleaning dirt off them for private use is not regulated.[1] Minerals worn on the body must also stay below the limits for the eye lens (15 mSv a year) and skin (50 mSv a year). A radiation-law reform passed in November 2026 does not change these rules.[3]
 
 Consumer and other items: Consumer goods with added radioactivity, such as uranium glass: owning them privately is not regulated, but using and displaying them should keep others’ dose around 10 µSv a year. Buying from a licensed German seller is fine; having them sent by a dealer abroad needs a BAFA permit, while bringing them in your own luggage for private use is exempt. Smoke detectors with radioactive sources and check sources above the exemption limits don’t belong in private hands; for a binding assessment, ask your state’s radiation authority.
 
@@ -1471,7 +1485,8 @@ Sources (numbers in brackets in the text refer to these):
 1. [KomNet Q&A (NRW)](https://www.komnet.nrw.de/_sitetools/dialog/12369)
 2. [Saxony brochure: radiation protection in schools, incl. minerals](https://publikationen.sachsen.de/bdb/artikel/12100/documents/38037)
 3. [Radiation-law reform passed Nov 2026 (Bundestag text)](https://dserver.bundestag.de/brd/2026/0700-26.pdf)
-4. Official reply from the federal radiation office BfS (not published; ask atomicspallation on Reddit or Instagram)
+4. [StrlSchG § 3 (definition of radioactive substances)](https://www.gesetze-im-internet.de/strlschg/__3.html)
+5. Official reply from the federal radiation office BfS (not published; ask atomicspallation on Reddit or Instagram)
 
 ## Ghana (GH)
 
@@ -1580,9 +1595,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (French nuclear safety and radiation protection authority)
 - Law: French Code de la santé publique (applies in the overseas departments)
 - Reliability: Medium (Follows France)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.
 
@@ -1719,9 +1736,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Radiation Board; Department of Health (Radiation Health Division)
 - Law: Radiation Ordinance (Cap. 303), ss. 2, 7, 8, 15
 - Reliability: Medium (Law text)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed for weak minerals. Only material above 75 Bq of the parent element per gram counts as radioactive; above that, possessing it needs a Radiation Board licence.[1]
+
+The exemption, word for word: Section 2 defines a radioactive substance as “any substance which consists of or contains any radioactive chemical element whether natural or artificial and whose specific activity exceeds 75 becquerels of parent radioactive chemical element per gram of substance”.[1]
 
 The law’s list of radioactive minerals includes monazite, thorite and thorianite.[2] Imports need a licence, and Customs can seize unlicensed parcels.[3] Prospecting or mining any uranium or thorium mineral in Hong Kong needs a licence whatever its activity.[1] Breaches can bring a HK$50,000 fine and up to 2 years in prison.[1]
 
@@ -1966,9 +1985,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Nuclear Regulation Authority
 - Law: Act on the Regulation of Nuclear Source Material, Nuclear Fuel Material and Reactors
 - Reliability: Medium (Law thresholds + university radiation-safety guidance)
-- Last checked: 2026-12-15
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. A normal collection needs no permit: notification is needed only to use uranium or thorium material above 370 Bq/g when three times the uranium plus the thorium exceeds 900 g, and a collection is normally far below that.[2,3]
+
+The exemption, word for word: Article 44 of the Enforcement Order says: “The limits prescribed by Cabinet Order under Article 57-7(1)(iii) of the Act are 74 becquerels per gram for radioactivity concentration (370 becquerels per gram for solid nuclear source material), and, for the quantity of uranium or thorium, 900 grams as the total of three times the amount of uranium plus the amount of thorium.”[6]
 
 These are limits for notifying use, not for owning; buying, selling and importing are separate questions.[2] Osaka University’s safety manual says simply holding small amounts such as mineral specimens in a laboratory or similar setting is no problem.[4]
 
@@ -1978,6 +1999,7 @@ Sources (numbers in brackets in the text refer to these):
 3. [NRA pamphlet: nuclear source and fuel material (incl. uranium ore)](https://www.nra.go.jp/data/000374383.pdf)
 4. [Osaka University (JWRI) safety manual: nuclear source material](https://joint.jwri.osaka-u.ac.jp/pdf/anzenmanual_all.pdf#page=211)
 5. [NRA guidance on notification thresholds](https://www.nra.go.jp/data/000376472.pdf#page=4)
+6. [Reactor Regulation Act Enforcement Order, Article 44 (e-Gov)](https://laws.e-gov.go.jp/law/332CO0000000324)
 
 ## Jersey (JE)
 
@@ -2160,9 +2182,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: State Environmental Service (Radiation Safety Centre)
 - Law: Law on Radiation Safety and Nuclear Safety; Cabinet Regulation No. 65 of 28 Jan 2021, para. 3.9
 - Reliability: Medium (Law text)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits. A private person can keep natural mineral specimens without notifying the regulator, even above the concentration limit, if they haven’t been processed to raise their radioactivity and the total dose to anyone stays at or below 1 mSv a year.[1,4]
+
+The exemption, word for word: Paragraph 3.9 exempts “a natural radioactive material the specific radioactivity of which exceeds the exceptional limit indicated in Annex 1 to this Regulation if such material has not been specifically processed in order to increase its specific radioactivity, and in performing activities with such material, the total dose of ionising radiation received by one person does not exceed 1 millisievert (mSv) per year”.[1]
 
 The rule is in Cabinet Regulation 65/2021, para. 3.9, and such activities are also excluded from the general registration duty (para. 7.6).[1,4] Unlike in many countries, the 1 mSv test is itself the exemption, so no authority has to approve it. It means the yearly dose a person gets from the whole collection; a dose-rate reading on one rock can’t show it. The general rules are in the Law on Radiation Safety and Nuclear Safety, amended in 2026.[2,3] No regulator statement on collections was found.
 
@@ -2254,9 +2278,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Office of Economic Affairs (radiation protection at workplaces); Office of Environmental Protection (contact)
 - Law: Swiss Radiation Protection Ordinance (StSV), art. 10(f), applied through the 2010 Liechtenstein–Switzerland agreement, Annexes 1–2
 - Reliability: Medium (Law text (treaty))
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits, under the same rule as Switzerland: no licence is needed if the collection holds less than 10 g of natural thorium and less than 100 g of natural uranium in total, or if its radioactivity is below 1 Bq/g.[2] The limits count the uranium and thorium inside the specimens, not the weight of the rocks.
+
+The exemption, word for word: Article 10(f) of the Swiss ordinance exempts from licensing “the handling of mineral and rock collections with a specific activity below the NORM clearance limits, or if they contain less than 10 g natural thorium or 100 g natural uranium”; the Swiss health office reads this as both limits together.[2]
 
 Liechtenstein applies the Swiss Radiation Protection Ordinance through a treaty with Switzerland; the treaty leaves out only letters a–d of its Article 10, so the exemption for mineral collections (letter f) applies here too.[2] The Office of Economic Affairs licenses and supervises radiation protection in businesses where workers need protection.[2] Which office handles private collections is not stated; for questions, the air and radiation section of the Office of Environmental Protection is a possible contact.[4] The Swiss authority’s storage and handling advice is described under Switzerland.
 
@@ -2466,9 +2492,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (French nuclear safety and radiation protection authority)
 - Law: French Code de la santé publique (applies in the overseas departments)
 - Reliability: Medium (Follows France)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.
 
@@ -2520,9 +2548,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (French nuclear safety and radiation protection authority)
 - Law: French Code de la santé publique (applies in the overseas departments)
 - Reliability: Medium (Follows France)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.
 
@@ -3124,9 +3154,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Philippine Nuclear Research Institute (PNRI); PhilATOM once set up
 - Law: CPR Part 2, Licensing of Radioactive Materials and Radiation Facilities, Rev. 01 (Official Gazette, 12 September 2022), s. 7.3; Republic Act 12305 (2025), ss. 14, 48, 51, 60
 - Reliability: Medium (Regulation (US-modelled))
-- Last checked: 2026-12-15
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed, for now. Importing, owning or possessing unrefined, unprocessed ore specimens needs no licence as long as you don’t refine or process them; this exemption lasts only until the new regulator, PhilATOM, issues its own rules.[1,2]
+
+The exemption, word for word: Section 7.3 reads: “Except as indicated, any person is exempt from the requirements for a license set forth in this Part to the extent that such person imports, exports, receives, possesses, uses, transfers, owns or acquires unrefined and unprocessed ore containing source material; provided, however, that no person shall refine or process such ore except as authorized to do so in a specific license issued by the PNRI pursuant to the regulations in this Part.”[1]
 
 The ore exemption has no size or grade cap; the separate 0.05% limit applies only to chemical mixtures, compounds, solutions and alloys.[1] The 2025 PhilATOM law bans possessing radioactive material without its authorisation unless exempted, with up to 5 years in prison and fines from ₱5 million, but existing PNRI licences and rules stay in force until it replaces them.[2] In November 2026 PhilATOM was still not operational, so this entry needs rechecking once it issues licensing rules.[3]
 
@@ -3224,9 +3256,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: ASNR (French nuclear safety and radiation protection authority)
 - Law: French Code de la santé publique (applies in the overseas departments)
 - Reliability: Medium (Follows France)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.
+
+The exemption, word for word: The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]
 
 As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.
 
@@ -3649,16 +3683,18 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: Nuclear Safety and Security Commission (NSSC)
 - Law: Nuclear Safety Act, arts. 2, 45, 52; Enforcement Decree arts. 4, 71, 77; Enforcement Rule art. 56; Act on Safety Control of Radiation around Living Environment, arts. 9, 29
 - Reliability: Medium (Law text)
-- Last checked: 2026-12-15
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. Notification is needed only to use solid uranium or thorium material above 370 Bq/g when three times the uranium plus the thorium also exceeds 900 g; the rule is about use, and the law sets no separate possession licence for such material.[1,7]
+
+The exemption, word for word: Article 56(2) of the Enforcement Rule says: “‘Nuclear source material of the type and quantity prescribed by Ordinance of the Prime Minister’ in Article 52(1)2 of the Act means material whose radioactivity concentration is 74 becquerels per gram or less (370 becquerels per gram for solid nuclear source material), or in which three times the amount of uranium plus the amount of thorium totals 900 grams or less.”[1]
 
 A mineral collection normally holds far less than 300 g of uranium, so it falls under the exemption (our estimate; it depends on the collection).[7] Registration under the living-environment radiation law applies only to those who mine, import, export, sell or process raw materials.[2] A physical-protection law punishes handling nuclear material without authority only where it endangers people or property.[3]
 
 Consumer and other items: Since 2019, monazite and other radioactive raw materials may not be used in products worn on or near the body, such as beds, pillows and jewellery.[2,5]
 
 Sources (numbers in brackets in the text refer to these):
-1. [Nuclear Safety Act (NHIS law page)](https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=435&SEQ_HISTORY=28003)
+1. [Nuclear Safety Act Enforcement Rule (NHIS law page)](https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=435&SEQ_HISTORY=28003)
 2. [Living Environment Radiation Safety Act (Wikisource)](https://ko.wikisource.org/wiki/%EC%83%9D%ED%99%9C%EC%A3%BC%EB%B3%80%EB%B0%A9%EC%82%AC%EC%84%A0_%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95)
 3. [Act on Physical Protection and Radiological Emergency (English, KLRI)](https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=72680)
 4. [Act on Protective Action Guidelines against Radiation in the Natural Environment (NSSC, English)](https://www.nssc.go.kr/attach/namo/files/000001/20191206162649451_NUX5LF5G.pdf)
@@ -3783,9 +3819,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: SSM (Strålsäkerhetsmyndigheten)
 - Law: Strålskyddslagen 2018:396; SSMFS 2018:4 §6
 - Reliability: High (Explicit exemption)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. The key licensing and notification rules don’t apply to unprocessed mineral samples kept in a geological collection; processing a sample removes the exemption.[1]
+
+The exemption, word for word: § 6 exempts anyone who: (1) handles lightweight concrete made from alum shale, (2) handles soil or rock masses, (3) possesses, stores or non-physically handles rödfyr (burnt alum shale) or phosphogypsum, (4) handles unprocessed mineral specimens in a geological collection, (5) handles household or decorative ceramics, (6) handles water filters in a private household.[1]
 
 The exemption is in the radiation authority’s regulation SSMFS 2018:4, § 6, in force since 2018.[1,2] For unwanted radioactive objects, SSM gives advice, and private individuals can apply for limited financial support towards disposal; each application is judged individually.[5]
 
@@ -3807,9 +3845,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: BAG (FOPH)
 - Law: Radiation Protection Act (StSG); Radiation Protection Ordinance (StSV), art. 10(f) and Annex 2; BAG factsheet ‘Radioaktive Mineralien’ V1.1 (8 July 2025)
 - Reliability: High (Law text + official factsheet)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed with limits. You can keep a mineral collection at home without a licence if it holds less than 10 g of natural thorium and less than 100 g of natural uranium in total, or if its radioactivity is below 1 Bq/g.[1,4] The limits count the uranium and thorium inside the specimens, not the weight of the rocks.
+
+The exemption, word for word: Article 10(f) of the ordinance exempts from licensing “the handling of mineral and rock collections with a specific activity below the NORM clearance limits, or if they contain less than 10 g natural thorium or 100 g natural uranium”; the health office’s factsheet reads this as both limits together.[1,4]
 
 Above those amounts you need a licence from the Federal Office of Public Health (BAG).[1] Below them, the BAG still recommends simple precautions: keep specimens in a closed display case or cabinet out of reach of children, young people and pregnant women, label containers ‘radioaktiv’ or with the radiation symbol, don’t handle them bare-handed, don’t grind, cut or polish them, and air the room regularly.[1] In areas open to the public, such as exhibitions, the dose rate must not exceed 2.5 µSv/h.[1] The BAG recommends that sellers tell buyers about the rules, even for material that needs no licence.[1] A 2026 amendment to the Radiation Protection Act deals mainly with radium-contaminated sites, not with these mineral rules.[3]
 
@@ -4178,9 +4218,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: EA / NRW / SEPA / NIEA (environment); HSE and HSENI (workplaces)
 - Law: EPR 2016; EASR 2018 (Scotland); RSA 1993 (N. Ireland); IRR 2017; IRR (Northern Ireland) 2017
 - Reliability: High (Official government guidance)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. Official guidance for England, Wales and Northern Ireland, and separate guidance for Scotland, say collecting and displaying geological specimens is outside the radioactive-substances law, because the doses are trivial.[1]
+
+The exemption, word for word: Guidance paragraph 2.16 says that “the collection, preparation and display of geological specimens which contain naturally occurring radioactive material (NORM)” is an example of activities that, “for the purposes of this legislation, … do not involve radioactive material or radioactive waste”.[1]
 
 The guidance for England, Wales and Northern Ireland also says these environmental rules don’t apply to private individuals.[1] Workplace rules still apply to dealers and museums: the Ionising Radiations Regulations 2017 in Great Britain and the Northern Ireland version of 2017.[2] Shipping specimens follows transport rules. A 2013 museum paper explains how to manage radioactive specimens safely.[3,4]
 
@@ -4199,9 +4241,11 @@ Sources (numbers in brackets in the text refer to these):
 - Regulator: NRC (federal); state radiation programmes
 - Law: 10 CFR 40.13(b)
 - Reliability: High (Federal regulation)
-- Last checked: 2026-12-13
+- Last checked: 2026-12-17
 
 Keeping a specimen at home: Allowed. The federal regulator NRC exempts anyone who possesses, buys or trades unrefined and unprocessed ore, as long as they don’t refine or process it, so mineral specimens need no federal licence.[1,3]
+
+The exemption, word for word: 10 CFR 40.13(b) reads: “Any person is exempt from the regulations in this part and from the requirements for a license set forth in section 62 of the act to the extent that such person receives, possesses, uses, or transfers unrefined and unprocessed ore containing source material; provided, that, except as authorized in a specific license, such person shall not refine or process such ore.”[1]
 
 States regulate other natural radioactive material.[3] 2026 proposals to change the NRC’s exemptions don’t touch the ore exemption.[5,6] The National Park Service has guidance on caring for radioactive minerals in collections.[4]
 
