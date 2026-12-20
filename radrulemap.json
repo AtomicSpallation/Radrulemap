@@ -1,8 +1,8 @@
 {
  "name": "Radrulemap: radioactive mineral collecting rules by country",
  "url": "https://atomicspallation.github.io/Radrulemap/",
- "version": "4.77",
- "dateModified": "2026-12-17",
+ "version": "4.78",
+ "dateModified": "2026-12-20",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "note": "Hobby research by atomicspallation. Data licensed CC BY 4.0 (credit Radrulemap). Not legal advice; check the linked sources and the national regulator.",
  "levels": {
@@ -4458,19 +4458,19 @@
   {
    "code": "IT",
    "name": "Italy",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L2",
+   "ratingLabel": "Allowed with conditions",
    "notNewestLaw": false,
    "regulator": "ISIN / regions / ministries",
-   "law": "D.Lgs. 101/2020, art. 44, Annex XI points 2, 5, 6; Ministry of Industry decrees of 15 December 1970 and 7 March 1973",
-   "homePossession": "Unclear, probably needs permission. Anyone, private people included, who holds uranium and thorium ores or other nuclear materials in any quantity must report them within 5 days and keep accounts through the regulator ISIN.[3,4] Older ministry exemptions remain for raw materials and ores held outside nuclear installations, but even exempt holders must still send the information.[3]",
-   "exemptionText": null,
-   "summary": "The 1973 exemption covers substances in the form of metal, alloys, chemical compounds, mixtures, solutions or gas with up to 10 kg of natural or depleted uranium or thorium in total, or up to 0.05% by weight even above 10 kg; whether a raw mineral counts as one of these forms is unresolved.[5] In October 2025 ISIN reminded holders of special fissile materials, source materials, ores and nuclear fuels to register and report through its STRIMS system; it doesn’t mention private collectors.[4] Which specimens count as ‘ore’ depends on an average concentration set under EU law.[3] Trading ores needs ministry authorisation.[3] Separately, the 2025 EU safeguards regulation requires holders of ores and source material to report them to the European Commission.[2]",
+   "law": "Legislative Decree (D.Lgs.) 101/2020, art. 44(6), Annex XI points 2, 5, 6; Ministry of Industry decree of 15 December 1970, arts. 1 and 3; decree of 7 March 1973",
+   "homePossession": "Allowed with limits. Italy’s regulator ISIN confirmed in an official reply that minerals containing no more than 10 kg of natural uranium or thorium in total are exempt from the reporting obligation, under the 1970 ministry decree kept in force by Article 44(6) of Legislative Decree 101/2020.[3,6]",
+   "exemptionText": "ISIN says that under Article 1 of the decree of 15 December 1970, exempt from the reporting obligation are, among others, “minerals that do not contain in total more than 10 kg of natural uranium or thorium”.[6]",
+   "summary": "ISIN also recommends not keeping possibly radioactive specimens in closed or poorly ventilated rooms where people spend long periods, such as bedrooms or offices, to limit radon build-up, and storing them in closed containers so dust can’t spread.[6] Trading ores is covered separately by Article 3 of the 1970 decree.[6] Which specimens count as ‘ore’ depends on an average concentration set under EU law.[3] In October 2025 ISIN reminded holders of special fissile materials, source materials, ores and nuclear fuels to register and report through its STRIMS system; it doesn’t mention private collectors.[4] Separately, the 2025 EU safeguards regulation requires holders of ores and source material to report them to the European Commission.[2]",
    "consumerItems": null,
    "disposal": "Not found",
-   "reliability": "Low to medium",
-   "basis": "Law text + regulator FAQ",
-   "lastChecked": "2026-12-15",
+   "reliability": "High",
+   "basis": "Law text + official ISIN reply",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#IT",
    "sources": [
     {
@@ -4502,6 +4502,12 @@
      "label": "Ministry decree of 7 March 1973 (Gazzetta Ufficiale no. 101, 18 April 1973)",
      "url": "https://www.gazzettaufficiale.it/eli/gu/1973/04/18/101/sg/pdf#page=12",
      "published": true
+    },
+    {
+     "n": 6,
+     "label": "Official reply from the regulator ISIN",
+     "url": null,
+     "published": false
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -4864,24 +4870,24 @@
    "law": "Decree-Law No. 131 of 1977 regulating the use of ionising radiation, arts. 1–2; Ministerial Decision No. 552 of 2003, art. 2, Annex II; Ministerial Decision No. 454 of 2023 (security of radioactive sources)",
    "homePossession": "Unclear, probably allowed. Possessing a radioactive substance needs a Ministry of Public Health licence, but the 2003 regulation excludes radiation from raw materials at their natural concentrations, separately from its 74 Bq/g limit; whether that covers high-grade specimens kept at home is unconfirmed.[1,2]",
    "exemptionText": null,
-   "summary": "The 1977 law defines a radioactive substance by a threshold of 0.002 microcuries, given in the 2003 regulation as 74 Bq/g, and requires a licence to import, export, possess, buy, sell or transport one.[1,2] The 2003 regulation also excludes the practices and sources in its Annex II.[2] The 2023 security decision defines ‘nuclear materials’ as excluding natural ores, but its ‘radioactive materials’ definition has no threshold.[3] The Ministry of Health runs a service for reporting radioactive sources.[5]",
+   "summary": "Decree-Law 131/1977, Articles 1–2, defines a radioactive substance using a threshold above 0.002 µCi/g (74 Bq/g) and requires a licence to possess a substance covered by that definition. Article 2 of Ministerial Decision 552/2003 separately excludes material below 74 Bq/g and radiation from radioactive substances in raw materials at their natural concentrations.[1,2] The 2003 regulation also excludes the practices and sources in its Annex II.[2] The 2023 security decision defines ‘nuclear materials’ as excluding natural ores, but its ‘radioactive materials’ definition has no threshold.[3] The Ministry of Health runs a service for reporting radioactive sources.[5]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text (in Kuwait’s IAEA report)",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#KW",
    "sources": [
     {
      "n": 1,
      "label": "Decree-Law 131/1977, arts. 1–2 (Kuwait national report to the IAEA, App. III)",
-     "url": "https://www.iaea.org/sites/default/files/21/07/national_report_of_kuwait_for_the_8th_review_meeting.pdf#page=13",
+     "url": "https://www.iaea.org/sites/default/files/21/07/national_report_of_kuwait_for_the_8th_review_meeting.pdf#page=14",
      "published": true
     },
     {
      "n": 2,
      "label": "Decision 552/2003, art. 2 (national report, App. IV)",
-     "url": "https://www.iaea.org/sites/default/files/national_report_of_kuwait_for_the_8th_review_meeting.pdf#page=20",
+     "url": "https://www.iaea.org/sites/default/files/national_report_of_kuwait_for_the_8th_review_meeting.pdf#page=19",
      "published": true
     },
     {
@@ -7459,12 +7465,12 @@
    "law": "Decree-Law 31 of 2002 on radiation protection, art. 6; Executive Regulations (Decree 4 of 2003), arts. 2, 3, 7, 8",
    "homePossession": "Unclear, probably allowed. Possessing radioactive materials needs a licence, but the rules exclude radiation from raw materials at their natural concentrations; whether that covers high-grade specimens kept at home is unconfirmed.[1,2]",
    "exemptionText": null,
-   "summary": "The rules do cover practices with natural sources that raise doses above set limits.[1] A separate exemption for low-risk practices or sources is available on request.[1] Qatar is updating its nuclear law, and a 2026 committee decision still relies on the 2002 law and 2003 regulations.[4,5]",
+   "summary": "The rules do cover practices with natural sources that raise doses above set limits.[1] A separate exemption for low-risk practices or sources is available on request.[1] Qatar is updating its nuclear law, and a 2026 committee decision still relies on the 2002 law and 2003 regulations.[4,5] The Radiation Protection Department says possession or use of sources meeting its published exemption criteria ‘does not require a licence or any action to be taken with the Radiation Protection Department’.[6]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#QA",
    "sources": [
     {
@@ -7495,6 +7501,12 @@
      "n": 5,
      "label": "Radiation Protection Committee decision (2026, Al Meezan)",
      "url": "https://www.almeezan.qa/ClarificationsNoteDetails.aspx?id=21224&language=ar#page=1",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Radiation Protection Department guidelines on sources exempt from licensing",
+     "url": "https://www.mecc.gov.qa/English/About/Departments/Minister/Undersecretary/AssistantUndersecretary/PublishingImages/pages/Radiation-Control-Department/Radiation%20Protection%20Department%20Guidelines%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%86%D8%AC%D9%84%D8%B4.pdf#page=1",
      "published": true
     }
    ],

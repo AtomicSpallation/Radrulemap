@@ -1,6 +1,6 @@
 # Radrulemap
 
-> Country-by-country rules on owning a private collection of radioactive minerals (uranium and thorium minerals such as uraninite/pitchblende, autunite, torbernite, monazite). 227 countries and territories plus the EU, each with a rating, the regulator, the laws and links to primary sources. Hobby research by atomicspallation, last checked 17 Dec 2026 (version 4.77). Not legal advice.
+> Country-by-country rules on owning a private collection of radioactive minerals (uranium and thorium minerals such as uraninite/pitchblende, autunite, torbernite, monazite). 227 countries and territories plus the EU, each with a rating, the regulator, the laws and links to primary sources. Hobby research by atomicspallation, last checked 20 Dec 2026 (version 4.78). Not legal advice.
 
 When citing, link the country directly: https://atomicspallation.github.io/Radrulemap/#XX (ISO 3166-1 alpha-2 code, e.g. https://atomicspallation.github.io/Radrulemap/#DE for Germany), and point readers to the primary sources listed in each entry.
 
@@ -14,12 +14,12 @@ When citing, link the country directly: https://atomicspallation.github.io/Radru
 ## Ratings
 
 - Free to collect: 15 countries
-- Allowed with conditions: 5 countries
+- Allowed with conditions: 6 countries
 - Weakly active only: 2 countries
 - Unclear, leaning free: 20 countries
 - Unclear, leaning weakly active only: 3 countries
 - Unclear, open: 46 countries
-- Unclear, leaning strict: 92 countries
+- Unclear, leaning strict: 91 countries
 - Authorisation required: 11 countries
 - No guidance found: 33 countries
 
@@ -138,7 +138,7 @@ When citing, link the country directly: https://atomicspallation.github.io/Radru
 - [Ireland](https://atomicspallation.github.io/Radrulemap/#IE): Unclear, leaning strict
 - [Isle of Man](https://atomicspallation.github.io/Radrulemap/#IM): Unclear, leaning free
 - [Israel](https://atomicspallation.github.io/Radrulemap/#IL): Unclear, leaning strict
-- [Italy](https://atomicspallation.github.io/Radrulemap/#IT): Unclear, leaning strict
+- [Italy](https://atomicspallation.github.io/Radrulemap/#IT): Allowed with conditions
 - [Jamaica](https://atomicspallation.github.io/Radrulemap/#JM): Unclear, open
 - [Japan](https://atomicspallation.github.io/Radrulemap/#JP): Free to collect
 - [Jersey](https://atomicspallation.github.io/Radrulemap/#JE): Unclear, leaning free
