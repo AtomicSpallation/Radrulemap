@@ -1,8 +1,8 @@
 {
  "name": "Radrulemap: radioactive mineral collecting rules by country",
  "url": "https://atomicspallation.github.io/Radrulemap/",
- "version": "4.78",
- "dateModified": "2026-12-20",
+ "version": "4.94",
+ "dateModified": "2026-12-22",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "note": "Hobby research by atomicspallation. Data licensed CC BY 4.0 (credit Radrulemap). Not legal advice; check the linked sources and the national regulator.",
  "levels": {
@@ -362,15 +362,15 @@
    "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "Autoridad Regulatoria Nuclear (ARN)",
-   "law": "Ley 24.804; Norma AR 10.1.1; Guía AR 6 (exemption levels) and Guía AR 8 (clearance levels, 2019)",
-   "homePossession": "Unclear. The regulator’s exemption and clearance guides are written for licensed businesses, and whether a private collection counts as one was not found.[1,3]",
+   "law": "Ley 24.804; Norma AR 10.1.1 Rev. 4, requirements 11–12; Guía AR 6 Rev. 1 (exemption levels) and Guía AR 8 Rev. 1 (clearance levels)",
+   "homePossession": "Unclear. The regulator exempts practices or sources where no one is expected to get more than 10 µSv a year, but no federal or provincial rule on raw specimens kept at home was found.[4]",
    "exemptionText": null,
-   "summary": "Guide AR 8 sets 1 Bq/g for releasing natural material that is already under control; Guide AR 6 sets the levels for exempting activities in the first place.[1,3] Neither is a limit for private possession, and the guides are not binding.[2]",
+   "summary": "Exemption of practices and sources is separate from clearance of materials, which uses the same dose test.[4] Guide AR 6 gives non-binding exemption values for moderate amounts (under a tonne) in certain practices, and excludes import, export and sale of radioactive materials.[3] Guide AR 8 gives 1 Bq/g for each uranium- or thorium-chain radionuclide and 10 Bq/g for potassium-40 for releasing natural material used in regulated practices.[1] Neither guide sets a limit for home collections. The regulator has no legal authority over industrial natural radioactive material, except uranium mining and processing in the nuclear fuel cycle; for other natural material its role is advisory.[5,6]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Regulatory guides",
-   "lastChecked": "2026-12-13",
+   "basis": "Regulation + guides",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#AR",
    "sources": [
     {
@@ -390,6 +390,30 @@
      "label": "Guía AR 6 Rev. 1 (exemption levels)",
      "url": "https://desafiospublicos.argentina.gob.ar/sites/default/files/gr6-r1_0.pdf",
      "published": true
+    },
+    {
+     "n": 4,
+     "label": "Norma AR 10.1.1 Rev. 4, requirements 11–12",
+     "url": "https://www.argentina.gob.ar/sites/default/files/10-1-1_r4.pdf",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "IAEA regulatory review of Argentina (NORM outside ARN’s remit)",
+     "url": "https://www.iaea.org/sites/default/files/documents/review-missions/final_irrs_report_argentina_rev1.pdf#page=21",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "ARN Publication 2/23 on natural radioactive material (2023)",
+     "url": "https://www.argentina.gob.ar/arn/publicacion-interna-223-recomendaciones-para-el-control-de-las-actividades-que-utilizan",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Ley 24.804 (National Nuclear Activity Law)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24804-42924/actualizacion",
+     "published": true
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -402,14 +426,14 @@
    "notNewestLaw": false,
    "regulator": "Armenian Nuclear Regulatory Authority (ANRA)",
    "law": "Law on Safe Utilization of Atomic Energy for Peaceful Purposes (consolidated), arts. 3, 18; Government Decision 1219-N (2006), para. 3(e), Table 1-1; Decision 1792-N (2004), paras. 4–6; Decision 745-N (nuclear material storage)",
-   "homePossession": "Unclear, probably needs permission. Natural solid material with no more than 1 Bq/g of each uranium- or thorium-chain radionuclide (10 Bq/g for K-40) is outside the radiation safety standards; above that, storage needs a licence, and the current law gives such licences only to legal entities.[1,2,3]",
+   "homePossession": "Unclear, probably needs permission. Natural solid material with no more than 1 Bq/g of each uranium- or thorium-chain radionuclide (10 Bq/g for K-40) is outside the radiation safety standards.[2] Storing radioactive material at or above the clearance levels needs a licence, and the current law gives such licences only to legal entities.[1,3]",
    "exemptionText": null,
-   "summary": "Storage below the exemption levels needs no licence; the older storage procedure still lists individuals as applicants, but the current law limits storage licences to legal entities.[1,3] The law counts natural uranium and thorium as ‘nuclear material’, which has its own storage procedure, and how the regulator classifies ordinary ore specimens is unconfirmed.[1,4] An import licence is only granted to someone who already holds a use or storage licence.[1]",
+   "summary": "The 1 Bq/g and 10 Bq/g values are in Decision 1219-N, paragraph 3(e) and Table 1-1, and paragraph 3(f) gives a formula for mixtures.[2] Paragraph 3(a) separately exempts solid material in moderate amounts, up to one tonne, whose activity is below the Table 1 levels.[2] Decision 1792-N, paragraphs 4–6, requires a licence for storing radioactive material at or above the clearance levels and none below them.[3] Article 18(1.1) of the law lets only legal entities store nuclear material, radioactive material or devices containing it (Article 18(1)(b)–(d)), although the older storage procedure still lists individuals as applicants (paragraph 7(b)).[1,3] The law counts natural uranium and thorium as ‘nuclear material’, which has its own storage procedure, and how these rules apply to an ore specimen, including whether it counts as nuclear material, is unconfirmed.[1,4] An import licence is only granted to someone who already holds a use or storage licence.[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text and government decisions (official texts)",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#AM",
    "sources": [
     {
@@ -604,15 +628,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "State Agency for Nuclear and Radiological Activity Regulation",
-   "law": "Law No. 423-IQ on radiation safety of the population (consolidated), arts. 10, 15; Law No. 475-VQD of 30 December 2016; Law No. 565-IIQ (2003) on items restricted in civil circulation, item 6",
+   "law": "Law No. 423-IQ on radiation safety of the population (consolidated), arts. 10, 15; Law No. 475-VQD of 30 December 2016; Law No. 565-IIQ (2003) on items restricted in civil circulation, item 6; Law No. 678-IQ on environmental protection, art. 44(1); Criminal Code, art. 226.1",
    "homePossession": "Unclear, probably needs permission. Producing, transporting, storing and using radioactive materials must follow procedures set by the competent authority, and radioactive substances are on the list of items that need special permission; whether natural specimens count was not found.[1,3]",
    "exemptionText": null,
-   "summary": "A 2016 amendment removed the earlier ‘state monopoly’ wording and gave burial of radioactive waste to the competent authority.[1,2] Ionising-radiation sources, including radioactive substances, need special permission for civil circulation; the exception is for apparatus for household or medical use.[3] The law’s natural-radionuclide article is about radon and building materials.[1] No collector-specific threshold was found.",
+   "summary": "A 2016 amendment removed the earlier ‘state monopoly’ wording and gave burial of radioactive waste to the competent authority.[1,2] Ionising-radiation sources, including radioactive substances, need special permission for civil circulation; the exception is for apparatus for household or medical use.[3] The law’s natural-radionuclide article is about radon and building materials.[1] Article 44(1) of the Law on Environmental Protection requires citizens as well as organisations to follow the rules for storing radioactive substances.[7] Under Article 226.1 of the Criminal Code, unlawfully acquiring or storing radioactive materials can be punished with corrective labour for up to two years or up to three years in prison.[8] Whether ordinary natural mineral specimens count as regulated radioactive material is unconfirmed, and no collector threshold was found.[9]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text (consolidated, Azerbaijani)",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#AZ",
    "sources": [
     {
@@ -650,6 +674,24 @@
      "label": "Decree 42 on special permits (FAOLEX)",
      "url": "https://leap.unep.org/en/countries/az/national-legislation/ministerial-decree-no-42-special-permit-scientific-and",
      "published": true
+    },
+    {
+     "n": 7,
+     "label": "Law No. 678-IQ on environmental protection, art. 44 (e-qanun)",
+     "url": "https://frameworks.e-qanun.az/3/c_f_3852.html",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "Criminal Code, art. 226 (e-qanun)",
+     "url": "https://e-qanun.az/framework/46947",
+     "published": true
+    },
+    {
+     "n": 9,
+     "label": "State Agency for Regulation of Nuclear and Radiological Activity (official page)",
+     "url": "https://fhn.gov.az/en/ministry/bodies/state-agency-for-regulation-of-nuclear-and-radiological-activity",
+     "published": true
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -657,35 +699,65 @@
   {
    "code": "BH",
    "name": "Bahrain",
-   "rating": "L3",
-   "ratingLabel": "Unclear, open",
+   "rating": "L3s",
+   "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Supreme Council for Environment",
-   "law": "Law No. 7 of 2022 on the Environment; Supreme Council for Environment radiation decisions (2024–2026)",
-   "homePossession": "Unclear. Radiation activity that could expose people above the dose limits needs a licence, and licences require a company registration, so private holders are not clearly addressed.[1,3]",
+   "law": "Law No. 7 of 2022 on the Environment, arts. 2, 50, 53, 59; Supreme Council for Environment Decisions 3 and 4 of 2026",
+   "homePossession": "Unclear, probably needs permission. The Environment Law bans storing or using ionising radioactive materials and sources without a licence from the Supreme Council for Environment, and it applies to individuals as well as companies; whether ordinary mineral specimens count is unverified.[1]",
    "exemptionText": null,
-   "summary": "Minerals are not mentioned. 2026 decisions set exposure limits and exemptions.[2]",
+   "summary": "Permanent storage of such materials is allowed only at sites the Council approves (Article 59).[1] The licence service for facilities and activities requires an active company commercial registration.[3] The separate approval service for using radiation sources asks for a commercial registration only for commercial use.[4] Neither service page addresses keeping specimens at home. 2026 decisions set exposure limits for workers and the public (Decision 3) and list waste that can be disposed of without prior permission (Decision 4).[6] For disposal only, Decision 4 exempts natural material with up to 1 Bq/g of each uranium- or thorium-chain radionuclide and 10 Bq/g of potassium-40.[5]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "News reports + government service pages",
-   "lastChecked": "2026-12-10",
+   "basis": "Law text + government service pages",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#BH",
    "sources": [
     {
      "n": 1,
-     "label": "News report (GDN)",
-     "url": "https://www.gdnonline.com/Details/1396319",
+     "label": "Environment Law No. 7 of 2022, arts. 2, 50, 59 (Ministry of Legal Affairs, Arabic)",
+     "url": "https://mola.gov.bh/MediaManager/Media/Documents/Laws/Batch6/L0722(AR).pdf",
      "published": true
     },
     {
      "n": 2,
+     "label": "Environment Law No. 7 of 2022 (Legislation and Legal Opinion Commission, Arabic)",
+     "url": "https://lloc.gov.bh/Legislation/HTM/K0722",
+     "published": true
+    },
+    {
+     "n": 3,
+     "label": "Government service: licence for facilities and activities with radiation sources",
+     "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=3636",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Government service: approval to use radiation sources",
+     "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1683",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Decision 4/2026 on waste exempt from disposal permits, Table 3 (Official Gazette)",
+     "url": "https://faolex.fao.org/docs/pdf/bah246535.pdf#page=20",
+     "published": true
+    },
+    {
+     "n": 6,
      "label": "FAOLEX: Resolutions 3 and 4 of 2026 (exposure limits, exempt waste)",
      "url": "https://leap.unep.org/en/countries/bh/national-legislation?page=40",
      "published": true
     },
     {
-     "n": 3,
+     "n": 7,
+     "label": "News report (GDN)",
+     "url": "https://www.gdnonline.com/Details/1396319",
+     "published": true
+    },
+    {
+     "n": 8,
      "label": "Daily Tribune: new radiation licensing rules",
      "url": "https://www.newsofbahrain.com/bahrain/132108.html",
      "published": true
@@ -880,15 +952,15 @@
    "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "Radiation Safety and Security Office",
-   "law": "Radiation Safety and Security Act 2020 (No. 31), ss. 2, 3, 11, 12, 38, 41",
-   "homePossession": "Unclear. Natural radioactive material is covered and activities need a licence, but possession is not itself listed as an activity, and no exemptions were found.[1]",
+   "law": "Radiation Safety and Security Act 2020 (No. 31), ss. 2, 3, 11, 12, 38, 41, 81",
+   "homePossession": "Unclear. The 2020 Act takes effect only once the Minister sets a date by order in the Gazette, and no such order was found.[1] As written, natural radioactive material is covered and activities need a licence, but possession is not itself listed as an activity.[1]",
    "exemptionText": null,
-   "summary": "Anyone planning an activity must notify the regulator, which decides within seven days whether a licence is needed.[1] Fines go up to BZ$100,000.[1]",
+   "summary": "A ‘practice’ means activity that adds or increases exposure.[1] Anyone planning an activity must notify the regulator, which decides within seven days whether a licence is needed (section 11).[1] Exemptions can be set by regulation (section 41(5)), and none were found.[1] Doing an activity without a licence can bring a fine of BZ$100,000 on summary conviction (section 38).[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#BZ",
    "sources": [
     {
@@ -1023,34 +1095,40 @@
    "rating": "L3",
    "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
-   "regulator": "Autoridad Reguladora (under Law 1205; formerly IBTEN)",
-   "law": "Law No. 1205 (2019) on peaceful applications of nuclear technology; Supreme Decree 5290 (11 Dec 2024), Regulation No. 1 on radiological safety and protection, arts. 2, 3, 8, 25, 37",
-   "homePossession": "Unclear. Activities with radiation sources must be reported and authorised, but the listed activities (supply, transport, medical, industrial, teaching and research use, mining) don’t include private collections; selling specimens arguably does count.[1,2]",
+   "regulator": "Autoridad de Fiscalización de Electricidad y Tecnología Nuclear (AETN)",
+   "law": "Law No. 1205 (2019), arts. 4, 54–56, 59–60; Supreme Decree 5290 (11 Dec 2024), Regulation No. 1 on radiological safety and protection, arts. 3, 8, 25",
+   "homePossession": "Unclear. Storing or selling radiation sources counts as a regulated activity that must be notified and generally authorised, but no authorisation is needed where notification is enough or the source is exempt; no exemption rule or regulator view on private specimens was found.[1,2]",
    "exemptionText": null,
-   "summary": "Exemptions are left to the regulator’s rules, not yet found.[1,3]",
-   "consumerItems": "Consumer products with radioactive material on the market can be inspected and pulled.[1]",
+   "summary": "Natural uranium in ore or ore residues is not ‘nuclear material’ under the law (Article 4(24)), but the separate rules on radioactive material can still apply (Article 4(25)).[1,2] The regulation lists planned-exposure activities such as producing and transporting radioactive material and medical, industrial and research use, plus any other activity the regulator specifies; home collections are not listed (Article 8).[3,4] Importing or exporting nuclear materials needs authorisation (Article 56).[1,2]",
+   "consumerItems": "Consumer products with radioactive material on the market can be inspected and isolated (Regulation 1, Article 25).[3,4]",
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Regulation text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#BO",
    "sources": [
     {
      "n": 1,
-     "label": "Supreme Decree 5290",
-     "url": "https://www.lexivox.org/norms/BO-RE-DS-N5290-1.html",
+     "label": "Law No. 1205 (2019), official text (AETN)",
+     "url": "https://aetn.gob.bo/wp-content/uploads/2026/05/LEY-No-1205-de-1o-de-agosto-de-2019.pdf",
      "published": true
     },
     {
      "n": 2,
-     "label": "Ley 1205 (2019) full text",
+     "label": "Law No. 1205, arts. 4, 54–56, 59–60 (Lexivox)",
      "url": "https://www.lexivox.org/norms/BO-L-N1205.html",
      "published": true
     },
     {
      "n": 3,
-     "label": "Reglamento N° 1 de Seguridad y Protección Radiológica (2024)",
-     "url": "https://www.lexivox.org//norms/BO-RE-DS-N5290-1.html",
+     "label": "Regulation No. 1 on radiological safety and protection (AETN)",
+     "url": "https://aetn.gob.bo/wp-content/uploads/2026/06/REGLAMENTO-1-SEGURIDAD-Y-PROTECCION-RADIOLOGICA.pdf",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Regulation No. 1 (Supreme Decree 5290), arts. 3, 8, 25 (Lexivox)",
+     "url": "https://www.lexivox.org/norms/BO-RE-DS-N5290-1.html",
      "published": true
     }
    ],
@@ -1177,21 +1255,21 @@
    "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "ANSN (National Nuclear Safety Authority, split from CNEN by Law 14.222/2021)",
-   "law": "Law 14.222/2021, arts. 1, 6(V)(b)–(c), 14, 21, 34; Norma ANSN 3.01 (2025), art. 4; CNEN import/export rules for nuclear minerals",
-   "homePossession": "Unclear. The regulator ANSN licenses possession of ores and minerals containing uranium or thorium, but its basic standard excludes soils and rocks with unmodified natural radionuclides, and whether that covers collected specimens is unconfirmed.[2,5]",
+   "law": "Law 14.222/2021, arts. 6(V)(b)–(c), 14, 21; Norma ANSN 3.01 (2025), art. 4; Norma ANSN 4.01; ANSN Resolutions 5/2025 and 21/2026 (fine amounts)",
+   "homePossession": "Unclear. The law gives the regulator ANSN power to license possession of nuclear ores and materials and of radioactive sources and materials, but its basic standard excludes soils and rocks with unmodified natural radionuclides; no ANSN view on collected specimens kept at home was found.[2,5]",
    "exemptionText": null,
-   "summary": "The standard also excludes materials below 1 Bq/g for the uranium and thorium series and 10 Bq/g for potassium-40.[5] Every import or export of minerals with uranium or thorium needs regulator approval.[1] Penalties include fines of R$5,000 to R$100 million and seizure.[2] Since August 2025, ANSN has taken over the regulator role from CNEN.[3]",
+   "summary": "The standard also excludes materials below 1 Bq/g for the uranium and thorium series and 10 Bq/g for potassium-40.[5] A separate standard covers possession, use and storage at mining and industrial facilities.[6] Importing or exporting nuclear ores and minerals with associated uranium or thorium that are of interest to nuclear energy needs ANSN authorisation.[1] Sanctions include fines and forfeiture of seized material (Articles 14 and 21); the fine range is adjusted for inflation each year and will be R$6,236.73 to R$124,724,859.22 from 1 January 2027.[2,8,9] ANSN has taken over regulation and oversight from CNEN, which keeps research and promotion.[7]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text + regulator web page",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#BR",
    "sources": [
     {
      "n": 1,
-     "label": "CNEN import/export page",
-     "url": "https://www.gov.br/cnen/pt-br/assunto/radioprotecao-e-seguranca-nuclear/exportacao-e-importacao-de-materias-primas-e-minerais",
+     "label": "ANSN service: import and export of nuclear ores and minerals",
+     "url": "https://www.gov.br/ansn/pt-br/servicos/importacoes-e-exportacoes/materias-primas-e-minerais",
      "published": true
     },
     {
@@ -1222,6 +1300,24 @@
      "n": 6,
      "label": "Norma ANSN 4.01 (mining and industrial facilities)",
      "url": "https://www.gov.br/cnen/pt-br/acesso-rapido/normas/grupo-4/ansn-4-01-requisitos-de-seguranca-e-protecao-radiologica-para-instalacoes-minero-industriais.pdf#page=2",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "ANSN: takeover of regulation from CNEN (2026)",
+     "url": "https://www.gov.br/ansn/pt-br/assuntos/noticias/2026/criacao-da-ansn-marca-nova-etapa-para-a-seguranca-nuclear-e-o-desenvolvimento-tecnologico-do-brasil",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "ANSN Resolution 5/2025: fines adjusted from 2026",
+     "url": "https://www.gov.br/ansn/pt-br/assuntos/noticias/2025/ansn-atualiza-valores-da-tlc-e-das-multas-administrativas-aplicaveis-ao-setor-nuclear-para-vigencia-a-partir-de-2026",
+     "published": true
+    },
+    {
+     "n": 9,
+     "label": "ANSN Resolution 21/2026: fine range from 2027 (Diário Oficial)",
+     "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=515&pagina=97",
      "published": true
     }
    ],
@@ -1713,16 +1809,16 @@
    "rating": "L3y",
    "ratingLabel": "Unclear, leaning weakly active only",
    "notNewestLaw": false,
-   "regulator": "Comisión Chilena de Energía Nuclear (CCHEN)",
-   "law": "Ley 16.319, art. 8; Ley 18.302 (Nuclear Safety Law), art. 3; Decreto 323/1974 (licensing regulation)",
-   "homePossession": "Unclear, probably allowed for weak minerals. The licensing decree exempts natural material below 370 Bq/g, but the Nuclear Safety Law separately defines radioactive material as above about 74 Bq/g, and buying, selling or swapping uranium or thorium minerals needs CCHEN approval regardless.[1,2,3]",
+   "regulator": "Comisión Chilena de Energía Nuclear (CCHEN); regional health authorities",
+   "law": "Ley 16.319, art. 8; Ley 18.302 (Nuclear Safety Law), arts. 3, 16 bis; Decreto 323/1974 (licensing regulation), arts. 2–3; Decreto 133/1984 (sanitary authorisations), arts. 4, 6",
+   "homePossession": "Unclear, probably allowed for weak minerals. The 1974 licensing decree exempts natural material below 370 Bq/g, but a 1984 health decree requires sanitary authorisation to possess or store radioactive substances, defined as above 74 Bq/g.[3,5]",
    "exemptionText": null,
-   "summary": "The decree requires a licence to acquire, possess, use or store radioactive material, with that 370 Bq/g exception for natural material; how it fits with the 74 Bq/g definition for a home collection was not confirmed.[2,3] Importing or exporting radioactive material needs CCHEN authorisation.[2] Since 2025 CCHEN must decide applications within set times.[4]",
+   "summary": "The licensing decree requires a licence to acquire, possess, use or store radioactive material, except natural material below 370 Bq/g (Articles 2–3).[3] The 1984 decree requires sanitary authorisation from the regional health authority for acquiring, possessing or storing radioactive substances (Article 4), and defines them as above 0.002 µCi/g, about 74 Bq/g (Article 6(b)), matching the Nuclear Safety Law.[2,5] The two rules overlap, and how specimens between 74 and 370 Bq/g kept at home are treated is unresolved. Buying, selling or swapping extracted natural atomic materials and their concentrates needs CCHEN approval (Law 16.319, Article 8); whether this covers every specimen with trace uranium or thorium is unconfirmed.[1] Importing or exporting radioactive material needs CCHEN authorisation.[2] Since February 2026 the Nuclear Safety Law sets maximum times for CCHEN decisions (Article 16 bis).[4,6]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#CL",
    "sources": [
     {
@@ -1747,6 +1843,18 @@
      "n": 4,
      "label": "La Tercera: Ley 21.770 deadlines",
      "url": "https://www.latercera.com/nacional/noticia/de-60-a-240-dias-la-advertencia-de-sociedades-por-plazos-aprobados-sobre-seguridad-nuclear-en-ley-de-permisologia/",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Decreto 133/1984 on sanitary authorisations, arts. 4 and 6",
+     "url": "https://isl.gob.cl/wp-content/uploads/2024/08/D.S.-N-133.pdf",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Ley 18.302, art. 16 bis: decision deadlines",
+     "url": "https://iura.cl/ley-seguridad-nuclear/16-bis",
      "published": true
     }
    ],
@@ -1836,19 +1944,19 @@
   {
    "code": "CO",
    "name": "Colombia",
-   "rating": "L3",
-   "ratingLabel": "Unclear, open",
+   "rating": "L3f",
+   "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Ministry of Mines and Energy; Colombian Geological Service (SGC)",
-   "law": "Resolución 90874 of 2014 (as amended by 41226 of 2016), arts. 2, 4, 15–17",
-   "homePossession": "Unclear. No radiation source may be held without the required notification or authorisation, and the weakest category (5) needs only notification; whether mineral collections fall in that category was never stated.[1,3,6]",
+   "law": "Resolución 181434 of 2002 (radiation protection regulation), arts. 5, 22; Resolución 90874 of 2014 (as amended by 41226 of 2016), arts. 4, 17; Ley 2603 of 2026, arts. 5, 21–23, 81–83; Penal Code (Ley 599 of 2000), art. 363",
+   "homePossession": "Unclear, probably allowed. The radiation protection regulation excludes the unmodified concentration of radionuclides in most raw materials, and its rules on possessing and storing sources don’t apply to excluded exposures (Resolución 181434, Articles 5(3) and 22).[7] Whether this covers high-grade specimens or larger collections is unconfirmed.",
    "exemptionText": null,
-   "summary": "A 2026 nuclear law created a new agency (ANSN); it counts possession as an activity needing authorisation unless exempt, and the older rules still apply until it issues its own.[2,5]",
+   "summary": "The 2014 licensing rules refer back to that regulation for notification and authorisation (Article 4).[1,8] Category 5, the weakest source category, needs only notification, but raw mineral specimens are not automatically in that category (Article 17).[6,8] A 2026 nuclear law created a new agency (ANSN); it counts possession as an activity needing prior authorisation unless exempt, and the older rules stay in force until the agency issues its own (Articles 5(2), 21, 82–83).[2,9] The Penal Code punishes possessing or storing radioactive material without the required permission with 32–108 months in prison and a fine (Article 363); no ruling on collectors was found.[10]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Regulation text",
-   "lastChecked": "2026-12-15",
+   "basis": "Regulation text + law",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#CO",
    "sources": [
     {
@@ -1885,6 +1993,30 @@
      "n": 6,
      "label": "SGC: category 5 sources need only notification",
      "url": "https://www2.sgc.gov.co/Direcciones-Tecnicas/AsuntosNucleares/Paginas/Empleo-o-tenencia-de-fuentes-categoria-5.aspx",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Resolución 181434 of 2002, radiation protection regulation, arts. 5 and 22",
+     "url": "https://normas.cra.gov.co/Gestor/docs/resolucion_minminas_181434_2002.htm",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "Resolución 90874 of 2014, arts. 4 and 17",
+     "url": "https://normas.cra.gov.co/gestor/docs/resolucion_minminas_90874_2014.htm",
+     "published": true
+    },
+    {
+     "n": 9,
+     "label": "Ley 2603 of 2026, arts. 5, 21–23, 81–83",
+     "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/ley_2603_2026.htm",
+     "published": true
+    },
+    {
+     "n": 10,
+     "label": "Penal Code (Ley 599 of 2000), art. 363",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
      "published": true
     }
    ],
@@ -1978,12 +2110,12 @@
    "law": "Decreto Ejecutivo 44653-S, Reglamento sobre Protección y Seguridad Radiológica (2024, in force six months after publication), arts. 2, 5, 34, 162, 166",
    "homePossession": "Unclear. Storing a radiation source needs prior authorisation unless exempt, and the rules on natural radioactivity don’t settle home collections.[1]",
    "exemptionText": null,
-   "summary": "The rules apply to private people as well as companies, and very small amounts can be exempt under IAEA criteria.[1] Natural radioactivity below 1 Bq/g is handled as an existing situation, not a licensed activity.[1]",
+   "summary": "The rules apply to private people as well as companies.[1] Anyone who wants to use, handle or store radiation sources must apply for authorisation first (Article 34).[1] The regulator decides exemptions using the IAEA safety standard’s criteria, and unjustified practices are never exempted (Article 5).[1] Natural material with no more than 1 Bq/g of each uranium- or thorium-chain radionuclide and 10 Bq/g of potassium-40 is treated as an existing exposure situation (Article 162(3.3)), and the regulator identifies which natural-source activities need protective action (Article 166).[1] This does not create a general exemption for keeping specimens at home.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Regulation text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#CR",
    "sources": [
     {
@@ -2469,19 +2601,19 @@
   {
    "code": "EC",
    "name": "Ecuador",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3",
+   "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
-   "regulator": "Ministry of Energy and Mines (Subsecretaría de Control y Aplicaciones Nucleares)",
-   "law": "Ley Constitutiva de la CEEA (DS 3306, 1979), art. 5; Reglamento de Seguridad Radiológica (DS 3640, 1979)",
-   "homePossession": "Unclear, probably needs permission. The regulator controls ‘all activity’ related to radioactive minerals, and users of sources need a licence; the exemption list was not available.[1]",
+   "regulator": "Subsecretaría de Control y Aplicaciones Nucleares (SCAN), Ministerio de Ambiente y Energía",
+   "law": "Ley Constitutiva de la CEEA (DS 3306, 1979), art. 5; Reglamento de Seguridad Radiológica (DS 3640, 1979), art. 14, Annex 2",
+   "homePossession": "Unclear. The regulator controls ‘all activity’ related to radioactive minerals, and public or private institutions need express authorisation to receive, possess, use or transfer radioactive material; neither rule clearly covers an individual keeping specimens at home.[1,5]",
    "exemptionText": null,
-   "summary": "Monitoring natural radioactive material is listed as a licensed activity.[1] Importing radioactive material needs a licence.[3] A 2025 draft atomic energy law would create a new regulator; it was not found adopted.[4]",
+   "summary": "The 1979 regulation has an annex of activities that need no authorisation, but its table is only in the printed official gazette and was not found online.[1,5] Radiological monitoring of natural radioactive material is listed as a Category 3 practice; this is a monitoring activity, not keeping specimens.[1] Importing radioactive material needs a licence.[3] A 2025 draft atomic energy law would create a new regulator; it was not found adopted.[4]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Regulator guideline citing law",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#EC",
    "sources": [
     {
@@ -2507,6 +2639,18 @@
      "label": "News: draft Organic Law on Atomic Energy (2025)",
      "url": "https://www.teleamazonas.com/actualidad/noticias/politica/riesgos-ventajas-energia-nuclear-ecuador-gobierno-proyecto-ley-98922/",
      "published": true
+    },
+    {
+     "n": 5,
+     "label": "Reglamento de Seguridad Radiológica (DS 3640, 1979), art. 14",
+     "url": "https://www.celec.gob.ec/transelectric/wp-content/uploads/2024/06/Reglamento-Ley-de-Regimen.pdf#page=22",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "SCAN, Ministerio de Ambiente y Energía",
+     "url": "https://www.ambienteyenergia.gob.ec/subsecretaria-de-control-y-aplicaciones-nucleares-scan/",
+     "published": true
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -2518,45 +2662,57 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Egyptian Nuclear and Radiological Regulatory Authority (ENRRA)",
-   "law": "Law 7 of 2010 (amended by Law 211 of 2017 and Law 10 of 2026), art. 55; Executive Regulation, arts. 22, 34",
-   "homePossession": "Unclear, probably needs permission. Acquiring radioactive substances needs a licence from the regulator, and since 2026 importing, exporting or transporting any radioactive material also needs approval.[1,3,4]",
+   "law": "Law 7 of 2010 (amended by Law 211 of 2017 and Law 10 of 2026), arts. 3, 55, 56, 62, 62 bis; Executive Regulations (Prime Minister Decree 1326 of 2011)",
+   "homePossession": "Unclear, probably needs permission. Possessing or handling radiation sources, meaning materials that give off ionising radiation, needs a licence from ENRRA, and a private person may not hold them in a personal capacity (Article 62); whether a raw mineral specimen counts or can be exempted is unresolved.[1,2]",
    "exemptionText": null,
-   "summary": "The import rule matters for specimens bought abroad.[4] The part of the regulation on exemptions and natural materials could not be read.[1]",
+   "summary": "The law already required approval to import, export or transport radioactive material (Article 55); Law 10/2026 added customs release to that list.[2,3] A new Article 62 bis requires prior approval before a licensee changes who possesses or owns licensed radioactive material.[3] For the transport rules, Article 56(c) exempts natural materials and ores containing radionuclides that the authority has exempted.[2] The 2011 executive regulations were checked, but no general exemption or numerical threshold for home specimens was found.[4] The import rule matters for specimens bought abroad.[2,3]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Regulation text",
-   "lastChecked": "2026-12-08",
+   "basis": "Law text",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#EG",
    "sources": [
     {
      "n": 1,
-     "label": "Executive regulation of Law 7/2010",
-     "url": "https://radseclexis.stimson.org/wp-content/uploads/2023/01/818.08_Egypt_Executive-regulation-law-7-2010.pdf",
+     "label": "Law 7 of 2010 on nuclear and radiological activities, art. 62 (English)",
+     "url": "https://radseclexis.stimson.org/wp-content/uploads/2023/01/818.07_Egypt_Law-no-7-2010.pdf#page=36",
      "published": true
     },
     {
      "n": 2,
+     "label": "Law 7 of 2010, full Arabic text, arts. 3, 55, 56, 62",
+     "url": "https://lawyeregypt.net/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%a7%d9%84%d8%a3%d9%86%d8%b4%d8%b7%d8%a9-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d8%b4%d8%b9%d8%a7%d8%b9/",
+     "published": true
+    },
+    {
+     "n": 3,
+     "label": "Law 10/2026 amending Law 7/2010, full text (Al-Ahram, Arabic)",
+     "url": "https://gate.ahram.org.eg/News/5657782.aspx",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Executive Regulations, Prime Minister Decree 1326 of 2011 (English)",
+     "url": "https://radseclexis.stimson.org/wp-content/uploads/2023/01/818.08_Egypt_Executive-regulation-law-7-2010.pdf",
+     "published": true
+    },
+    {
+     "n": 5,
      "label": "ENRRA regulatory infrastructure (IAEA GNSSN)",
      "url": "https://gnssn.iaea.org/main/Knowledge%20Base%20Articles/ENRRA%20(Egypt)%20-%20Regulatory%20Infrastructure.pdf",
      "published": true
     },
     {
-     "n": 3,
+     "n": 6,
      "label": "Law 10/2026 amending Law 7/2010 (news)",
      "url": "https://www.egypttoday.com/Article/1/147272/President-El-Sisi-ratifies-amendments-to-Egypt%E2%80%99s-nuclear-and-radiological",
      "published": true
     },
     {
-     "n": 4,
+     "n": 7,
      "label": "Art. 55 change: import and transport approval (news, 2026)",
      "url": "https://scenenow.com/News/Handling-of-Radioactive-Materials-Tightened-Under-New-Amendments",
-     "published": true
-    },
-    {
-     "n": 5,
-     "label": "Law 10/2026 full text (Arabic)",
-     "url": "https://gate.ahram.org.eg/News/5657782.aspx",
      "published": true
     }
    ],
@@ -2569,15 +2725,15 @@
    "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Ministry of Health, Radiation Protection Directorate (Dirección de Protección Radiológica)",
-   "law": "Health Code art. 191 (as reformed by Decreto 406 of 2022); Reglamento Especial de Protección Radiológica y Seguridad Física (Decreto 16), arts. 1–4, 24, 26, 27",
-   "homePossession": "Unclear, probably allowed. The radiation regulation lists possession among activities needing prior authorisation, but excludes unmodified natural radioactivity in most raw materials; whether that covers mineral specimens is not confirmed.[1,5]",
+   "law": "Health Code art. 191 (as reformed by Decreto 406 of 2022); Executive Decree 16, Reglamento Especial de Protección Radiológica y Seguridad Física, arts. 3, 24, 26, 27; Legislative Decree 127 (2024), Nuclear Energy Law, arts. 1–2",
+   "homePossession": "Unclear, probably allowed. The radiation regulation lists possession among activities needing prior authorisation, but excludes the unmodified concentration of natural radionuclides in most raw materials (Article 3(a)); whether that covers high-grade specimens or larger home collections is unconfirmed.[1,6]",
    "exemptionText": null,
-   "summary": "Activities giving the public about 10 µSv a year or less are exempt.[1] A 2022 health-code reform made the Ministry of Health the authority for all radiation activities, including buying and selling.[3] The 2026 Nuclear Energy Law covers the nuclear fuel cycle, not private collections.[2,4]",
+   "summary": "A practice or source is exempt if it meets the IAEA exemption criteria or levels, or if the expected dose to any member of the public is about 10 µSv a year or less; for unlikely scenarios a limit of 1 mSv a year can apply instead (Article 24).[6] Otherwise, activities need notification and prior authorisation (Articles 26–27).[6] Decree 406 of 2022 reformed the Health Code to make the Ministry of Health the authority for all radiation activities, including buying and selling.[3] The 2024 Nuclear Energy Law, in force since 28 June 2026, covers the nuclear fuel cycle for energy generation and leaves other radiation sources with the Ministry of Health (Articles 1–2).[4,7]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Regulation text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#SV",
    "sources": [
     {
@@ -2608,6 +2764,18 @@
      "n": 5,
      "label": "Executive Decree 16 of 2024 (Diario Oficial)",
      "url": "https://www.diariooficial.gob.sv/seleccion/31340#page=36",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Executive Decree 16, radiation protection regulation (official text)",
+     "url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2024/08/1041AC.PDF",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Legislative Decree 127 (2024), Nuclear Energy Law (official text)",
+     "url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2024/10/10615E.PDF",
      "published": true
     }
    ],
@@ -2970,19 +3138,19 @@
   {
    "code": "FI",
    "name": "Finland",
-   "rating": "L3",
-   "ratingLabel": "Unclear, open",
+   "rating": "L1",
+   "ratingLabel": "Free to collect",
    "notNewestLaw": false,
    "regulator": "STUK",
    "law": "Nuclear Energy Act 775/2026 §§ 5, 19, 30, 34 (from 1 January 2027); Decree 1140/2026 § 7; Radiation Act 859/2018",
-   "homePossession": "Unclear. From 1 January 2027, qualifying uranium or thorium ore counts as nuclear material, but simply keeping an unprocessed specimen at home isn’t listed among the activities that need a licence or advance notification.[1,4] Operators, who can be private individuals, must keep records of nuclear material and report it to the regulator STUK, and STUK hasn’t said how a private collector should do that.[1]",
-   "exemptionText": null,
-   "summary": "What counts as ore: rock with an average of more than 0.1% natural uranium, more than 3% thorium, or more than 10% thorium for monazite, by weight; these figures set no weight limit for a collection.[1] Import and export: small amounts need advance notification to STUK instead of a licence, meaning under 10 kg of uranium or thorium at a time and under 50 kg a year coming in, and under 1 kg at a time and under 10 kg a year to the same country going out (exports only to Non-Proliferation Treaty countries).[1,2] STUK advises hobby collectors to take the radiation of even small uranium-mineral samples into account when handling and storing them.[3] The new Act replaces the 1987 Nuclear Energy Act.[5]",
+   "homePossession": "Free to collect. STUK says mineral collections need no licence under the new Nuclear Energy Act, as before, and private individuals don’t have to notify STUK about possessing or importing uranium or thorium.[6]",
+   "exemptionText": "STUK says the licence and notification procedure no longer applies to private individuals, so possessing and importing uranium or thorium needs no notification.[6]",
+   "summary": "What counts as ore: rock with an average of more than 0.1% natural uranium, more than 3% thorium, or more than 10% thorium for monazite, by weight.[1] Operators must give advance notification to STUK for small imports and exports, meaning under 10 kg of uranium or thorium at a time and under 50 kg a year coming in, and under 1 kg at a time and under 10 kg a year to the same country going out (exports only to Non-Proliferation Treaty countries); STUK says this procedure no longer applies to private individuals.[1,2,6] When a uranium- or thorium-bearing specimen is imported, STUK may give guidance and a statement to Customs.[6] STUK advises hobby collectors to take the radiation of even small uranium-mineral samples into account when handling and storing them.[3] The new Act, in force from 1 January 2027, replaces the 1987 Nuclear Energy Act.[5]",
    "consumerItems": "STUK supervises trade in consumer products.",
    "disposal": "Not found",
-   "reliability": "Medium",
-   "basis": "Law text",
-   "lastChecked": "2026-12-13",
+   "reliability": "High",
+   "basis": "Law text + official STUK reply",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#FI",
    "sources": [
     {
@@ -3014,6 +3182,12 @@
      "label": "Parliament’s reply: new Nuclear Energy Act passed (EV 110/2026)",
      "url": "https://www2.eduskunta.fi/pdf/EV+110/2026",
      "published": true
+    },
+    {
+     "n": 6,
+     "label": "Official reply from the regulator STUK",
+     "url": null,
+     "published": false
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -3026,14 +3200,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (formerly ASN / IRSN)",
    "law": "Code de la santé publique; Code de la défense, arts. R1333-1, R1333-11; Order of 27 December 2022, arts. 1, 5",
-   "homePossession": "Allowed. You can keep radioactive minerals at home without any radiation-safety declaration.[1] If a specimen is rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more), France also expects a yearly report to the government; this is paperwork, not a permit, and does not affect whether owning it is legal.[5–7]",
+   "homePossession": "Allowed. You can keep radioactive minerals at home without any radiation-safety declaration.[1] If a specimen is rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more), France may also expect a yearly report to the government; this would be paperwork, not a permit, and does not affect whether owning it is legal.[5–7]",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "France’s radiation-safety expert body (IRSN, now part of ASNR) says owning radioactive minerals needs no declaration, for private people and museums alike; it still advises keeping your exposure low.[1] Separately, France’s nuclear-materials rules count uranium and thorium ore as material to be accounted for.[5] Ore below 0.1% uranium or 3% thorium is left out (for monazite: below 10% thorium and 0.1% uranium), judged by measured content, not by the mineral’s name.[6] Anyone holding richer ore, up to 100 kg of uranium or 200 kg of thorium, files a yearly accounting report; there is no minimum amount.[7] A 2025 talk at the French radiation-protection society’s congress called this an often-missed rule.[8] The regulator ASNR inspects museums and other institutions.[2] This entry is about keeping specimens; collecting in the field, selling and shipping have their own rules.",
+   "summary": "France’s radiation-safety expert body (IRSN, now part of ASNR) says owning radioactive minerals needs no declaration, for private people and museums alike; it still advises keeping your exposure low.[1] Separately, France’s nuclear-materials rules count uranium and thorium ore as material to be accounted for.[5] Ore below 0.1% uranium or 3% thorium is left out (for monazite: below 10% thorium and 0.1% uranium), judged by measured content, not by the mineral’s name.[6] Anyone holding richer ore, up to 100 kg of uranium or 200 kg of thorium, may have to file a yearly accounting report; the rules set no minimum amount.[7] A 2025 talk at the French radiation-protection society’s congress called this an often-missed rule.[8] The regulator ASNR inspects museums and other institutions.[2] This entry is about keeping specimens; collecting in the field, selling and shipping have their own rules.",
    "consumerItems": null,
    "disposal": "ANDRA collects objects from private persons, free up to €5,000, collectors included",
    "reliability": "High",
    "basis": "Official guidance + law text",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#FR",
    "sources": [
     {
@@ -3095,14 +3269,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (French nuclear safety and radiation protection authority)",
    "law": "French Code de la santé publique (applies in the overseas departments)",
-   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.",
+   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) may also have to be reported once a year to the government, as in France; this would be paperwork, not a permit.",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
+   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The possible yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Follows France",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#GF",
    "sources": [
     {
@@ -3304,12 +3478,12 @@
    "law": "Law on Radiation Protection, Nuclear Safety and Security (No. 3284, adopted 16 June 2023; Chapter III on notification and authorisation in force 1 January 2026), arts. 1, 4, 15–22, 36, 71; Government Resolution No. 77 of 17 March 2025 (in force 1 June 2025)",
    "homePossession": "Unclear, probably needs permission. Under the law in force since 1 January 2026, every activity with radiation sources needs notification or authorisation unless excluded, and private people must comply like companies.[1]",
    "exemptionText": null,
-   "summary": "Natural uranium and thorium count as ‘source material’.[1] The notification route is only for state bodies; others need registration, a licence or a permit.[1] The exemption and clearance rules are in Government Resolution No. 77, in force since 1 June 2025 and replacing Resolution No. 450, but its annex values could not be read, so whether specimens are exempt is unknown.[4] Importing, exporting, transit or buying radioactive material within Georgia needs a separate permit.[1]",
+   "summary": "Natural uranium and thorium count as ‘source material’.[1] The notification route is only for state bodies; others need registration, a licence or a permit.[1] The exemption and clearance rules are in Government Resolution No. 77, in force since 1 June 2025 and replacing Resolution No. 450.[4] Its scope includes possessing and storing radioactive material (Article 2(1)(a)), and it excludes exempted or cleared sources and natural background radiation (Article 2(2)).[5] Annex 1, Table 1 sets levels of 10 Bq/g and 10,000 Bq each for uranium-235, uranium-238 and thorium-232 in moderate amounts of material, and Annex 1 gives a formula for mixtures.[6,7] Table 3 sets release levels for material with natural radionuclides: 1 Bq/g for each radionuclide in the uranium and thorium decay chains and 10 Bq/g for potassium-40.[6,8] Article 10(3)(a) uses the same 1 Bq/g and 10 Bq/g values for exposure from activities the regulation covers.[5] Whether these levels apply to a private mineral collection is unconfirmed. Importing, exporting, transit or buying radioactive material within Georgia needs a separate permit.[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Law text and government resolution (partly read)",
-   "lastChecked": "2026-12-15",
+   "basis": "Law text and full regulation with annexes",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#GE",
    "sources": [
     {
@@ -3338,8 +3512,26 @@
     },
     {
      "n": 5,
-     "label": "Resolution No. 77, full text with annexes (NATLEX, Georgian)",
+     "label": "Resolution No. 77, Articles 2 and 10 (NATLEX, Georgian)",
+     "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117866/GEO-117866.pdf#page=2",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Resolution No. 77, Annex 1: exemption and clearance criteria",
      "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117866/GEO-117866.pdf#page=54",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Resolution No. 77, Annex 1, Table 1",
+     "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117866/GEO-117866.pdf#page=63",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "Resolution No. 77, Annex 1, Table 3",
+     "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117866/GEO-117866.pdf#page=69",
      "published": true
     }
    ],
@@ -3495,19 +3687,19 @@
   {
    "code": "GR",
    "name": "Greece",
-   "rating": "L3",
-   "ratingLabel": "Unclear, open",
+   "rating": "L3f",
+   "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Greek Atomic Energy Commission (EEAE)",
    "law": "Presidential Decree 101/2018, art. 2(2)(a), Annex VII; Joint Ministerial Decision 45872/2019 (as amended), Annex I(A)(4)",
-   "homePossession": "Unclear. Greek radiation rules cover possession of radioactive material, and practices with natural radioactive material above 1 Bq/g each for the uranium-238 and thorium-232 series or 10 Bq/g for potassium-40 must be notified to the regulator EEAE unless registration applies.[7,8] Whether keeping specimens at home counts as such a practice is unresolved.",
-   "exemptionText": null,
-   "summary": "EEAE has brought seven industrial sectors into this system and sent its guidance to chambers of commerce, not to the public.[1,5] Its guidance on industrial waste from natural material says waste below 1 Bq/g can be released, 1–10 Bq/g needs further assessment, and above 10 Bq/g counts as radioactive waste.[1] No collector guidance was found.",
-   "consumerItems": null,
+   "homePossession": "Unclear, probably allowed. EEAE says collecting minerals with natural radioactivity usually falls outside regulatory control and needs no notification or approval, but it looks at practices case by case.[9] Greek rules still require notification of practices with natural material above 1 Bq/g for the uranium and thorium series or 10 Bq/g for potassium-40.[7,8]",
+   "exemptionText": "EEAE says collecting objects (minerals) containing natural radioactive elements usually falls outside the regulatory framework and needs no notification or approval (registration or licence).[9]",
+   "summary": "For a specific case, EEAE would weigh the activity, the amount and type of minerals, the purpose, and the storage and handling conditions; it notes that cutting or crushing raises the risk, while exposure from minerals stored normally is practically negligible.[9] EEAE has brought seven industrial sectors into its control system for natural radioactive material and sent its guidance to chambers of commerce, not to the public.[1,5] Its guidance on industrial waste says waste below 1 Bq/g can be released, 1–10 Bq/g needs further assessment, and above 10 Bq/g counts as radioactive waste.[1]",
+   "consumerItems": "EEAE says selling or giving such minerals to others, and importing them, falls under the consumer-product radiation rules and needs special arrangements and approvals, depending on the material.[9]",
    "disposal": "Not found",
-   "reliability": "Low",
-   "basis": "Regulator web page + adopted decision",
-   "lastChecked": "2026-12-15",
+   "reliability": "Medium",
+   "basis": "Law text + official EEAE reply",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#GR",
    "sources": [
     {
@@ -3557,6 +3749,12 @@
      "label": "Decision 45872/2019, consolidated, Annex I",
      "url": "https://eeae.gr/wp-content/uploads/2026/01/coded_45872-1.pdf#page=25",
      "published": true
+    },
+    {
+     "n": 9,
+     "label": "Official reply from the regulator EEAE",
+     "url": null,
+     "published": false
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -3647,14 +3845,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (French nuclear safety and radiation protection authority)",
    "law": "French Code de la santé publique (applies in the overseas departments)",
-   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.",
+   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) may also have to be reported once a year to the government, as in France; this would be paperwork, not a permit.",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
+   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The possible yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Follows France",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#GP",
    "sources": [
     {
@@ -3681,25 +3879,37 @@
   {
    "code": "GT",
    "name": "Guatemala",
-   "rating": "L3",
-   "ratingLabel": "Unclear, open",
+   "rating": "L3y",
+   "ratingLabel": "Unclear, leaning weakly active only",
    "notNewestLaw": false,
    "regulator": "Dirección General de Energía",
-   "law": "Acuerdo Gubernativo 55-2001 on radioisotopes and ionising radiation",
-   "homePossession": "Unclear. Practices with radiation sources need a licence unless exempt for very low public doses, and minerals are not mentioned.[1]",
+   "law": "Decree-Law 11-86 on radioisotopes and ionising radiation, arts. 2, 6, 16, 24, 41; Acuerdo Gubernativo 55-2001, arts. 14, 28, 38",
+   "homePossession": "Unclear, leaning weakly active only. The law defines a radioactive substance as anything above 0.002 µCi per gram (74 Bq/g), and people who produce, handle, import or export radioactive substances need a licence first.[2]",
    "exemptionText": null,
-   "summary": "Natural sources are defined but not specifically regulated.[1]",
+   "summary": "The 74 Bq/g is a definition in a 1986 law, not a modern exemption, and whether it is applied to a whole specimen or its richest part is unconfirmed.[2] Holders must keep a record of receiving, holding and transferring radioactive substances (Article 24).[2] The 2001 regulation lists a storage licence (Articles 28(b)(vi) and 38) and lets practices be exempted if the public dose stays at or below 10 µSv a year and the collective dose at or below 1 person-Sv per year, with the practical levels set in tables that were not found.[1,3] Exploring and mining radioactive minerals falls under the Mining Law (Article 41).[2] Natural sources are defined but not specifically regulated.[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Regulation text",
-   "lastChecked": "2026-12-10",
+   "basis": "Law text + regulation",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#GT",
    "sources": [
     {
      "n": 1,
      "label": "Acuerdo Gubernativo 55-2001",
      "url": "https://www.importlicensing.wto.org/sites/default/files/members/59/Acuerdo%20Gubernativo%20No.55-2001%20-%20Radiois%C3%B3topos%20y%20Radiaciones%20Ionizantes_14.02.2001.pdf",
+     "published": true
+    },
+    {
+     "n": 2,
+     "label": "Decree-Law 11-86 on radioisotopes and ionising radiation (Ministry of Energy and Mines)",
+     "url": "https://mem.gob.gt/wp-content/uploads/2026/02/2._Ley_para_el-_Uso_y_Ap_de_Radioisotopos_y_Radiaciones_Dec_Ley_No._11-86_472.pdf",
+     "published": true
+    },
+    {
+     "n": 3,
+     "label": "Acuerdo Gubernativo 55-2001, arts. 14, 28, 38 (Ministry of Energy and Mines)",
+     "url": "https://mem.gob.gt/wp-content/uploads/2026/03/Reglamento-de-Seguridad-y-Proteccion-Radiologica-Acuerdo-Gubernativo-Numero-55-2001-2.pdf",
      "published": true
     }
    ],
@@ -3813,19 +4023,19 @@
   {
    "code": "GY",
    "name": "Guyana",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3",
+   "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
-   "regulator": "Hazardous Materials and Radiation Safety Board",
-   "law": "Radiation Safety and Security Act 2023 (No. 10), ss. 22–25, 42; Radioactive Minerals Act Cap. 65:04",
-   "homePossession": "No current rule verified. The 2023 radiation Act would require a licence for activities with radiation sources, but it only takes effect when the minister orders it, and no such order was found.[1,2]",
+   "regulator": "Environmental Protection Agency (current authorisation service); Radiation Safety and Security Board (named in the 2023 Act)",
+   "law": "Radiation Safety and Security Act 2023 (No. 10), ss. 1, 22–23, 42 (commencement unverified); Mining Act Cap. 65:01, s. 74 and Schedule",
+   "homePossession": "Unclear. The Environmental Protection Agency authorises importing, using or handling radioactive materials and sources, but its guidance doesn’t say how it treats raw minerals kept at home; the 2023 radiation Act only takes effect by ministerial order, and no such order was found.[1,3]",
    "exemptionText": null,
-   "summary": "Under the Act, planned activities must be reported to a board, which decides within seven days whether a licence is needed; no exemption for natural material was found.[2] Exporting radioactive minerals needs a separate licence under older law.[1]",
+   "summary": "If in force, the Act would require planned activities to be reported to the Board, which decides within seven days whether a licence is needed, and would ban any activity without a licence (sections 22–23).[1,2] The Board is to identify exempt sources and practices (section 42(3)); no exemption for collectors or natural material was found.[1] Exporting radioactive minerals such as uraninite, torbernite, autunite, carnotite, monazite or thorite needs a permit under the Mining Act (section 74).[4]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#GY",
    "sources": [
     {
@@ -3838,6 +4048,18 @@
      "n": 2,
      "label": "Radiation Safety and Security Act 2023 (Parliament)",
      "url": "https://www.parliament.gov.gy/new2/documents/acts/23737-act_no._10_of_2023.pdf",
+     "published": true
+    },
+    {
+     "n": 3,
+     "label": "EPA: radioactive and radiation source authorisation",
+     "url": "https://portal.gov.gy/services/radioactiveradiation-source-authorisation",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Mining Act Cap. 65:01, s. 74 and Schedule (radioactive minerals export)",
+     "url": "https://mola.gov.gy/laws/Volume%2012%20Cap.%2059.01%20-%2068.091695701992.pdf#page=73",
      "published": true
     }
    ],
@@ -3885,37 +4107,55 @@
   {
    "code": "HN",
    "name": "Honduras",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3f",
+   "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Dirección General de Seguridad Radiológica (DGSR)",
-   "law": "Decreto 195-2009, Ley sobre Actividades Nucleares y Seguridad Radiológica, arts. 2, 3, 5, 35, 37; Reglamento General (Acuerdo 073-2019)",
-   "homePossession": "Unclear, probably needs permission. Activities with radioactive material need authorisation, and the law expressly punishes ‘mere possession’ without it.[1]",
+   "law": "Decreto 195-2009, Ley sobre Actividades Nucleares y Seguridad Radiológica, arts. 35, 37; Executive Decree 003-2014 (authorisation regulation), arts. 8–9; Acuerdo 004-2014 (radiation protection), Annex 2; Reglamento General (Acuerdo 073-2019), arts. 20, 86–87",
+   "homePossession": "Unclear, probably allowed. The 2014 authorisation regulation excludes natural radioactive material whose activity per unit mass hasn’t been raised by technological means (Article 8(3)), and the 2020 general regulation gives that regulation priority for authorisations.[2,4] Whether this covers high-grade specimens or larger home collections is unconfirmed.",
    "exemptionText": null,
-   "summary": "Penalties are fines of 5–20 minimum wages and confiscation.[1] No exclusion for natural material was found in the law; the 2020 regulation was not read.[2]",
+   "summary": "The law punishes practices without authorisation, including the ‘mere possession’ of radioactive material, with seizure and fines of 5–20 minimum wages (Article 35); the exclusion comes from the regulation, not the law itself.[1] The 2020 regulation also allows seizure and fines for possessing radioactive material without authorisation where authorisation is needed (Article 86).[2] Sources that cannot give the public more than 10 µSv a year are exempt (Article 9(a)).[4] The exemption table in Annex 2 applies to natural radionuclides only in consumer products, radioactive sources, or use for the element’s properties, so it is not a limit for home collections.[5]",
    "consumerItems": null,
    "disposal": "Not found",
-   "reliability": "Medium",
-   "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "reliability": "Low",
+   "basis": "Law text + regulation",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#HN",
    "sources": [
     {
      "n": 1,
-     "label": "Regulation (FAOLEX)",
+     "label": "Decreto 195-2009, Law on Nuclear Activities and Radiological Safety (FAOLEX)",
      "url": "https://faolex.fao.org/docs/pdf/hon94933.pdf",
      "published": true
     },
     {
      "n": 2,
-     "label": "Reglamento General of the nuclear law (2020)",
-     "url": "https://portalunico.iaip.gob.hn/ver_archivo/NzAwNzM1",
+     "label": "Reglamento General, Acuerdo 073-2019 (official text, 2020)",
+     "url": "https://sen.hn/wp-content/uploads/2025/02/11.AcuerdoNo.073-2019_Reglamento-General-para-la-Aplicacion-de-la-Ley-de-Actividades-Nucleares-y-Seguridad-Radiologica.pdf",
      "published": true
     },
     {
      "n": 3,
      "label": "Acuerdo SEN-28-2024 (list of regulations)",
      "url": "https://www.tsc.gob.hn/web/leyes/Acuerdo-Ministerial-SEN-28-2024.pdf",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Executive Decree 003-2014, authorisation regulation, arts. 8–9",
+     "url": "https://sen.hn/wp-content/uploads/2025/02/02.Decreto-Ejecutivo-No.003-2014_Reglamento-de-Autorizacion-para-instalaciones-Radiactivas-y-equipo.pdf#page=4",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Acuerdo 004-2014, Annex 2: exemption table",
+     "url": "https://sen.hn/wp-content/uploads/2023/02/Resolucion-No.-SEN-311-2022_Anexos-Acuerdo-004-2014.pdf",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "DGSR: legal framework (Energy Secretariat)",
+     "url": "https://sen.hn/dgsr-legal/",
      "published": true
     }
    ],
@@ -4265,14 +4505,14 @@
    "notNewestLaw": false,
    "regulator": "National Nuclear, Radiological, Chemical and Biological Regulatory Authority",
    "law": "Law No. 1 of 2024 (National Authority for Nuclear, Radiological, Chemical and Biological Regulation), arts. 11, 14, 32; Internal Regulation No. 1 of 2006, arts. 4–5",
-   "homePossession": "Unclear, probably needs permission. Possessing radioactive materials needs a licence, and the regulator is to publish which sources need one and which are exempt; no such list was found.[1]",
+   "homePossession": "Unclear, probably needs permission. Possessing radioactive material needs a licence, and the 2024 law counts as radioactive only what the authority classifies as needing regulatory control.[1,5] The authority is to publish a notice of which sources need a licence and which are exempt; no such notice was found.[1]",
    "exemptionText": null,
-   "summary": "A 2006 regulation, kept in force where consistent with the new law, exempts radiation from raw materials at their natural concentration if the expected public dose is no more than 10 µSv a year; whether this covers home collections under the 2024 law is unverified.[1,3] In November 2026 a court sentenced six people to 10 years each for possessing and trying to sell uranium without a licence.[2]",
+   "summary": "A 2006 regulation stays in force where consistent with the 2024 law until it is replaced (Article 32(2)).[1,8] It excludes radiation from raw materials at their natural concentration if this is below its Article 5 limits (Article 4(3)), and Article 5(2) allows an exemption when the expected dose to the public is no more than 10 µSv a year; whether this covers home collections is unverified.[3,8] On 23 November 2026 the Central Criminal Court sentenced six people to 10 years each for possessing and dealing in uranium that the judiciary described as highly dangerous and intended for sale, under Article 27(2)(b) of the 2024 law.[7,2] The case does not settle whether ordinary specimens are allowed.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Law summary",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#IQ",
    "sources": [
     {
@@ -4309,6 +4549,18 @@
      "n": 6,
      "label": "Iraq national report to the IAEA (English text of the law)",
      "url": "https://www.iaea.org/sites/default/files/iraq-national-report-8rm-english.pdf",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Supreme Judicial Council: uranium case sentences (23 Nov 2026, Arabic)",
+     "url": "https://www.sjc.iq/view.81192/",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "Internal Regulation No. 1 of 2006, official Arabic text",
+     "url": "https://iraqld.msla.iq/legislations/showlegislation?sc=261120075950471",
      "published": true
     }
    ],
@@ -4424,30 +4676,42 @@
    "notNewestLaw": false,
    "regulator": "Ministry of Environmental Protection (Commissioner for Environmental Radiation)",
    "law": "Pharmacists Regulations (Radioactive Elements and their Products) 1980, regs. 1, 3, 16A, 18, Fifth Schedule",
-   "homePossession": "Needs a permit above small amounts. Anyone dealing with radioactive material, including storing or holding it, needs a permit unless its total activity or concentration stays at or below the IAEA exemption values, which uranium minerals exceed.[1,3]",
+   "homePossession": "Needs a permit above small amounts. Anyone dealing with radioactive material needs a permit, and the regulations count possession as dealing.[1] Material is exempt if its total activity or its concentration held by one person stays at or below the IAEA exemption values, unless the Commissioner finds the use poses an unjustified risk; whether a given specimen or collection qualifies depends on its radionuclides and activity.[2]",
    "exemptionText": null,
-   "summary": "Breaking the rule can bring up to 6 months in prison or a fine.[1]",
+   "summary": "Regulation 1 counts possession as trade, and storage also appears in the definitions; Regulation 3 requires a permit for any dealing with radioactive material.[1] The exemption is in Regulation 18(5) and the Fifth Schedule, which refers to Table I-I of the IAEA safety standard together with its notes.[1,2] Whether the exemption covers a private collection has not been confirmed. Breaking the rule can bring up to 6 months in prison or a fine.[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
-   "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "basis": "Law text (official publication)",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#IL",
    "sources": [
     {
      "n": 1,
+     "label": "Pharmacists Regulations 1980, official text (Ministry of Environmental Protection, Hebrew)",
+     "url": "https://www.gov.il/BlobFolder/legalinfo/rokhim_1980/he/radiation_non_ionizing_Homarim08.pdf",
+     "published": true
+    },
+    {
+     "n": 2,
+     "label": "Fifth Schedule: the exemption (page 10)",
+     "url": "https://www.gov.il/BlobFolder/legalinfo/rokhim_1980/he/radiation_non_ionizing_Homarim08.pdf#page=10",
+     "published": true
+    },
+    {
+     "n": 3,
      "label": "Pharmacists Regulations 1980 (Wikisource)",
      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D_(%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%A8%D7%93%D7%99%D7%95%D7%90%D7%A7%D7%98%D7%99%D7%91%D7%99%D7%99%D7%9D_%D7%95%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%94%D7%9D)",
      "published": true
     },
     {
-     "n": 2,
+     "n": 4,
      "label": "List of Israeli radiation laws (Tel Aviv University)",
      "url": "https://en-safety.tau.ac.il/Laws-and-regulations-in-the-area-of-radiation-en",
      "published": true
     },
     {
-     "n": 3,
+     "n": 5,
      "label": "Paper: exemption of minor quantities in Israel",
      "url": "https://www.osti.gov/etdeweb/biblio/100452",
      "published": true
@@ -4463,10 +4727,10 @@
    "notNewestLaw": false,
    "regulator": "ISIN / regions / ministries",
    "law": "Legislative Decree (D.Lgs.) 101/2020, art. 44(6), Annex XI points 2, 5, 6; Ministry of Industry decree of 15 December 1970, arts. 1 and 3; decree of 7 March 1973",
-   "homePossession": "Allowed with limits. Italy’s regulator ISIN confirmed in an official reply that minerals containing no more than 10 kg of natural uranium or thorium in total are exempt from the reporting obligation, under the 1970 ministry decree kept in force by Article 44(6) of Legislative Decree 101/2020.[3,6]",
-   "exemptionText": "ISIN says that under Article 1 of the decree of 15 December 1970, exempt from the reporting obligation are, among others, “minerals that do not contain in total more than 10 kg of natural uranium or thorium”.[6]",
-   "summary": "ISIN also recommends not keeping possibly radioactive specimens in closed or poorly ventilated rooms where people spend long periods, such as bedrooms or offices, to limit radon build-up, and storing them in closed containers so dust can’t spread.[6] Trading ores is covered separately by Article 3 of the 1970 decree.[6] Which specimens count as ‘ore’ depends on an average concentration set under EU law.[3] In October 2025 ISIN reminded holders of special fissile materials, source materials, ores and nuclear fuels to register and report through its STRIMS system; it doesn’t mention private collectors.[4] Separately, the 2025 EU safeguards regulation requires holders of ores and source material to report them to the European Commission.[2]",
-   "consumerItems": null,
+   "homePossession": "Allowed with limits. Italy’s regulator ISIN confirmed in an official reply that minerals containing no more than 10 kg of natural uranium or thorium in total are exempt from the reporting obligation, under the 1970 ministry decree kept in force by Article 44(6) of Legislative Decree 101/2020.[3,7]",
+   "exemptionText": "ISIN says that under Article 1 of the decree of 15 December 1970, exempt from the reporting obligation are, among others, “minerals that do not contain in total more than 10 kg of natural uranium or thorium”.[7]",
+   "summary": "ISIN also recommends not keeping possibly radioactive specimens in closed or poorly ventilated rooms where people spend long periods, such as bedrooms or offices, to limit radon build-up, and storing them in closed containers so dust can’t spread.[7] Article 3 of the 1970 decree exempts from the trading authorisation raw materials or minerals containing less than 3 kg of natural or depleted uranium or thorium in total; authorisation is still required when the amounts traded in a calendar year exceed 10 kg in total.[6,7] Which specimens count as ‘ore’ depends on an average concentration set under EU law.[3] In October 2025 ISIN reminded holders of special fissile materials, source materials, ores and nuclear fuels to register and report through its STRIMS system; it doesn’t mention private collectors.[4] Separately, the 2025 EU safeguards regulation may require holders of ores and source material to report them to the European Commission.[2]",
+   "consumerItems": "Under Article 1 of the 1970 decree, these are exempt from the reporting duty: glazed ceramic objects and tableware whose glaze contains no more than 20% uranium or thorium by weight; glass products, vitreous enamels and glass or porous varnishes with no more than 10%; photographic films, negatives and prints; gas mantles; thoriated optical lenses (no more than 30% thorium, as long as they are not reshaped, ground or polished); and certain lamps, welding electrodes and vacuum tubes.[6]",
    "disposal": "Not found",
    "reliability": "High",
    "basis": "Law text + official ISIN reply",
@@ -4505,6 +4769,12 @@
     },
     {
      "n": 6,
+     "label": "Ministry decree of 15 December 1970, arts. 1–3 (Gazzetta Ufficiale no. 39, 15 February 1971, pp. 820–821)",
+     "url": "https://www.gazzettaufficiale.it/eli/gu/1971/02/15/39/sg/pdf#page=4",
+     "published": true
+    },
+    {
+     "n": 7,
      "label": "Official reply from the regulator ISIN",
      "url": null,
      "published": false
@@ -4648,15 +4918,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Energy and Minerals Regulatory Commission (EMRC)",
-   "law": "Radiation Protection, Safety and Nuclear Security Law No. 43 of 2007, arts. 14, 20, 22",
-   "homePossession": "Unclear, probably needs permission. Anyone possessing substances that give off ionising radiation needs a licence, and the law sets no exemption.[1]",
+   "law": "Radiation Protection, Safety and Nuclear Security Law No. 43 of 2007, arts. 14(b), 20, 22; Regulation No. 8 of 2013 on licences and permits for radiation work, art. 20; Radiation Licence and Permit Fees Regulation 2013",
+   "homePossession": "Unclear, probably needs permission. Anyone possessing or storing substances that give off ionising radiation needs a licence.[1] Exemption limits are set by the regulator’s board, and exempt sources still have to be notified and registered.[4,5]",
    "exemptionText": null,
-   "summary": "Breaking the rule can bring 1–3 years in prison and/or JD 10,000–30,000, and confiscation.[1] Exemptions may be in the 2015 regulation.[2]",
+   "summary": "Breaking the rule can bring 1–3 years in prison and/or JD 10,000–30,000, and confiscation.[1] The 2015 radiation protection regulation has no exemption article.[2] Under Regulation 8/2013, Article 20, the board sets exemption limits, and exempt sources stay subject to notification, registration, monitoring and fees.[4,5] A one-off fee is charged for registering exempt radioactive materials.[6] The exemption values, and whether they cover natural mineral specimens, could not be verified.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#JO",
    "sources": [
     {
@@ -4675,6 +4945,24 @@
      "n": 3,
      "label": "IAEA IRRS mission report",
      "url": "https://iaea.org/sites/default/files/documents/review-missions/jordan_irrs_report_final.pdf",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Regulation 8/2013, Official Gazette copy (NATLEX, Arabic)",
+     "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/95893/95893.pdf",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Regulation 8/2013, Article 20 (English translation)",
+     "url": "https://radseclexis.stimson.org/wp-content/uploads/2026/03/Regulation-No.-8-of-2013-1.pdf",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Radiation licence and permit fees regulation 2013 (Arabic)",
+     "url": "https://jordanianlaw.com/%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9/%D9%86%D8%B8%D8%A7%D9%85-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D8%AE%D8%B5-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%A7%D8%B4%D8%B9%D8%A7%D8%B9%D9%8A%D8%A9-%D8%B5",
      "published": true
     }
    ],
@@ -4870,12 +5158,12 @@
    "law": "Decree-Law No. 131 of 1977 regulating the use of ionising radiation, arts. 1–2; Ministerial Decision No. 552 of 2003, art. 2, Annex II; Ministerial Decision No. 454 of 2023 (security of radioactive sources)",
    "homePossession": "Unclear, probably allowed. Possessing a radioactive substance needs a Ministry of Public Health licence, but the 2003 regulation excludes radiation from raw materials at their natural concentrations, separately from its 74 Bq/g limit; whether that covers high-grade specimens kept at home is unconfirmed.[1,2]",
    "exemptionText": null,
-   "summary": "Decree-Law 131/1977, Articles 1–2, defines a radioactive substance using a threshold above 0.002 µCi/g (74 Bq/g) and requires a licence to possess a substance covered by that definition. Article 2 of Ministerial Decision 552/2003 separately excludes material below 74 Bq/g and radiation from radioactive substances in raw materials at their natural concentrations.[1,2] The 2003 regulation also excludes the practices and sources in its Annex II.[2] The 2023 security decision defines ‘nuclear materials’ as excluding natural ores, but its ‘radioactive materials’ definition has no threshold.[3] The Ministry of Health runs a service for reporting radioactive sources.[5]",
+   "summary": "Decree-Law 131/1977, Articles 1–2, defines a radioactive substance using a threshold above 0.002 µCi/g (74 Bq/g) and requires a licence to possess a substance covered by that definition. Article 2 of Ministerial Decision 552/2003 excludes radiation from radioactive substances in raw materials at their natural concentrations.[2,6] The same article separately excludes material below 74 Bq/g.[2,6] The 2003 regulation also excludes the practices and sources in its Annex II.[2] The 2023 security decision defines ‘nuclear materials’ as excluding natural ores, but its ‘radioactive materials’ definition has no threshold.[3] The Ministry of Health runs a service for reporting radioactive sources.[5]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text (in Kuwait’s IAEA report)",
-   "lastChecked": "2026-12-20",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#KW",
    "sources": [
     {
@@ -4906,6 +5194,12 @@
      "n": 5,
      "label": "MOH service: reporting radioactive sources",
      "url": "https://e.gov.kw/sites/kgoenglish/Pages/Services/MOH/RadioactiveSourceReportingAddingDeletingUpdating.aspx",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Decision 552/2003, official Kuwaiti government scan (Arabic)",
+     "url": "https://www.amr.gov.kw/uploads/topics/17858229165933.pdf",
      "published": true
     }
    ],
@@ -5419,15 +5713,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Autorité Nationale de Protection et de Sûreté Radiologique",
-   "law": "Loi 97-041 (1997), arts. 2, 12, 46, 55",
-   "homePossession": "Unclear, probably needs permission. Any activity with a risk of radiation exposure needs prior written authorisation, and natural sources are not excluded.[1,3]",
+   "law": "Loi 97-041 (adopted 25 November 1997), arts. 2, 12, 46, 55; Law 2026-014 on nuclear technologies (adopted 2026, entry into force unverified)",
+   "homePossession": "Unclear, probably needs permission. Any activity with a risk of radiation exposure needs prior written authorisation (Article 12), and natural sources are not excluded.[1,3]",
    "exemptionText": null,
-   "summary": "Breaking the rule can bring 6 months to 5 years in prison and/or fines.[1] A new nuclear law passed by parliament in 2026 was struck down by the High Constitutional Court, so the 1997 law still applies.[4]",
+   "summary": "The law’s prison terms of 6 months to 5 years apply to a listed set of offences, such as breaking the radiation-protection principles or the waste rules, not to every unauthorised activity (Article 46).[1] People who already held a source when the law was published had to regularise their situation (Article 55).[1] Parliament adopted a new nuclear law (Law 2026-014) on 1 October 2026; on 21 October 2026 the High Constitutional Court struck out one sentence and upheld the rest.[5,6] The new law’s promulgation and entry into force could not be verified, so the 1997 law is the last confirmed framework.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#MG",
    "sources": [
     {
@@ -5450,8 +5744,20 @@
     },
     {
      "n": 4,
-     "label": "News: Constitutional Court rejects new nuclear law (Oct 2026)",
+     "label": "News: Constitutional Court review of the new nuclear law (Oct 2026)",
      "url": "https://www.lexpress.mg/2026/10/technologie-nucleaire-la-hcc-rejette-le.html",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "National Assembly: Law 2026-014 status",
+     "url": "https://www.parlement.mg/textes/loi-n-2026-014-relative-a-lutilisation-sure-securisee-pacifique-et-civile-des-technologies-nucleaires-a-madagascar/",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "High Constitutional Court decision on Law 2026-014 (21 Oct 2026)",
+     "url": "https://www.hcc.gov.mg/?p=10105",
      "published": true
     }
    ],
@@ -5729,14 +6035,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (French nuclear safety and radiation protection authority)",
    "law": "French Code de la santé publique (applies in the overseas departments)",
-   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.",
+   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) may also have to be reported once a year to the government, as in France; this would be paperwork, not a permit.",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
+   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The possible yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Follows France",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#MQ",
    "sources": [
     {
@@ -5846,14 +6152,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (French nuclear safety and radiation protection authority)",
    "law": "French Code de la santé publique (applies in the overseas departments)",
-   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.",
+   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) may also have to be reported once a year to the government, as in France; this would be paperwork, not a permit.",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
+   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The possible yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Follows France",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#YT",
    "sources": [
     {
@@ -5884,15 +6190,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Comisión Nacional de Seguridad Nuclear y Salvaguardias (CNSNS)",
-   "law": "Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear, arts. 3(IX), 29; Reglamento General de Seguridad Radiológica, arts. 189–190, 197; NOM-039-NUCL-2020, §2",
+   "law": "Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear, arts. 3(VII), 3(IX), 5, 29; Reglamento General de Seguridad Radiológica, arts. 189–190, 197; NOM-039-NUCL-2020, §2",
    "homePossession": "Unclear, probably needs permission. Possessing radioactive material needs a CNSNS authorisation, and the regulation says possession and use of radioactive material in homes will not be authorised; whether this covers raw mineral specimens is unconfirmed.[4,5]",
    "exemptionText": null,
-   "summary": "The law separately defines radioactive minerals as those with at least 300 ppm uranium, thorium or both, and the energy ministry can designate lower-grade minerals.[4] The exemption standard says natural radioactive material is outside its scope, so it doesn’t help.[2] Exemptions can be requested from the regulator.[3] Mines and plants processing radioactive minerals are licensed.[1]",
+   "summary": "The law defines radioactive material broadly, as any material containing nuclides that give off radiation spontaneously (Article 3(VII)); separately, it defines radioactive minerals as those with at least 300 ppm uranium, thorium or both, and the energy ministry can designate lower-grade minerals (Article 3(IX)).[4] Radioactive minerals are national property, and exploring, mining or processing them cannot be granted by concession or contract (Article 5); how this treats a detached specimen kept at home is unresolved.[4] The exemption standard says natural radioactive material is outside its scope, so it doesn’t help.[2] Exemptions can be requested from the regulator.[3] Mines and plants processing radioactive minerals are licensed.[1] A proposed standard on clearance criteria (PROY-NOM-035-NUCL-2026) went to public consultation, which closed on 27 July 2026; no final version was found.[7]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Regulation text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#MX",
    "sources": [
     {
@@ -5929,6 +6235,12 @@
      "n": 6,
      "label": "NOM-039-NUCL-2020 (DOF)",
      "url": "https://sidof.segob.gob.mx/notas/docFuente/5607138",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Draft PROY-NOM-035-NUCL-2026 on clearance criteria (public consultation)",
+     "url": "https://platiica.economia.gob.mx/?p=36121",
      "published": true
     }
    ],
@@ -6172,15 +6484,15 @@
    "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "AMSSNuR (Moroccan Agency for Nuclear and Radiological Safety and Security)",
-   "law": "Law 142-12 on nuclear and radiological safety and security (2014), arts. 2, 3, 57, 61; Decree 2-23-151 (2023) on protection against ionising radiation; Decree 2-26-11 (2026) on licensing of radioactive ore mining and processing; Arrêté 3.12.21 (2021) setting exemption levels (text not found)",
-   "homePossession": "Unclear, probably allowed. The law does not apply to natural radioactivity in raw materials that hasn’t been changed by human activity, so unprocessed specimens seem to fall outside it.[1,3]",
+   "law": "Law 142-12 on nuclear and radiological safety and security (2014), arts. 2, 3, 5, 57, 61; Decree 2-23-151 (2023) on protection against ionising radiation; Decree 2-26-11 (2026) on licensing of radioactive ore mining and processing; Arrêté 3.12.21 (2021) setting exemption levels (published; values not yet checked)",
+   "homePossession": "Unclear, probably allowed. The law does not apply to natural radionuclides in raw materials that haven’t been changed by human activity, so unprocessed specimens seem to fall outside it; whether that holds for high-grade specimens kept at home is unconfirmed.[1,3]",
    "exemptionText": null,
-   "summary": "Natural materials not meant for processing are also excluded from the transport rules within limits.[1] Mining and processing uranium or thorium ore needs authorisation; a 2026 decree sets the licensing rules, including for taking samples from a site for experiments.[1,5]",
-   "consumerItems": "Adding radioactive material to household goods and toys is banned, and so is importing or exporting such products, which may cover uranium glass.[2]",
+   "summary": "Article 3 separately excludes activities and sources below the exemption levels set by regulation; those levels are in a 2021 arrêté whose values have not yet been checked.[1,3,7] Natural materials not meant for processing are also excluded from the transport rules within limits (Article 57).[1] Mining and processing uranium or thorium ore needs authorisation (Article 61); Decree 2-26-11 of July 2026 sets the licensing rules, including for taking samples from a site for experiments.[1,5,6]",
+   "consumerItems": "Article 5 bans adding radioactive material to household and personal-use products and toys, and importing or exporting such products; this may cover uranium glass.[1,3]",
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text + IAEA review",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#MA",
    "sources": [
     {
@@ -6211,6 +6523,18 @@
      "n": 5,
      "label": "Decree 2-26-11 (Official Bulletin 7532, Arabic)",
      "url": "https://amssnur.org.ma/wp-content/uploads/2026/10/D1-MOD_-ajout-disp-mines-rad_BO_7532_Ar.pdf#page=3",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "AMSSNuR: Decree 2-26-11 on uranium and thorium ore licensing (2026)",
+     "url": "https://amssnur.org.ma/amssnur-takes-part-in-a-virtual-workshop-on-strengthening-regulatory-oversight-of-uranium-extraction-activities/?lang=en",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Arrêté 3.12.21 on exemption levels (Official Bulletin copy, values not yet checked)",
+     "url": "https://amssnur.org.ma/wp-content/uploads/2023/06/Arrete-du-Chef-du-Gouvernement-n%C2%B03-12-21.pdf",
      "published": true
     }
    ],
@@ -6633,19 +6957,19 @@
   {
    "code": "NI",
    "name": "Nicaragua",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3f",
+   "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Comisión Nacional de Energía Atómica (CONEA), Ministry of Health",
-   "law": "Ley 156 sobre radiaciones ionizantes (1993), arts. 2–5, 14, 21",
-   "homePossession": "Unclear, probably needs permission. Activities with natural or artificial radioactive substances need a prior licence, and the law makes no exception for natural material.[1]",
+   "law": "Ley 156 sobre radiaciones ionizantes (1993), arts. 2–5, 14, 21; Disposición Técnica 1/11/CONEA (2011), arts. 3, 12, 16, 22",
+   "homePossession": "Unclear, probably allowed. Law 156 requires a prior licence for activities with natural or artificial radioactive substances, but its 2011 technical regulation excludes the unmodified concentration of radionuclides in most raw materials (Article 3(c)).[1,4] Whether this covers high-grade specimens or larger home collections is unconfirmed.",
    "exemptionText": null,
-   "summary": "The licence is what makes owning radioactive substances legal.[1] Technical rules were issued in 2011.[2]",
+   "summary": "The law itself makes no exception for natural material, so the exclusion rests on the regulation.[1,4] The regulation’s possession and storage rules apply except where something is excluded or exempt (Article 16), and natural sources are covered only where the regulator says control is needed (Article 12(c)).[4] Practices can be exempted if the public dose is about 10 µSv a year or less, or under levels set by the regulator (Article 22).[4] Licensed holders must keep records (Law 156, Article 14).[1] The regulation was published in La Gaceta No. 239 on 19 December 2011.[5]",
    "consumerItems": null,
    "disposal": "Not found",
-   "reliability": "Low to medium",
-   "basis": "Law text",
-   "lastChecked": "2026-12-08",
+   "reliability": "Low",
+   "basis": "Law text + regulation",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#NI",
    "sources": [
     {
@@ -6664,6 +6988,18 @@
      "n": 3,
      "label": "CONEA licensing guides (2012)",
      "url": "https://leap.unep.org/en/countries/ni/national-legislation/disposicion-tecnica-no-112conea-guias-para-quienes-utilicen",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Disposición Técnica 1/11/CONEA, technical regulation (Ministry of Health)",
+     "url": "https://www.minsa.gob.ni/sites/default/files/publicaciones/Reglamento%20T%C3%A9cnico.pdf#page=4",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Disposición Técnica 1/11/CONEA: publication details (ECOLEX)",
+     "url": "https://www.ecolex.org/es/details/legislation/disposicion-tecnica-no-111conea-reglamento-tecnico-de-proteccion-contra-las-radiaciones-ionizantes-lex-faoc163832/",
      "published": true
     }
    ],
@@ -6922,21 +7258,21 @@
    "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "Environment Authority",
-   "law": "Resolution 79/2023, Regulation of Radiation Protection and Security and Safety of Radiation Sources and Nuclear Materials",
-   "homePossession": "Unclear. Any radiological activity needs a ‘possession and use’ licence, which private people can hold, but minerals are not mentioned.[1]",
+   "law": "Decision 79/2023, Regulation of Radiation Protection and Security and Safety of Radiation Sources and Nuclear Materials, arts. 1, 3–5, 9",
+   "homePossession": "Unclear. Any radiological activity, including possessing or storing radioactive sources, needs a ‘possession and use’ licence, which private people can hold in principle, but minerals are not mentioned.[1]",
    "exemptionText": null,
-   "summary": "Rules for natural radioactive material are left to the regulator and are written for businesses.[1,3] A six-month licensing grace period for organisations, announced in June 2026, ends around December 2026; it is not an exemption for collectors.[2]",
+   "summary": "The licence service is aimed at government bodies and businesses and asks for a commercial registration, so a route for private collectors is unverified.[4] Sources listed in the IAEA safety standard’s exemption schedule are exempt from licensing, but still need registering the first time and stay under regulatory control (Article 5(4)).[1] For moderate amounts that schedule gives 10 Bq/g or 10,000 Bq each for uranium-235, uranium-238 and thorium-232, with rules for mixtures and decay products; whether this covers home collections is unverified.[5] The regulator can set extra rules for establishments handling natural radioactive material (Article 4).[1,3] A six-month licensing grace period for organisations, announced in June 2026, has now ended; it was not an exemption for collectors.[2]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Regulation text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#OM",
    "sources": [
     {
      "n": 1,
-     "label": "Radiation protection regulation",
-     "url": "https://waste.ea.gov.om/media/4jwiz5ds/regulation-of-radiation-protection-and-the-security-and-safety-of-radiation-sources-and-nuclear-materials.pdf",
+     "label": "Decision 79/2023, Radiation Protection Regulation, arts. 3–5 (Environment Authority)",
+     "url": "https://ea.gov.om/media/4jwiz5ds/regulation-of-radiation-protection-and-the-security-and-safety-of-radiation-sources-and-nuclear-materials.pdf#page=7",
      "published": true
     },
     {
@@ -6949,6 +7285,18 @@
      "n": 3,
      "label": "Resolution 79/2023 summary (FAOLEX)",
      "url": "https://leap.unep.org/en/countries/om/national-legislation/resolution-no-792023-issuing-regulations-radiation-protection-and",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Environment Authority service: possession-and-use licence",
+     "url": "https://ea.gov.om/en/authority-services/service-catalogue/service-catalogue/radiation-practice-licence-for-possession-and-use/",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "IAEA GSR Part 3, Schedule I (exemption values)",
+     "url": "https://gnssn.iaea.org/CSN/CSN%20training/Shared%20Documents/GSR%20Part%203.pdf",
      "published": true
     }
    ],
@@ -7044,16 +7392,16 @@
    "rating": "L3s",
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
-   "regulator": "Radiation and Nuclear Activity Regulatory Authority",
-   "law": "Decree-Law No. 3 of 2018 on Peaceful Applications of Atomic Energy and Radiation Protection, arts. 1-3, 13, 15-16, 20, 22",
-   "homePossession": "Unclear, probably needs permission. Possessing radiation sources or radioactive materials without a licence is banned, and which materials count is left to the regulator, which has set no exemption levels.[1,2]",
+   "regulator": "Ministry of Health (took over the Radiation and Nuclear Activity Regulatory Authority in 2025)",
+   "law": "Decree-Law No. 3 of 2018 on Peaceful Applications of Atomic Energy and Radiation Protection, arts. 1-3, 13, 15-16, 20, 22; Decree-Law No. 19 of 2025 on the governance of state bodies, arts. 1(3), 3",
+   "homePossession": "Unclear, probably needs permission. Possessing or storing radiation sources or materials that give off ionising radiation without a licence is banned unless the practice is exempted, and no published exemption values covering private specimens were found.[1,2]",
    "exemptionText": null,
-   "summary": "Exploring and mining such materials also needs a licence.[2] Breaking the rule can bring 1–3 years in prison and/or a fine of 10,000–30,000 Jordanian dinars, and unlicensed sources can be seized.[2] A regulator was set up under the 2018 law.[3]",
+   "summary": "Exploring and mining such materials also needs a licence.[2] Breaking the rule can bring 1–3 years in prison and/or a fine of 10,000–30,000 Jordanian dinars, and unlicensed sources can be seized.[2] Article 15(2) of the 2018 law covers possession and storage; Article 16(1) allows practices exempted from regulatory control, and Article 13(16) has the regulator set procedures for granting exemptions.[1,2] Article 1 excludes natural uranium and thorium in ore or ore-residue form from ‘nuclear material’, but the general rules on radiation sources and radioactive materials still apply.[1] A regulator was set up under the 2018 law.[3] In 2025 it lost its separate legal personality and finances and became part of the Ministry of Health, which took over its functions (Decree-Law 19/2025, Articles 1(3) and 3).[4] The IAEA’s April 2026 directory lists the Ministry’s Nuclear Energy and Radiation Protection Directorate as the contact for radiation sources.[5]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text (Arabic)",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#PS",
    "sources": [
     {
@@ -7072,6 +7420,18 @@
      "n": 3,
      "label": "IAEA factsheet: regulator set up under the 2018 law",
      "url": "https://www.iaea.org/sites/default/files/25/02/tc-palestine.pdf",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Decree-Law 19/2025: regulator merged into the Ministry of Health (Official Gazette, Arabic)",
+     "url": "https://mjr.ogb.gov.ps/Decrees/Download/?d=%D9%82%D8%B1%D8%A7%D8%B1-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-19-%D9%84%D8%B3%D9%86%D8%A9-2025-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86&p=0803c55a-93d7-4ea1-83a6-71e4c296cd0c.pdf",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "IAEA directory of national regulatory bodies (April 2026)",
+     "url": "https://nucleus.iaea.org/sites/ns/code-of-conduct-radioactive-sources/Documents/Directory%20of%20National%20Regulatory%20Bodies%20for%20the%20Control%20of%20Radiation%20Sources_10%20April%202026%20Version.pdf",
      "published": true
     }
    ],
@@ -7092,7 +7452,7 @@
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Regulation text (2026)",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#PA",
    "sources": [
     {
@@ -7109,18 +7469,12 @@
     },
     {
      "n": 3,
-     "label": "Draft regulation (2025)",
-     "url": "https://minsa.gob.pa/sites/default/files/general/consulta_publica_-_borrador_de_actualizacion_del_reglamento_de_notificacion_registro_y_licenciamiento_2025.pdf",
-     "published": true
-    },
-    {
-     "n": 4,
      "label": "Decreto Ejecutivo 122/2016 (amends DE 770/2010)",
      "url": "https://faolex.fao.org/docs/pdf/pan164145.pdf",
      "published": true
     },
     {
-     "n": 5,
+     "n": 4,
      "label": "Resolución 495/2024 (MINSA)",
      "url": "https://minsa.gob.pa/sites/default/files/normatividad/resolucion_no_495_de_20_de_agosto_de_2024_-_aprueba_medidas_sanitarias_en_las_instalaciones_radiologicas_publicas_y_privadas.pdf",
      "published": true
@@ -7180,15 +7534,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Autoridad Reguladora Radiológica y Nuclear (ARRN)",
-   "law": "Ley 5169 of 2014, arts. 5, 6, 7, 8, 30",
+   "law": "Ley 5169 of 2014, arts. 5, 6, 7, 8; Reglamento ARRN 01.v01 (Resolución D-ARRN 13/2026)",
    "homePossession": "Unclear, probably needs permission. Storing regulated radiation sources is banned without prior approval unless exempt, and radioactive minerals are expressly covered.[1,2]",
    "exemptionText": null,
-   "summary": "The regulator ARRN sets the exemptions; none for natural material was found.[1,3]",
+   "summary": "The regulator ARRN sets the exemptions (Article 8(c)).[1] In 2026 it issued a new basic radiation protection regulation (Reglamento ARRN 01.v01, Resolution D-ARRN 13/2026), whose text could not be read.[4] No published ARRN interpretation or exemption specific to private collections of unprocessed mineral specimens was verified.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#PY",
    "sources": [
     {
@@ -7208,6 +7562,12 @@
      "label": "IAEA mission to Paraguay's regulator",
      "url": "https://www.iaea.org/node/51905",
      "published": true
+    },
+    {
+     "n": 4,
+     "label": "ARRN regulations list (Reglamento ARRN 01.v01, 2026)",
+     "url": "https://www.arrn.gov.py/reglamentos/reglamentos-2/",
+     "published": true
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -7219,15 +7579,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Instituto Peruano de Energía Nuclear (IPEN), through OTAN",
-   "law": "Ley 28028; Reglamento DS 039-2008-EM, arts. 2, 7, 8, 18, 19",
-   "homePossession": "Unclear, probably needs permission. Possessing a radiation source needs prior authorisation, and the exclusion for natural sources only covers sources that can’t be controlled, which a movable specimen can.[1]",
+   "law": "Ley 28028; Reglamento DS 039-2008-EM, arts. 2, 7, 8, 18, 19, Annex III",
+   "homePossession": "Unclear, probably needs permission. Possessing or storing a radiation source needs notification and prior authorisation, and natural sources are excluded only if their intensity and concentration haven’t been changed by technology and they can’t be controlled.[1]",
    "exemptionText": null,
-   "summary": "Exemptions are possible but must be requested from the regulator’s technical office.[1] Unauthorised activity can bring fines of 0.5–2 tax units or confiscation for repeat offences.[1] A new regulation was drafted in 2022.[3]",
+   "summary": "Exemptions are possible: the applicant describes the practice to the regulator’s technical office (OTAN), which evaluates it (Article 19).[1] No IPEN interpretation for private raw specimens was found. Carrying out an activity with radiation sources without valid authorisation can bring 0.5–2 tax units and/or closure, and 3 tax units plus confiscation of the sources for repeat offences.[1] A new regulation was drafted in 2022 and was not found adopted.[3]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#PE",
    "sources": [
     {
@@ -7465,12 +7825,12 @@
    "law": "Decree-Law 31 of 2002 on radiation protection, art. 6; Executive Regulations (Decree 4 of 2003), arts. 2, 3, 7, 8",
    "homePossession": "Unclear, probably allowed. Possessing radioactive materials needs a licence, but the rules exclude radiation from raw materials at their natural concentrations; whether that covers high-grade specimens kept at home is unconfirmed.[1,2]",
    "exemptionText": null,
-   "summary": "The rules do cover practices with natural sources that raise doses above set limits.[1] A separate exemption for low-risk practices or sources is available on request.[1] Qatar is updating its nuclear law, and a 2026 committee decision still relies on the 2002 law and 2003 regulations.[4,5] The Radiation Protection Department says possession or use of sources meeting its published exemption criteria ‘does not require a licence or any action to be taken with the Radiation Protection Department’.[6]",
+   "summary": "The rules do cover practices with natural sources that raise doses above set limits.[1] A separate exemption for low-risk practices or sources is available on request.[1] Qatar is updating its nuclear law, and a 2026 committee decision still relies on the 2002 law and 2003 regulations.[4,5] The Radiation Protection Department says possession or use of sources meeting its published exemption criteria ‘does not require a licence or any action to be taken with the Radiation Protection Department’.[6] Its guidelines give two separate routes: total activity or activity concentration within the exemption values.[6] For uranium-235, uranium-238 and thorium-232 the values are 10 Bq/g or 10,000 Bq each, and the uranium values include some short-lived decay products.[7] The values assume moderate amounts, up to about a tonne; the regulator is to set the amounts they apply to, and mixtures use a separate formula.[8] A separate table gives clearance levels for natural material: 1 Bq/g for each uranium- or thorium-chain radionuclide and 10 Bq/g for potassium-40.[9] Whether high-grade specimens kept at home fall within these values is unconfirmed.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-20",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#QA",
    "sources": [
     {
@@ -7508,6 +7868,24 @@
      "label": "Radiation Protection Department guidelines on sources exempt from licensing",
      "url": "https://www.mecc.gov.qa/English/About/Departments/Minister/Undersecretary/AssistantUndersecretary/PublishingImages/pages/Radiation-Control-Department/Radiation%20Protection%20Department%20Guidelines%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%86%D8%AC%D9%84%D8%B4.pdf#page=1",
      "published": true
+    },
+    {
+     "n": 7,
+     "label": "Guidelines, Table I.1: exemption values (page 12)",
+     "url": "https://www.mecc.gov.qa/English/About/Departments/Minister/Undersecretary/AssistantUndersecretary/PublishingImages/pages/Radiation-Control-Department/Radiation%20Protection%20Department%20Guidelines%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%86%D8%AC%D9%84%D8%B4.pdf#page=12",
+     "published": true
+    },
+    {
+     "n": 8,
+     "label": "Guidelines, notes on amounts and mixtures (page 14)",
+     "url": "https://www.mecc.gov.qa/English/About/Departments/Minister/Undersecretary/AssistantUndersecretary/PublishingImages/pages/Radiation-Control-Department/Radiation%20Protection%20Department%20Guidelines%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%86%D8%AC%D9%84%D8%B4.pdf#page=14",
+     "published": true
+    },
+    {
+     "n": 9,
+     "label": "Guidelines, Table I.3: clearance values for natural material (page 19)",
+     "url": "https://www.mecc.gov.qa/English/About/Departments/Minister/Undersecretary/AssistantUndersecretary/PublishingImages/pages/Radiation-Control-Department/Radiation%20Protection%20Department%20Guidelines%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A7%D9%86%D8%AC%D9%84%D8%B4.pdf#page=19",
+     "published": true
     }
    ],
    "citationNote": "Numbers in square brackets in homePossession, exemptionText and summary refer to sources[].n"
@@ -7520,14 +7898,14 @@
    "notNewestLaw": false,
    "regulator": "ASNR (French nuclear safety and radiation protection authority)",
    "law": "French Code de la santé publique (applies in the overseas departments)",
-   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) must also be reported once a year to the government, as in France; this is paperwork, not a permit.",
+   "homePossession": "Allowed. French rules apply as on the mainland, so keeping radioactive minerals at home needs no radiation-safety declaration.[1] Rich uranium ore (0.1% uranium or more) or thorium ore (3% thorium or more) may also have to be reported once a year to the government, as in France; this would be paperwork, not a permit.",
    "exemptionText": "The French regulator’s expert body says: “In France and in Europe, holding radioactive minerals is not subject to any declaration requirement, either for private individuals or for museums.”[1]",
-   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
+   "summary": "As an overseas department, it follows French law: the French radiation-safety expert body says private people need no declaration to keep radioactive minerals.[1] The possible yearly report for rich ores comes from France’s nuclear-materials rules (see France) and does not affect whether owning them is legal. Exports to or from the EU follow EU rules.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Follows France",
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#RE",
    "sources": [
     {
@@ -7874,14 +8252,14 @@
    "notNewestLaw": false,
    "regulator": "Servizio per l’Igiene Ambientale (Environmental Hygiene Service, ISS)",
    "law": "Decree No. 125 of 17 October 1991 (protection of workers from ionising radiation), arts. 2–3; Directive 80/836/Euratom art. 4 (exemption limits it adopts)",
-   "homePossession": "Unclear, probably allowed for weak minerals. A 1991 decree requires prior authorisation, and a report within 10 days, for holding radioactive substances above old EU limits (100 Bq/g, or 500 Bq/g for solid natural material); whether this worker-protection decree applies to a home collection was not verified.[1,2]",
+   "homePossession": "Unclear, probably allowed for weak minerals. A 1991 decree requires prior authorisation, and a report within 10 days, for holding radioactive substances above old EU limits (100 Bq/g, or 500 Bq/g for solid natural material).[1,2] Although framed as worker protection, its authorisation and notification articles apply to ‘anyone’ holding radioactive substances ‘in any capacity’, so a home collection is very likely covered.[1]",
    "exemptionText": null,
    "summary": "The limits come from a 1980 EU directive and also include total-activity limits of 5 kBq to 5 MBq depending on the substance.[2] Whether a specimen is above them depends on its measured activity, not its mineral name. No later radiation law was found.[3]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Decree text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#SM",
    "sources": [
     {
@@ -7951,15 +8329,15 @@
    "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "Nuclear and Radiological Regulatory Commission (NRRC)",
-   "law": "Law of Nuclear and Radiation Control (2018), arts. 1, 5, 22–23; NRRC-R-01 Radiation Safety Regulation, arts. 8, 51, 58",
+   "law": "Law of Nuclear and Radiation Control (2018), arts. 1, 5, 22–23; NRRC-R-01 Rev. 0.1 Radiation Safety Regulation, arts. 8, 51, 58; NRRC-R-01-SR01, Section 4, Schedules I and III; NRRC-R-02 Rev. 0.1, arts. 2–3, 36–37",
    "homePossession": "Unclear, probably needs permission. Any activity, including possession, needs a licence or exemption; natural material counts where the regulator designates it, and up to one tonne is exempt if its total activity or concentration is within the regulator’s level.[1,2]",
    "exemptionText": null,
-   "summary": "The regulation calls that exemption automatic but also mentions prior evaluation, and the numeric levels were not checked.[2] Fines go up to SAR 20 million.[1]",
+   "summary": "The regulation calls that exemption automatic but says it comes ‘with prior evaluation’; the two tests are alternatives, counting each radionuclide present on the premises at one time.[2] The exemption levels for uranium-235, uranium-238 and thorium-232 are 10 Bq/g or 10,000 Bq each, with a formula for mixtures; the uranium values include some short-lived decay products.[4] Separate clearance levels of 1 Bq/g for each uranium- or thorium-chain radionuclide and 10 Bq/g for potassium-40 apply to material being released from regulatory control.[5] The notification and authorisation regulation NRRC-R-02 covers activities with ore containing uranium or thorium but excludes exempt sources, and it defines ore as material that is economically worth mining for uranium or thorium.[6] How the NRRC treats ordinary home specimens, and how the prior evaluation works for private holders, is unconfirmed. Fines go up to SAR 20 million.[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#SA",
    "sources": [
     {
@@ -7970,14 +8348,32 @@
     },
     {
      "n": 2,
-     "label": "NRRC-R-01 Radiation Safety Regulation (exemption: §19-20)",
-     "url": "https://hse.kaust.edu.sa/wp-content/uploads/2024/09/NRRC-R-01-Radiation-Safety.pdf",
+     "label": "NRRC-R-01 Rev. 0.1 Radiation Safety, Article 51 (NRRC)",
+     "url": "https://nrrc.gov.sa/media/c5lm3mmq/nrrc-r-01-radiation-safety_rev-01.pdf#page=50",
      "published": true
     },
     {
      "n": 3,
      "label": "Saudi national report to the IAEA (2023)",
      "url": "https://www.iaea.org/sites/default/files/23/11/2023_cns_national_report_kingdom_of_saudi_arabia.pdf",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "NRRC-R-01-SR01, Schedule I: exemption levels",
+     "url": "https://nrrc.gov.sa/media/gbhdzztc/nrrc-r-01-sr01-newone-copy.pdf#page=20",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "NRRC-R-01-SR01, Schedule III: clearance levels for natural radionuclides",
+     "url": "https://nrrc.gov.sa/media/gbhdzztc/nrrc-r-01-sr01-newone-copy.pdf#page=32",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "NRRC-R-02 Rev. 0.1 Notification and Authorization, Articles 2–3",
+     "url": "https://nrrc.gov.sa/media/ozql5gcb/nrrc-r-02.pdf#page=6",
      "published": true
     }
    ],
@@ -8467,17 +8863,17 @@
    "law": "National Nuclear Regulator Act 47 of 1999 (as amended by Act 26 of 2024, in force 4 June 2025), ss. 2, 22; Regulations R388, ss. 2.1.1 and 2.2.2.4",
    "homePossession": "Unclear, probably needs permission. The Act doesn’t apply below 0.5 Bq/g per uranium- or thorium-series radionuclide or below 1,000 Bq in total; above that, natural material not processed for its radioactive properties can get an exemption certificate if the public dose stays below 0.25 mSv a year.[1,2]",
    "exemptionText": null,
-   "summary": "The regulation says such cases qualify for exemption ‘without further consideration’, but it is framed as a certificate issued by the regulator, and whether ordinary collections need one was not confirmed.[2,4] The Act was updated in 2025; no change to these rules was found.",
+   "summary": "The regulation says such cases qualify for exemption ‘without further consideration’, but it is framed as a certificate issued by the regulator, and whether ordinary collections need one was not confirmed.[2,4] The Act was updated in 2025; no change to these rules was found. Separately, since a notice of 25 October 2024, ore and ore residue are excluded from ‘source material’ under the Nuclear Energy Act; the regulator’s radiation safety rules above still apply on their own.[6,7]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#ZA",
    "sources": [
     {
      "n": 1,
-     "label": "NNR Act s. 2 (exclusion and exemption)",
+     "label": "Regulations R388, s. 2: exclusion and exemption values",
      "url": "https://source.acts.co.za/national-nuclear-regulator-act-1999/r388_section_2__exclusion_exemption_registration_licensing_and_clearance.php",
      "published": true
     },
@@ -8503,6 +8899,18 @@
      "n": 5,
      "label": "NNR Act as amended, ss. 2 and 22 (SAFLII)",
      "url": "https://www.saflii.org/za/legis/consol_act/nnra47o1999293.pdf",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Government Notice R. 5474 (25 Oct 2024): source material redefined",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202410/51432rg11755gon5474.pdf",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "Nuclear Energy Act, Schedule 2: source material excludes ore",
+     "url": "https://source.acts.co.za/nuclear-energy-act-1999/n207_schedule_2_source_material.php",
      "published": true
     }
    ],
@@ -8773,15 +9181,15 @@
    "ratingLabel": "Unclear, leaning free",
    "notNewestLaw": false,
    "regulator": "Labour Inspectorate (Arbeidsinspectie); Director of Public Health for waste",
-   "law": "Staatsbesluit of 30 May 1981, Veiligheidsvoorschrift No. 8 (‘Besluit Ioniserende Straling’), under the Veiligheidswet 1947",
-   "homePossession": "No rule found for keeping specimens. The only radiation rule found is a 1981 worker-safety decree for businesses.[1]",
+   "law": "Staatsbesluit of 30 May 1981, Veiligheidsvoorschrift No. 8 (‘Besluit Ioniserende Straling’), under the Veiligheidswet 1947; Milieu Raamwet (S.B. 2020 no. 97), art. 35; S.B. 2026 no. 39 (export permits)",
+   "homePossession": "No rule found for keeping specimens. A 1981 worker-safety decree covers radiological work by businesses, and the environment law lets the environment authority designate hazardous substances that then need a permit; no designation covering private mineral specimens was found.[1,6]",
    "exemptionText": null,
-   "summary": "It requires businesses to keep records of radioactive stocks and designated businesses to have a certificate for radiological work.[1] Radiological work means handling amounts above set quantities, also when the specific activity exceeds 2 µCi/g (74 kBq/g); sources with radium or other radium-series elements count regardless of amount. This applies only to work by businesses.[1,3] Importing radioactive minerals (customs headings 2844 and 2845) needs a permit, and since 2026 exporting them does too; whether a specimen falls under these headings depends on its customs classification.[4,5] No newer radiation law was found.[2]",
+   "summary": "It requires businesses to keep records of radioactive stocks and designated businesses to have a certificate for radiological work.[1] Radiological work means handling amounts above set quantities, also when the specific activity exceeds 2 µCi/g (74 kBq/g); sources with radium or other radium-series elements count regardless of amount. This applies only to work by businesses.[1,3] Importing radioactive minerals (customs headings 2844 and 2845) needs a permit, and since 2026 exporting them does too; whether a specimen falls under these headings depends on its customs classification.[4,5] Under the 2020 environment law, the National Environmental Authority (NMA) decides which substances are hazardous, and storing, handling, using or processing them needs its permit (Article 35); no designation covering private raw mineral specimens was found.[6] The NMA has an import and export procedure for radioactive sources through the SESW trade system.[7] No newer radiation law was found.[2]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#SR",
    "sources": [
     {
@@ -8812,6 +9220,18 @@
      "n": 5,
      "label": "S.B. 2026 no. 39 (export permits)",
      "url": "https://sesw.sr/trade/doc/S_B_2026_no39_STAATSBESLUIT_20_april_2026.pdf#page=38",
+     "published": true
+    },
+    {
+     "n": 6,
+     "label": "Milieu Raamwet (S.B. 2020 no. 97), art. 35: hazardous substances",
+     "url": "https://mas.sr/wp-content/uploads/2022/04/S.B.-2020-no.-97-Milieu-Raamwet.pdf#page=24",
+     "published": true
+    },
+    {
+     "n": 7,
+     "label": "NMA: import and export procedure for radioactive sources (SESW)",
+     "url": "https://www.nmasuriname.org/vergunning-en-verlening",
      "published": true
     }
    ],
@@ -9718,12 +10138,12 @@
    "law": "Federal Decree-Law 6 of 2009 on peaceful uses of nuclear energy, arts. 23, 25, 33, 61–62",
    "homePossession": "Unclear, probably needs permission. Possessing radioactive material needs a licence from the regulator FANR, unless the amount (up to one tonne) stays within the exemption table for both its concentration and its total activity.[1,2]",
    "exemptionText": null,
-   "summary": "FANR can also exempt sources or activities case by case.[1] FANR guidance says it doesn’t regulate below these amounts; the table values were not checked.[3] Unlicensed activity carries fines from AED 500,000.[1]",
+   "summary": "FANR can also exempt sources or activities case by case.[1] FANR guidance says it doesn’t regulate below these amounts; the table values were not checked.[3] Starting a regulated activity without a licence or exemption can bring up to one year in prison and/or a fine of AED 500,000 to 50 million (Article 62(1)); handling radiation sources without a licence carries a fine of AED 500,000 (Article 61).[1]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
    "basis": "Law text",
-   "lastChecked": "2026-12-13",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#AE",
    "sources": [
     {
@@ -9864,19 +10284,19 @@
   {
    "code": "UY",
    "name": "Uruguay",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3",
+   "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "Autoridad Reguladora Nacional en Radioprotección (ARNR)",
-   "law": "Ley 19.056 (2013), arts. 1, 6; Norma UY 100 Rev. IX (2022), arts. 4, 14–17, 48, 50",
-   "homePossession": "Unclear, probably needs permission. The law covers holding radiation sources and bans any activity with ionising radiation without the regulator’s authorisation, unless the regulator expressly excludes the material.[1]",
+   "law": "Ley 19.056 (2013), arts. 1, 3, 6; Decreto 270/014, art. 7; Norma UY 100 Rev. IX (2022), arts. 9–11, 14–17, 50, 220",
+   "homePossession": "Unclear. The law covers holding radiation sources and bans activities with ionising radiation without authorisation, unless excluded or exempt; whether the regulator requires authorisation for ordinary raw specimens kept at home is unverified.[1,2]",
    "exemptionText": null,
-   "summary": "The regulator decides exemptions case by case after notification, using IAEA criteria.[2] Natural radioactivity is generally treated as an existing situation, not a regulated activity, and the listed regulated activities don’t include collections.[2]",
+   "summary": "The regulator decides exemptions using IAEA criteria, and after notification tells the holder whether a source is exempt (Articles 14–16); clearance of materials is separate (Article 17).[2] Planned-exposure rules apply to materials in specified practices above 1 Bq/g of any uranium- or thorium-chain radionuclide or 10 Bq/g of potassium-40, and natural material at or below those values is treated as an existing exposure situation (Articles 50(a) and 220(c)(iii)); neither sets a limit for keeping specimens at home.[2] No ruling or exemption for collectors was found.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
    "basis": "Law text",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#UY",
    "sources": [
     {
@@ -9893,8 +10313,14 @@
     },
     {
      "n": 3,
-     "label": "ARNR authorisation guide",
-     "url": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/documentos/publicaciones/GUIA%20DE%20AUTORIZACIONES%20PARA%20INSTALACIONES%20Y%20ACTIVIADES%20ASOCIADAS.pdf",
+     "label": "Authorisation guide for facilities and activities (2023)",
+     "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/publicaciones/guia-autorizacion-para-instalaciones-actividades-asociadas",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Decreto 270/014, art. 7",
+     "url": "https://www.impo.com.uy/bases/decretos/270-2014/7",
      "published": true
     }
    ],
@@ -10015,15 +10441,15 @@
    "ratingLabel": "No guidance found",
    "notNewestLaw": false,
    "regulator": "—",
-   "law": "—",
+   "law": "Law LXXI of 2008 on the sources of law, art. 3; Law LIV of 2007 on workplace safety and its regulation, Decree LXXII of 2008, art. 21",
    "homePossession": "No rule found. No Vatican radiation law was found, and Italian rules do not apply automatically.[2,3]",
    "exemptionText": null,
-   "summary": "The Vatican has its own workplace safety law, and Italian laws apply only where Vatican law adopts them.[2,3]",
+   "summary": "The Vatican has its own workplace safety law, and Italian laws apply only where Vatican law adopts them.[2,3] The Vatican’s 2008 workplace-safety regulation (Article 21) requires protective measures and radiation monitoring when radioactive materials are handled or stored at work, but no rule on private collections was found.[4]",
    "consumerItems": null,
    "disposal": null,
    "reliability": "Low",
-   "basis": "Searches (no radiation law found)",
-   "lastChecked": "2026-12-10",
+   "basis": "Searches + workplace-safety regulation",
+   "lastChecked": "2026-12-20",
    "link": "https://atomicspallation.github.io/Radrulemap/#VA",
    "sources": [
     {
@@ -10040,8 +10466,14 @@
     },
     {
      "n": 3,
-     "label": "Vatican Law II of 1929 on sources of law",
-     "url": "https://www.wipo.int/wipolex/en/legislation/details/9294",
+     "label": "Vatican Law LXXI of 2008 on the sources of law (replaced the 1929 law)",
+     "url": "https://revistas.unav.edu/index.php/ius-canonicum/article/download/2687/2558/10556",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Vatican Decree LXXII of 2008, workplace-safety regulation (art. 21)",
+     "url": "https://olympus.uniurb.it/index.php?Itemid=137&catid=70&id=13388%3Avat722008&option=com_content&view=article",
      "published": true
     }
    ],
@@ -10050,19 +10482,19 @@
   {
    "code": "VE",
    "name": "Venezuela",
-   "rating": "L3s",
-   "ratingLabel": "Unclear, leaning strict",
+   "rating": "L3",
+   "ratingLabel": "Unclear, open",
    "notNewestLaw": false,
    "regulator": "Ministry of Energy and Mines; Ministry of Health",
-   "law": "Ley sobre Sustancias, Materiales y Desechos Peligrosos (2001), arts. 53, 65, 78, 84",
-   "homePossession": "Unclear, probably needs permission. Radioactive materials must be registered before any activity, anyone storing them must report an inventory to the ministry, and unlawful possession carries 6 months to 3 years in prison.[1]",
+   "law": "Ley sobre Sustancias, Materiales y Desechos Peligrosos (2001), arts. 53, 65; Decreto 2210 (1992), arts. 2, 4, 43, Annex 1 Table 1; Ley Penal del Ambiente (2012), art. 107; Ley Orgánica de Minas (2026), art. 36",
+   "homePossession": "Unclear. Anyone storing radioactive material must keep an inventory and report changes, and activities must be registered; but a 1992 decree exempts activity below set totals, such as 4 MBq for natural uranium or thorium.[1,2]",
    "exemptionText": null,
-   "summary": "No exemptions or rules for natural material are set out.[1,2] A 2026 mining law reserves mining of radioactive minerals to the state.[3]",
+   "summary": "The 1992 decree applies to everyone, and activity below its Table 1 limits needs no registration, notification or licence (Articles 2 and 4).[2] Those limits are per radionuclide: natural uranium and natural thorium are in the least toxic group with 4 MBq, while radium-226 and lead-210 are in the most toxic group with 40 kBq, so a rich ore containing radium can pass one entry and exceed another.[2] Anyone storing radioactive material must make an initial inventory and report every change (Article 43 of the decree; Article 53 of the 2001 law).[1,2] The 2012 environmental crimes law repealed the old penalty articles; its Article 107 punishes covered conduct with radiation sources with one to three years in prison or a fine, and it does not settle ordinary specimens.[4] A 2026 mining law lets the state reserve mining, processing and sale of radioactive minerals, and moving them within the country needs a ministry permit (Article 36).[3,5]",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low to medium",
-   "basis": "Law text",
-   "lastChecked": "2026-12-10",
+   "basis": "Law text + decree",
+   "lastChecked": "2026-12-22",
    "link": "https://atomicspallation.github.io/Radrulemap/#VE",
    "sources": [
     {
@@ -10081,6 +10513,18 @@
      "n": 3,
      "label": "News: new Mining Law (2026)",
      "url": "https://eldiario.com/2026/04/09/venezuela-aprueba-ley-de-minas-inversion-extranjera-oro/",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "Ley Penal del Ambiente (2012), art. 107 and repeals",
+     "url": "https://www.ocmal.org/wp-content/uploads/2016/01/Ley-Penal-del-Ambiente2.pdf",
+     "published": true
+    },
+    {
+     "n": 5,
+     "label": "Ley Orgánica de Minas (Gaceta Oficial 7.020, 16 Apr 2026), art. 36",
+     "url": "https://iusdata.com/wp-content/uploads/2026/04/GO-7.020-EXTRA-2026-ABR-16-pdf.pdf#page=5",
      "published": true
     }
    ],
@@ -10185,19 +10629,19 @@
   {
    "code": "YE",
    "name": "Yemen",
-   "rating": "N",
-   "ratingLabel": "No guidance found",
+   "rating": "L3s",
+   "ratingLabel": "Unclear, leaning strict",
    "notNewestLaw": false,
    "regulator": "National Atomic Energy Commission (NATEC)",
-   "law": "Republican Resolution No. 32 of 1999 (regulation of the National Committee for Nuclear Energy); no dedicated nuclear law",
-   "homePossession": "No rule found. Yemen has no dedicated radiation law; the legal situation rests on scattered decrees.[1]",
+   "law": "Republican Resolution No. 32 of 1999 (regulation of the national atomic energy body); new radiation protection regulations submitted for approval in 2024",
+   "homePossession": "Unclear, probably needs permission. The national regulator NATEC says it licenses the import, export, possession and use of radioactive and nuclear materials; no exemption level or ruling for home specimens was found.[3]",
    "exemptionText": null,
-   "summary": "No licensing rule for private possession was found, and the conflict makes enforcement uncertain.",
+   "summary": "NATEC works under a 1999 Republican Resolution.[1] In February 2024 NATEC told the Arab regulators’ network that new radiation protection regulations had been sent to the Prime Minister’s Office for approval; whether they were adopted is unknown.[4] The conflict makes enforcement uncertain.",
    "consumerItems": null,
    "disposal": "Not found",
    "reliability": "Low",
-   "basis": "Law summary and academic study",
-   "lastChecked": "2026-12-10",
+   "basis": "Regulator’s own pages + IAEA presentation",
+   "lastChecked": "2026-12-21",
    "link": "https://atomicspallation.github.io/Radrulemap/#YE",
    "sources": [
     {
@@ -10210,6 +10654,18 @@
      "n": 2,
      "label": "IAEA Office of Legal Affairs: country factsheet (treaty status)",
      "url": "https://ola.iaea.org/Applications/FactSheets/Country/Detail?code=YE",
+     "published": true
+    },
+    {
+     "n": 3,
+     "label": "NATEC: its licensing tasks (Arabic)",
+     "url": "https://natec-ye.org/%D9%81%D8%B1%D9%8A%D9%82%D9%86%D8%A7/",
+     "published": true
+    },
+    {
+     "n": 4,
+     "label": "NATEC presentation to the Arab regulators’ network (Feb 2024)",
+     "url": "https://gnssn.iaea.org/main/annur-new-delete/Activity%20Documents%20%20Public/15th%20Annual%20Meeting%20of%20the%20Arab%20Network%20of%20Nuclear%20Regulators/Member%20State%20Presentations/Yemen.pdf",
      "published": true
     }
    ],
