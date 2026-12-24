@@ -1,6 +1,6 @@
 # Radrulemap: radioactive mineral collecting rules by country
 
-Source: https://atomicspallation.github.io/Radrulemap/ · version 4.94 · last checked 22 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator.
+Source: https://atomicspallation.github.io/Radrulemap/, version 5.11, last checked 22 Dec 2026. Hobby research by atomicspallation; data licensed CC BY 4.0 (credit Radrulemap); not legal advice. Check the linked sources and the national regulator. Entries rated "Unclear" are a reading of the law, not a confirmed answer; "No guidance found" does not mean that collecting is allowed.
 
 ## European Union (Euratom) (EU)
 
@@ -1338,7 +1338,7 @@ Sources (numbers in brackets in the text refer to these):
 
 Keeping a specimen at home: Free to collect. STUK says mineral collections need no licence under the new Nuclear Energy Act, as before, and private individuals don’t have to notify STUK about possessing or importing uranium or thorium.[6]
 
-The exemption, word for word: STUK says the licence and notification procedure no longer applies to private individuals, so possessing and importing uranium or thorium needs no notification.[6]
+The exemption, from the regulator’s reply: STUK says the licence and notification procedure no longer applies to private individuals, so possessing and importing uranium or thorium needs no notification.[6]
 
 What counts as ore: rock with an average of more than 0.1% natural uranium, more than 3% thorium, or more than 10% thorium for monazite, by weight.[1] Operators must give advance notification to STUK for small imports and exports, meaning under 10 kg of uranium or thorium at a time and under 50 kg a year coming in, and under 1 kg at a time and under 10 kg a year to the same country going out (exports only to Non-Proliferation Treaty countries); STUK says this procedure no longer applies to private individuals.[1,2,6] When a uranium- or thorium-bearing specimen is imported, STUK may give guidance and a statement to Customs.[6] STUK advises hobby collectors to take the radiation of even small uranium-mineral samples into account when handling and storing them.[3] The new Act, in force from 1 January 2027, replaces the 1987 Nuclear Energy Act.[5]
 
@@ -1574,7 +1574,7 @@ Sources (numbers in brackets in the text refer to these):
 
 Keeping a specimen at home: Unclear, probably allowed. EEAE says collecting minerals with natural radioactivity usually falls outside regulatory control and needs no notification or approval, but it looks at practices case by case.[9] Greek rules still require notification of practices with natural material above 1 Bq/g for the uranium and thorium series or 10 Bq/g for potassium-40.[7,8]
 
-The exemption, word for word: EEAE says collecting objects (minerals) containing natural radioactive elements usually falls outside the regulatory framework and needs no notification or approval (registration or licence).[9]
+The exemption, from the regulator’s reply: EEAE says collecting objects (minerals) containing natural radioactive elements usually falls outside the regulatory framework and needs no notification or approval (registration or licence).[9]
 
 For a specific case, EEAE would weigh the activity, the amount and type of minerals, the purpose, and the storage and handling conditions; it notes that cutting or crushing raises the risk, while exposure from minerals stored normally is practically negligible.[9] EEAE has brought seven industrial sectors into its control system for natural radioactive material and sent its guidance to chambers of commerce, not to the public.[1,5] Its guidance on industrial waste says waste below 1 Bq/g can be released, 1–10 Bq/g needs further assessment, and above 10 Bq/g counts as radioactive waste.[1]
 
@@ -2002,7 +2002,7 @@ Sources (numbers in brackets in the text refer to these):
 
 Keeping a specimen at home: Allowed with limits. Italy’s regulator ISIN confirmed in an official reply that minerals containing no more than 10 kg of natural uranium or thorium in total are exempt from the reporting obligation, under the 1970 ministry decree kept in force by Article 44(6) of Legislative Decree 101/2020.[3,7]
 
-The exemption, word for word: ISIN says that under Article 1 of the decree of 15 December 1970, exempt from the reporting obligation are, among others, “minerals that do not contain in total more than 10 kg of natural uranium or thorium”.[7]
+The exemption, from the regulator’s reply: ISIN says that under Article 1 of the decree of 15 December 1970, exempt from the reporting obligation are, among others, “minerals that do not contain in total more than 10 kg of natural uranium or thorium”.[7]
 
 ISIN also recommends not keeping possibly radioactive specimens in closed or poorly ventilated rooms where people spend long periods, such as bedrooms or offices, to limit radon build-up, and storing them in closed containers so dust can’t spread.[7] Article 3 of the 1970 decree exempts from the trading authorisation raw materials or minerals containing less than 3 kg of natural or depleted uranium or thorium in total; authorisation is still required when the amounts traded in a calendar year exceed 10 kg in total.[6,7] Which specimens count as ‘ore’ depends on an average concentration set under EU law.[3] In October 2025 ISIN reminded holders of special fissile materials, source materials, ores and nuclear fuels to register and report through its STRIMS system; it doesn’t mention private collectors.[4] Separately, the 2025 EU safeguards regulation may require holders of ores and source material to report them to the European Commission.[2]
 

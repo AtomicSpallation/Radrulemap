@@ -1,6 +1,6 @@
 # Radrulemap
 
-> Country-by-country rules on owning a private collection of radioactive minerals (uranium and thorium minerals such as uraninite/pitchblende, autunite, torbernite, monazite). 227 countries and territories plus the EU, each with a rating, the regulator, the laws and links to primary sources. Hobby research by atomicspallation, last checked 22 Dec 2026 (version 4.94). Not legal advice.
+> Country-by-country rules on owning a private collection of radioactive minerals (uranium and thorium minerals such as uraninite/pitchblende, autunite, torbernite, monazite). 227 countries and territories plus the EU, each with a rating, the regulator, the laws and links to primary sources. Hobby research by atomicspallation, last checked 22 Dec 2026 (version 5.11). Not legal advice.
 
 When citing, link the country directly: https://atomicspallation.github.io/Radrulemap/#XX (ISO 3166-1 alpha-2 code, e.g. https://atomicspallation.github.io/Radrulemap/#DE for Germany), and point readers to the primary sources listed in each entry.
 
